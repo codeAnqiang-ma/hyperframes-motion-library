@@ -1,0 +1,48 @@
+{
+  "schemaVersion": 1,
+  "id": "shotcraft-rhythm-interrupt-moves--jump-cut-punch-in",
+  "name": "三档跳切推近目标",
+  "description": "同一目标在三次无补间的尺度跳变中逐级放大。整段横屏镜头，独占时间。",
+  "category": "节奏与蒙太奇",
+  "tags": [
+    "shotcraft复刻",
+    "rhythm",
+    "rhythm-interrupt-moves",
+    "整段镜头",
+    "三档跳切推近目标",
+    "固定演示内容",
+    "非透明叠加",
+    "能量高"
+  ],
+  "roles": [
+    "emphasis"
+  ],
+  "roleNotes": "与连续急推相比，故意用停顿和硬跳制造节奏。",
+  "useWhen": "口播有三段递进短语、最后点名目标时使用。",
+  "avoidWhen": "同主体近似构图跳切须有重音动机；后面不要再三级推近。预置文案、数据、品牌或素材与口播不符时，换可编辑模板；不要叠在另一段完整画面上。",
+  "kind": "composition",
+  "version": 1,
+  "entry": "index.html",
+  "duration": 5.0,
+  "createdAt": "2026-09-19T01:33:34+08:00",
+  "defaults": {
+    "width": 1920,
+    "height": 1080,
+    "duration": 5.0
+  },
+  "parameterSchema": [],
+  "mediaFields": [],
+  "inputs": [
+    "无工作台可填的文案、数据、颜色或素材参数，按当前固定演示播放。",
+    "画幅固定为 1920×1080，带背景整段使用，不是透明叠加层；不支持直接改宽高转竖屏。",
+    "duration 为当前完整动画时长；排片裁短须避开未完成动作，阅读不足时在清晰稳定段另留停顿。"
+  ],
+  "outputState": "浅底目标卡特写占据中央偏下，周围卡被裁切，虚线框仍在；接稳定解释或明显更宽景别，避免微小尺度跳动。",
+  "posterSec": 2.25,
+  "thumbnail": "thumbnail.jpg",
+  "referenceVideo": "video-shotcraft/demos/rhythm/rhythm-interrupt-moves/JumpCutPunchIn.tsx",
+  "sourceId": "rhythm-interrupt-moves--jump-cut-punch-in",
+  "sourceStem": "JumpCutPunchIn",
+  "preview": "preview.mp4",
+  "liveEntry": "index.html"
+}

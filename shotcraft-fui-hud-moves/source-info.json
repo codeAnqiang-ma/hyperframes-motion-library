@@ -1,0 +1,33 @@
+{
+  "id": "fui-hud-moves",
+  "stem": "ReticleLockOn",
+  "upstreamCommit": "1266a3ec4831289c4d893d42dd5102723658039a",
+  "upstreamRepo": "https://github.com/Vincentwei1021/video-shotcraft",
+  "source": "demos/effects/fui-hud-moves/ReticleLockOn.tsx",
+  "category": "effects",
+  "sourceCard": "fui-hud-moves",
+  "sourceStyle": "reticle-lock-on",
+  "sourceStyleCandidates": [
+    "reticle-lock-on"
+  ],
+  "chosenVersion": "第一版",
+  "chosenVersionKey": "v1",
+  "upstreamName": "准星锁定",
+  "durationInFrames": 90,
+  "durationConst": "RETICLE_LOCK_ON_DURATION",
+  "durationSource": "export",
+  "cardDocDurationInFrames": null,
+  "fps": 30,
+  "width": 1920,
+  "height": 1080,
+  "status": "generated",
+  "description": "FUI/HUD 准星咬合——reticle-lock-on 四个 L 形角标组成的取景框从画外飞入、超调回弹后咬合锁定目标",
+  "useWhen": "任何\"看这里\"的目标点名（替代箭头圈红，画面不冻结）",
+  "brandReplacement": [
+    "源码闭包引用 _fixtures/Brand.tsx（标志、字标、品牌色或文案库），已换成中性占位品牌件",
+    "_fixtures/Fixtures.tsx：video-shotcraft -> Brand",
+    "_fixtures/Fixtures.tsx：video-shotcraft -> Brand"
+  ],
+  "generation": "Source arithmetic retained; JSX lowered to native DOM descriptors; paused GSAP timeline drives absolute source frame. No React renderer or Remotion player. Numeric helpers (interpolate, interpolateColors, spring, Easing) are an independent implementation; no Remotion code is included. v2: generic hook shims, Brand.tsx replaced by neutral placeholder, brand and product names in text literals replaced.",
+  "libraryId": "shotcraft-fui-hud-moves"
+}

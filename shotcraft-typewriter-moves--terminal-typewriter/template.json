@@ -1,0 +1,50 @@
+{
+  "schemaVersion": 1,
+  "id": "shotcraft-typewriter-moves--terminal-typewriter",
+  "name": "终端敲命令回车后切到上线结果",
+  "description": "深蓝暗场里一扇大号玻璃终端，上方两行输出交代测试和构建已通过，命令行逐字敲出 npx ship deploy --prod，敲字有停顿节奏。回车后命令行闪一下，画面先回拉再向命令行急推，硬切到结果页：打勾圆环描出，Live in production 逐词升起，下面是部署用时和三个区域标签。整段横屏镜头，独占时间。",
+  "category": "字效",
+  "tags": [
+    "shotcraft复刻",
+    "typography",
+    "typewriter-moves",
+    "整段镜头",
+    "固定演示内容",
+    "非透明叠加",
+    "终端敲命令回车后切到上线结果",
+    "能量高",
+    "本机优化"
+  ],
+  "roles": [
+    "process",
+    "hook"
+  ],
+  "roleNotes": "同类里唯一把「敲命令」和「命令的结果」放在一个镜头里的卡，回车急推是两段之间的因果。",
+  "useWhen": "讲一条命令、一个按键就完成部署、发布、生成的时刻；开发者工具的开场或功能演示的收束。",
+  "avoidWhen": "命令和结果都是写死的英文占位，内容与口播不符时先改内容字段；不要接在另一段急推之后，冲击会被抵消。",
+  "kind": "composition",
+  "version": 2,
+  "entry": "index.html",
+  "duration": 5.0,
+  "createdAt": "2026-10-31T21:00:00+08:00",
+  "defaults": {
+    "width": 1920,
+    "height": 1080,
+    "duration": 5.0
+  },
+  "parameterSchema": [],
+  "mediaFields": [],
+  "inputs": [
+    "画面里的英文文案和数字是占位内容，用 studio_get_template 读 contentSchema 后按口播替换。",
+    "画幅固定为 1920×1080，带背景整段使用，不是透明叠加层；不支持直接改宽高转竖屏。",
+    "duration 为当前完整动画时长；排片裁短须避开未完成动作，阅读不足时在清晰稳定段另留停顿。"
+  ],
+  "outputState": "结束帧：深蓝暗场正中是打勾圆环、Live in production 大标题、部署信息和三个区域标签，画面停稳，可以直接切下一镜。",
+  "posterSec": 4.8,
+  "thumbnail": "thumbnail.jpg",
+  "referenceVideo": "video-shotcraft/demos/typography/typewriter-moves/TerminalTypewriter.tsx",
+  "sourceId": "typewriter-moves--terminal-typewriter",
+  "sourceStem": "TerminalTypewriter",
+  "liveEntry": "index.html",
+  "optimizedFrom": "上游 video-shotcraft e1d15d9^ 原版 TerminalTypewriter，2026-10-31 本机按上游第二轮打磨标准重做"
+}

@@ -1,0 +1,23 @@
+{
+  "id": "smear-multiples",
+  "stem": "SmearMultiples",
+  "source": "video-shotcraft/demos/rhythm/smear-multiples/SmearMultiples.tsx",
+  "category": "rhythm",
+  "sourceCard": "smear-multiples",
+  "sourceStyleCandidates": [
+    "smear-multiples"
+  ],
+  "durationInFrames": 150,
+  "fps": 30,
+  "width": 1920,
+  "height": 1080,
+  "status": "rendered-reviewed",
+  "description": "残像分身——卡片高速横移时拖 4 个清晰可数的半透明分身副本，落位瞬间收拢合一；motion blur 的动画式平替",
+  "useWhen": "元素高速位移段想要\"漫画式速度感\"而非\"摄影式模糊\"时；与 CameraMotionBlur 二选一",
+  "registryDurationInFrames": 12,
+  "durationAdjusted": true,
+  "durationSource": "card",
+  "generation": "Source arithmetic retained; JSX lowered to native DOM descriptors; paused GSAP timeline drives absolute source frame. No React renderer or Remotion player. Numeric helpers (interpolate, interpolateColors, spring, Easing) are an independent implementation; no Remotion code is included.",
+  "verification": "verification/smear-multiples.json",
+  "preview": "previews/smear-multiples.mp4"
+}

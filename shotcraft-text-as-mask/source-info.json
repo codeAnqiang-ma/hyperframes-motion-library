@@ -1,0 +1,31 @@
+{
+  "id": "text-as-mask",
+  "stem": "TextAsMask",
+  "upstreamCommit": "1266a3ec4831289c4d893d42dd5102723658039a",
+  "upstreamRepo": "https://github.com/Vincentwei1021/video-shotcraft",
+  "source": "demos/opening/text-as-mask/TextAsMask.tsx",
+  "category": "opening",
+  "sourceCard": "text-as-mask",
+  "sourceStyle": "text-as-mask",
+  "sourceStyleCandidates": [
+    "text-as-mask"
+  ],
+  "chosenVersion": "第二版",
+  "chosenVersionKey": "after",
+  "upstreamName": "文字蒙版",
+  "durationInFrames": 165,
+  "durationConst": "TEXT_AS_MASK_DURATION",
+  "durationSource": "export",
+  "cardDocDurationInFrames": 165,
+  "fps": 30,
+  "width": 1920,
+  "height": 1080,
+  "status": "generated",
+  "description": "文字视频遮罩——瓷白舞台上切出超粗大标题字，字内部透出缓慢平移的暗色实时产品面板，结尾吸一口气后字形指数冲入放大 46 倍溢出、内部画面接管全屏",
+  "useWhen": "品牌词/口号与产品画面二合一的开场或章节卡；字是门、产品在门里",
+  "brandReplacement": [
+    "源码闭包引用 _fixtures/Brand.tsx（标志、字标、品牌色或文案库），已换成中性占位品牌件；入口文件直接画了标志或字标"
+  ],
+  "generation": "Source arithmetic retained; JSX lowered to native DOM descriptors; paused GSAP timeline drives absolute source frame. No React renderer or Remotion player. Numeric helpers (interpolate, interpolateColors, spring, Easing) are an independent implementation; no Remotion code is included. v2: generic hook shims, Brand.tsx replaced by neutral placeholder, brand and product names in text literals replaced.",
+  "libraryId": "shotcraft-text-as-mask"
+}

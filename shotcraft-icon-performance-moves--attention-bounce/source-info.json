@@ -1,0 +1,24 @@
+{
+  "id": "icon-performance-moves--attention-bounce",
+  "stem": "AttentionBounce",
+  "source": "video-shotcraft/demos/effects/icon-performance-moves/AttentionBounce.tsx",
+  "category": "effects",
+  "sourceCard": "icon-performance-moves",
+  "sourceStyleCandidates": [
+    "pop-burst-confirm",
+    "attention-bounce"
+  ],
+  "durationInFrames": 150,
+  "fps": 30,
+  "width": 1920,
+  "height": 1080,
+  "status": "rendered-reviewed",
+  "description": "图标表演两式——pop-burst-confirm 爆花确认（对勾蓄力弹大+炸粒子+扩散环）与 attention-bounce 求关注弹跳（图标连跳递增+落地压扁+镜头被吸引）",
+  "useWhen": "半屏级 icon 特写段落；A \"完成/成功\"的标点符号，B 新功能引出",
+  "registryDurationInFrames": 150,
+  "durationAdjusted": false,
+  "durationSource": "default",
+  "generation": "Source arithmetic retained; JSX lowered to native DOM descriptors; paused GSAP timeline drives absolute source frame. No React renderer or Remotion player. Numeric helpers (interpolate, interpolateColors, spring, Easing) are an independent implementation; no Remotion code is included.",
+  "verification": "verification/icon-performance-moves--attention-bounce.json",
+  "preview": "previews/icon-performance-moves--attention-bounce.mp4"
+}

@@ -1,0 +1,48 @@
+{
+  "schemaVersion": 1,
+  "id": "shotcraft-beat-cut-moves--paparazzi-flash",
+  "name": "三次快门白闪锁定数字",
+  "description": "同一页面由全景切到卡片、再切到数字特写，每次切换带白闪。整段横屏镜头，独占时间。",
+  "category": "节奏与蒙太奇",
+  "tags": [
+    "shotcraft复刻",
+    "rhythm",
+    "beat-cut-moves",
+    "整段镜头",
+    "三次快门白闪锁定数字",
+    "固定演示内容",
+    "非透明叠加",
+    "能量高"
+  ],
+  "roles": [
+    "emphasis"
+  ],
+  "roleNotes": "相比递进硬切串，视线逐步集中在一个数字，强调成果被看见。",
+  "useWhen": "庆祝或揭晓关键数字时，把第三次闪光落在口播数字上。",
+  "avoidWhen": "普通数字说明优先数据暴击；前后都不要安排白闪、频闪或撞击。预置文案、数据、品牌或素材与口播不符时，换可编辑模板；不要叠在另一段完整画面上。",
+  "kind": "composition",
+  "version": 1,
+  "entry": "index.html",
+  "duration": 5.0,
+  "createdAt": "2026-09-19T01:33:34+08:00",
+  "defaults": {
+    "width": 1920,
+    "height": 1080,
+    "duration": 5.0
+  },
+  "parameterSchema": [],
+  "mediaFields": [],
+  "inputs": [
+    "无工作台可填的文案、数据、颜色或素材参数，按当前固定演示播放。",
+    "画幅固定为 1920×1080，带背景整段使用，不是透明叠加层；不支持直接改宽高转竖屏。",
+    "duration 为当前完整动画时长；排片裁短须避开未完成动作，阅读不足时在清晰稳定段另留停顿。"
+  ],
+  "outputState": "白闪已退，浅底 84,213 数字特写占据中心；停到数字读完后接中景解释，不能直接再推一个数字。",
+  "posterSec": 2.25,
+  "thumbnail": "thumbnail.jpg",
+  "referenceVideo": "video-shotcraft/demos/rhythm/beat-cut-moves/PaparazziFlash.tsx",
+  "sourceId": "beat-cut-moves--paparazzi-flash",
+  "sourceStem": "PaparazziFlash",
+  "preview": "preview.mp4",
+  "liveEntry": "index.html"
+}

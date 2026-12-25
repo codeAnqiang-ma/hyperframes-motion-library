@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 1,
+  "id": "shotcraft-light-play-moves--halation-bloom",
+  "name": "数字撞停后晕光回落",
+  "description": "10x 落位时亮光向外膨胀，再回落成稳定柔光。整段横屏镜头，独占时间。",
+  "category": "光效与强调",
+  "tags": [
+    "shotcraft复刻",
+    "effects",
+    "light-play-moves",
+    "整段镜头",
+    "数字撞停后晕光回落",
+    "固定演示内容",
+    "非透明叠加",
+    "能量中"
+  ],
+  "roles": [
+    "emphasis",
+    "overlay-type"
+  ],
+  "roleNotes": "与聚光扫字相比，信息一次出现，光晕只强化落点。",
+  "useWhen": "口播明确说十倍提升，并需要一次较强重音时使用。",
+  "avoidWhen": "不能把预置 10x 当任意倍数；后面不要接闪白或另一次撞停。预置文案、数据、品牌或素材与口播不符时，换可编辑模板；不要叠在另一段完整画面上。",
+  "kind": "composition",
+  "version": 1,
+  "entry": "index.html",
+  "duration": 5.0,
+  "createdAt": "2026-09-19T01:33:34+08:00",
+  "defaults": {
+    "width": 1920,
+    "height": 1080,
+    "duration": 5.0
+  },
+  "parameterSchema": [],
+  "mediaFields": [],
+  "inputs": [
+    "无工作台可填的文案、数据、颜色或素材参数，按当前固定演示播放。",
+    "画幅固定为 1920×1080，带背景整段使用，不是透明叠加层；不支持直接改宽高转竖屏。",
+    "duration 为当前完整动画时长；排片裁短须避开未完成动作，阅读不足时在清晰稳定段另留停顿。"
+  ],
+  "outputState": "深灰底中央 10x 清楚，外围保留柔和晕光；读完后接提升的证据或原因，避免重复数字特写。",
+  "posterSec": 2.25,
+  "thumbnail": "thumbnail.jpg",
+  "referenceVideo": "video-shotcraft/demos/effects/light-play-moves/HalationBloom.tsx",
+  "sourceId": "light-play-moves--halation-bloom",
+  "sourceStem": "HalationBloom",
+  "preview": "preview.mp4",
+  "liveEntry": "index.html"
+}

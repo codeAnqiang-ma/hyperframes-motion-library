@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 1,
+  "id": "shotcraft-morph-from-primitive",
+  "name": "圆形长成卡片轮廓",
+  "description": "一个圆形短暂停留后变成长方形卡框，内部内容淡入。整段横屏镜头，独占时间。",
+  "category": "录屏教程",
+  "tags": [
+    "shotcraft复刻",
+    "ui-entrance",
+    "morph-from-primitive",
+    "整段镜头",
+    "圆形长成卡片轮廓",
+    "固定演示内容",
+    "非透明叠加",
+    "能量中"
+  ],
+  "roles": [
+    "media-showcase",
+    "process"
+  ],
+  "roleNotes": "与描边画卡相比，通过同一轮廓变形说明对象身份延续。",
+  "useWhen": "讲图标、概念变成可操作卡片时使用。",
+  "avoidWhen": "不是两页之间的完整换场；无形状联系时不要硬解释因果。预置文案、数据、品牌或素材与口播不符时，换可编辑模板；不要叠在另一段完整画面上。",
+  "kind": "composition",
+  "version": 1,
+  "entry": "index.html",
+  "duration": 5.0,
+  "createdAt": "2026-09-19T01:33:34+08:00",
+  "defaults": {
+    "width": 1920,
+    "height": 1080,
+    "duration": 5.0
+  },
+  "parameterSchema": [],
+  "mediaFields": [],
+  "inputs": [
+    "无工作台可填的文案、数据、颜色或素材参数，按当前固定演示播放。",
+    "画幅固定为 1920×1080，带背景整段使用，不是透明叠加层；不支持直接改宽高转竖屏。",
+    "duration 为当前完整动画时长；排片裁短须避开未完成动作，阅读不足时在清晰稳定段另留停顿。"
+  ],
+  "outputState": "浅底中央圆角卡框与内容停稳，原圆形已不独立存在；接卡片内部近景，避免再做一次同类形变。",
+  "posterSec": 2.25,
+  "thumbnail": "thumbnail.jpg",
+  "referenceVideo": "video-shotcraft/demos/ui-entrance/morph-from-primitive/MorphFromPrimitive.tsx",
+  "sourceId": "morph-from-primitive",
+  "sourceStem": "MorphFromPrimitive",
+  "preview": "preview.mp4",
+  "liveEntry": "index.html"
+}

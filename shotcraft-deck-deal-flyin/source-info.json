@@ -1,0 +1,33 @@
+{
+  "id": "deck-deal-flyin",
+  "stem": "DeckDealFlyin",
+  "upstreamCommit": "1266a3ec4831289c4d893d42dd5102723658039a",
+  "upstreamRepo": "https://github.com/Vincentwei1021/video-shotcraft",
+  "source": "demos/ui-entrance/deck-deal-flyin/DeckDealFlyin.tsx",
+  "category": "ui-entrance",
+  "sourceCard": "deck-deal-flyin",
+  "sourceStyle": "deck-deal-flyin",
+  "sourceStyleCandidates": [
+    "deck-deal-flyin"
+  ],
+  "chosenVersion": "第二版",
+  "chosenVersionKey": "after",
+  "upstreamName": "发牌飞入",
+  "durationInFrames": 150,
+  "durationConst": "DECK_DEAL_FLYIN_DURATION",
+  "durationSource": "export",
+  "cardDocDurationInFrames": 150,
+  "fps": 30,
+  "width": 1920,
+  "height": 1080,
+  "status": "generated",
+  "description": "暗色石墨桌面上的实体牌堆特写环绕开局，灯从牌堆亮到旁边的页面板，一摞卡像发牌一样硬加速甩进网格，相机追着发牌升起后仰、落在整块满板的跑道式俯瞰上定格",
+  "useWhen": "展示\"内容量大/源源不断汇入\"的列表页与卡片墙；建立信息密度的第一印象",
+  "brandReplacement": [
+    "源码闭包引用 _fixtures/Brand.tsx（标志、字标、品牌色或文案库），已换成中性占位品牌件；入口文件直接画了标志或字标",
+    "ui-entrance/deck-deal-flyin/DeckDealFlyin.tsx：\"in motion.\" -> \"on screen.\"",
+    "使用页面截图贴图；贴图页头的标志与字标已换成占位品牌（见 shared/textures/live）"
+  ],
+  "generation": "Source arithmetic retained; JSX lowered to native DOM descriptors; paused GSAP timeline drives absolute source frame. No React renderer or Remotion player. Numeric helpers (interpolate, interpolateColors, spring, Easing) are an independent implementation; no Remotion code is included. v2: generic hook shims, Brand.tsx replaced by neutral placeholder, brand and product names in text literals replaced.",
+  "libraryId": "shotcraft-deck-deal-flyin"
+}

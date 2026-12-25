@@ -1,0 +1,31 @@
+{
+  "id": "row-embed",
+  "stem": "RowEmbed",
+  "upstreamCommit": "1266a3ec4831289c4d893d42dd5102723658039a",
+  "upstreamRepo": "https://github.com/Vincentwei1021/video-shotcraft",
+  "source": "demos/ui-entrance/row-embed/RowEmbed.tsx",
+  "category": "ui-entrance",
+  "sourceCard": "row-embed",
+  "sourceStyle": "row-embed",
+  "sourceStyleCandidates": [
+    "row-embed"
+  ],
+  "chosenVersion": "第一版",
+  "chosenVersionKey": "v1",
+  "upstreamName": "行元素嵌入",
+  "durationInFrames": 68,
+  "durationConst": "ROW_EMBED_DURATION",
+  "durationSource": "export",
+  "cardDocDurationInFrames": null,
+  "fps": 30,
+  "width": 1920,
+  "height": 1080,
+  "status": "generated",
+  "description": "内容行像卡片一样从空中降下、rotateX 收平、嵌入瞬间底边亮一道强调色的缝",
+  "useWhen": "\"结构化数据长进页面\"的详情页/列表镜头；行级内容的批量入场",
+  "brandReplacement": [
+    "使用页面截图贴图；贴图页头的标志与字标已换成占位品牌（见 shared/textures/live）"
+  ],
+  "generation": "Source arithmetic retained; JSX lowered to native DOM descriptors; paused GSAP timeline drives absolute source frame. No React renderer or Remotion player. Numeric helpers (interpolate, interpolateColors, spring, Easing) are an independent implementation; no Remotion code is included. v2: generic hook shims, Brand.tsx replaced by neutral placeholder, brand and product names in text literals replaced.",
+  "libraryId": "shotcraft-row-embed"
+}

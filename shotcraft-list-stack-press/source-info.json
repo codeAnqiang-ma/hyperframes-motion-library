@@ -1,0 +1,31 @@
+{
+  "id": "list-stack-press",
+  "stem": "ListStackPress",
+  "upstreamCommit": "1266a3ec4831289c4d893d42dd5102723658039a",
+  "upstreamRepo": "https://github.com/Vincentwei1021/video-shotcraft",
+  "source": "demos/ui-entrance/list-stack-press/ListStackPress.tsx",
+  "category": "ui-entrance",
+  "sourceCard": "list-stack-press",
+  "sourceStyle": "list-stack-press",
+  "sourceStyleCandidates": [
+    "list-stack-press"
+  ],
+  "chosenVersion": "第一版",
+  "chosenVersionKey": "v1",
+  "upstreamName": "列表堆叠压弹",
+  "durationInFrames": 88,
+  "durationConst": "LIST_STACK_PRESS_DURATION",
+  "durationSource": "export",
+  "cardDocDurationInFrames": null,
+  "fps": 30,
+  "width": 1920,
+  "height": 1080,
+  "status": "generated",
+  "description": "列表卡从画面底部逐张飞上摞起，每张落地压弹整摞、计数器同步跳一格",
+  "useWhen": "feed/雷达/收件箱类\"每天有新东西\"的镜头；强调持续积累的资产列表",
+  "brandReplacement": [
+    "使用页面截图贴图；贴图页头的标志与字标已换成占位品牌（见 shared/textures/live）"
+  ],
+  "generation": "Source arithmetic retained; JSX lowered to native DOM descriptors; paused GSAP timeline drives absolute source frame. No React renderer or Remotion player. Numeric helpers (interpolate, interpolateColors, spring, Easing) are an independent implementation; no Remotion code is included. v2: generic hook shims, Brand.tsx replaced by neutral placeholder, brand and product names in text literals replaced.",
+  "libraryId": "shotcraft-list-stack-press"
+}

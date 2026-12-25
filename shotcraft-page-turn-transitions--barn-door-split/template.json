@@ -1,0 +1,48 @@
+{
+  "schemaVersion": 1,
+  "id": "shotcraft-page-turn-transitions--barn-door-split",
+  "name": "旧页对开露出新页",
+  "description": "旧页面从中间裂成左右两半向外退出，新页面从缝后迎上。整段横屏镜头，独占时间。",
+  "category": "原站画面转场",
+  "tags": [
+    "shotcraft复刻",
+    "transition",
+    "page-turn-transitions",
+    "整段镜头",
+    "旧页对开露出新页",
+    "固定演示内容",
+    "非透明叠加",
+    "能量中"
+  ],
+  "roles": [
+    "transition"
+  ],
+  "roleNotes": "与立方翻页相比，不旋转页面，通过中缝打开完成章节切换。",
+  "useWhen": "两个完整章节明确交接，需要从中央揭出新内容时使用。",
+  "avoidWhen": "同一操作连续过程默认硬切；后面不要立刻再接转场卡。预置文案、数据、品牌或素材与口播不符时，换可编辑模板；不要叠在另一段完整画面上。",
+  "kind": "composition",
+  "version": 1,
+  "entry": "index.html",
+  "duration": 5.0,
+  "createdAt": "2026-09-19T01:33:34+08:00",
+  "defaults": {
+    "width": 1920,
+    "height": 1080,
+    "duration": 5.0
+  },
+  "parameterSchema": [],
+  "mediaFields": [],
+  "inputs": [
+    "无工作台可填的文案、数据、颜色或素材参数，按当前固定演示播放。",
+    "画幅固定为 1920×1080，带背景整段使用，不是透明叠加层；不支持直接改宽高转竖屏。",
+    "duration 为当前完整动画时长；排片裁短须避开未完成动作，阅读不足时在清晰稳定段另留停顿。"
+  ],
+  "outputState": "浅底新列表页铺满，左右旧页已离开，左侧深色导航保留；直接接新列表的说明或局部近景。",
+  "posterSec": 2.25,
+  "thumbnail": "thumbnail.jpg",
+  "referenceVideo": "video-shotcraft/demos/transition/page-turn-transitions/BarnDoorSplit.tsx",
+  "sourceId": "page-turn-transitions--barn-door-split",
+  "sourceStem": "BarnDoorSplit",
+  "preview": "preview.mp4",
+  "liveEntry": "index.html"
+}

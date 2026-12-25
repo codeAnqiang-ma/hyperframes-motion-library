@@ -1,0 +1,33 @@
+{
+  "id": "before-after-slider-scrub",
+  "stem": "BeforeAfterSliderScrub",
+  "upstreamCommit": "1266a3ec4831289c4d893d42dd5102723658039a",
+  "upstreamRepo": "https://github.com/Vincentwei1021/video-shotcraft",
+  "source": "demos/data/before-after-slider-scrub/BeforeAfterSliderScrub.tsx",
+  "category": "data",
+  "sourceCard": "before-after-slider-scrub",
+  "sourceStyle": "before-after-slider-scrub",
+  "sourceStyleCandidates": [
+    "before-after-slider-scrub"
+  ],
+  "chosenVersion": "第一版",
+  "chosenVersionKey": "v1",
+  "upstreamName": "前后对比拉杆",
+  "durationInFrames": 150,
+  "durationConst": "BEFORE_AFTER_SLIDER_SCRUB_DURATION",
+  "durationSource": "export",
+  "cardDocDurationInFrames": null,
+  "fps": 30,
+  "width": 1920,
+  "height": 1080,
+  "status": "generated",
+  "description": "前后对比拉杆——\"处理前/后\"两版叠放，分割杆先猛甩后慢扫，杆过处新版\"显影\"揭出",
+  "useWhen": "AI 增强/优化/重构类功能的效果对比段落（\"用前 vs 用后\"一镜讲清）",
+  "brandReplacement": [
+    "源码闭包引用 _fixtures/Brand.tsx（标志、字标、品牌色或文案库），已换成中性占位品牌件",
+    "_fixtures/Fixtures.tsx：video-shotcraft -> Brand",
+    "_fixtures/Fixtures.tsx：video-shotcraft -> Brand"
+  ],
+  "generation": "Source arithmetic retained; JSX lowered to native DOM descriptors; paused GSAP timeline drives absolute source frame. No React renderer or Remotion player. Numeric helpers (interpolate, interpolateColors, spring, Easing) are an independent implementation; no Remotion code is included. v2: generic hook shims, Brand.tsx replaced by neutral placeholder, brand and product names in text literals replaced.",
+  "libraryId": "shotcraft-before-after-slider-scrub"
+}

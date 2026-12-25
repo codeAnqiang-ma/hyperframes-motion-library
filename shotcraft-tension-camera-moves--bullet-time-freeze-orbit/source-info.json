@@ -1,0 +1,32 @@
+{
+  "id": "tension-camera-moves--bullet-time-freeze-orbit",
+  "stem": "BulletTimeFreezeOrbit",
+  "upstreamCommit": "1266a3ec4831289c4d893d42dd5102723658039a",
+  "upstreamRepo": "https://github.com/Vincentwei1021/video-shotcraft",
+  "source": "demos/camera/tension-camera-moves/BulletTimeFreezeOrbit.tsx",
+  "category": "camera",
+  "sourceCard": "tension-camera-moves",
+  "sourceStyle": "bullet-time-freeze-orbit",
+  "sourceStyleCandidates": [
+    "bullet-time-freeze-orbit",
+    "pull-back-isolation"
+  ],
+  "chosenVersion": "第二版",
+  "chosenVersionKey": "after",
+  "upstreamName": "冻结环绕",
+  "durationInFrames": 170,
+  "durationConst": "BULLET_TIME_FREEZE_ORBIT_DURATION",
+  "durationSource": "export",
+  "cardDocDurationInFrames": null,
+  "fps": 30,
+  "width": 1920,
+  "height": 1080,
+  "status": "generated",
+  "description": "图表生长到一半全冻住，相机绕悬停的 UI 平面 rotateY 扫 55° 再回，时间恢复接着长完",
+  "useWhen": "情绪节点（震撼/收束）的运镜语言；与 space-camera-moves 的\"炫技大动作\"互补——这两式动作小、情绪重",
+  "brandReplacement": [
+    "源码闭包引用 _fixtures/Brand.tsx（标志、字标、品牌色或文案库），已换成中性占位品牌件；入口文件直接画了标志或字标"
+  ],
+  "generation": "Source arithmetic retained; JSX lowered to native DOM descriptors; paused GSAP timeline drives absolute source frame. No React renderer or Remotion player. Numeric helpers (interpolate, interpolateColors, spring, Easing) are an independent implementation; no Remotion code is included. v2: generic hook shims, Brand.tsx replaced by neutral placeholder, brand and product names in text literals replaced.",
+  "libraryId": "shotcraft-tension-camera-moves--bullet-time-freeze-orbit"
+}

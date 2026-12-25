@@ -1,0 +1,48 @@
+{
+  "schemaVersion": 1,
+  "id": "shotcraft-depth-layer-moves--multiplane-real",
+  "name": "多层卡片以不同速度横移",
+  "description": "近、中、远层卡片按不同速度横向滑动，平面页面出现纵深。整段横屏镜头，独占时间。",
+  "category": "运镜与空间",
+  "tags": [
+    "shotcraft复刻",
+    "camera",
+    "depth-layer-moves",
+    "整段镜头",
+    "多层卡片以不同速度横移",
+    "固定演示内容",
+    "非透明叠加",
+    "能量中"
+  ],
+  "roles": [
+    "media-showcase"
+  ],
+  "roleNotes": "与主体钉住的背景膨胀相比，靠层间速度差展示空间。",
+  "useWhen": "资料集合需要有层次但不必逐条读时使用。",
+  "avoidWhen": "不能当严格二维位置示意；后面不要继续同类视差移动。预置文案、数据、品牌或素材与口播不符时，换可编辑模板；不要叠在另一段完整画面上。",
+  "kind": "composition",
+  "version": 1,
+  "entry": "index.html",
+  "duration": 4.5,
+  "createdAt": "2026-09-19T13:10:00+08:00",
+  "defaults": {
+    "width": 1920,
+    "height": 1080,
+    "duration": 4.5
+  },
+  "parameterSchema": [],
+  "mediaFields": [],
+  "inputs": [
+    "无工作台可填的文案、数据、颜色或素材参数，按当前固定演示播放。",
+    "画幅固定为 1920×1080，带背景整段使用，不是透明叠加层；不支持直接改宽高转竖屏。",
+    "duration 为当前完整动画时长；排片裁短须避开未完成动作，阅读不足时在清晰稳定段另留停顿。"
+  ],
+  "outputState": "浅底多层卡仍呈横向错位移动，中央层较清楚，近远层偏虚；在清晰卡经过中央时接其静态近景，避免反向运动。",
+  "posterSec": 2.02,
+  "thumbnail": "thumbnail.jpg",
+  "referenceVideo": "video-shotcraft/demos/camera/depth-layer-moves/MultiplaneReal.tsx",
+  "sourceId": "depth-layer-moves--multiplane-real",
+  "sourceStem": "MultiplaneReal",
+  "preview": "preview.mp4",
+  "liveEntry": "index.html"
+}

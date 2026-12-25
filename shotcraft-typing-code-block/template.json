@@ -1,0 +1,50 @@
+{
+  "schemaVersion": 1,
+  "id": "shotcraft-typing-code-block",
+  "name": "代码逐字打出后接受 AI 补全",
+  "description": "紫粉暗场里一个大编辑器，带文件标签、行号和当前行高亮。前三行代码逐字打出并保持语法着色，随后两行灰色斜体的 AI 补全建议逐行淡入，光标旁弹出 Tab 键帽并按下，建议从左到右上色，底部状态栏亮起 Compiled · 0 errors。整段横屏镜头，独占时间。",
+  "category": "字效",
+  "tags": [
+    "shotcraft复刻",
+    "typography",
+    "typing-code-block",
+    "整段镜头",
+    "固定演示内容",
+    "非透明叠加",
+    "代码逐字打出后接受 AI 补全",
+    "能量中",
+    "本机优化"
+  ],
+  "roles": [
+    "compare",
+    "media-showcase"
+  ],
+  "roleNotes": "把逐字打字和逐行淡入两种揭示串进一个编辑器里，讲的是写代码时接受 AI 补全，不再是双栏对照。",
+  "useWhen": "讲 AI 写代码、代码补全、Tab 一下补出一段；需要展示一小段真实感代码时。",
+  "avoidWhen": "代码是写死的 TypeScript 示例，和口播讲的语言、框架不符时先改内容；代码超过 6 行不要用。",
+  "kind": "composition",
+  "version": 2,
+  "entry": "index.html",
+  "duration": 5.0,
+  "createdAt": "2026-10-31T21:00:00+08:00",
+  "defaults": {
+    "width": 1920,
+    "height": 1080,
+    "duration": 5.0
+  },
+  "parameterSchema": [],
+  "mediaFields": [],
+  "inputs": [
+    "画面里的英文文案和数字是占位内容，用 studio_get_template 读 contentSchema 后按口播替换。",
+    "画幅固定为 1920×1080，带背景整段使用，不是透明叠加层；不支持直接改宽高转竖屏。",
+    "duration 为当前完整动画时长；排片裁短须避开未完成动作，阅读不足时在清晰稳定段另留停顿。"
+  ],
+  "outputState": "结束帧：编辑器里 6 行代码全部着色，光标停在最后一行，状态栏显示编译通过，画面停稳。",
+  "posterSec": 4.6,
+  "thumbnail": "thumbnail.jpg",
+  "referenceVideo": "video-shotcraft/demos/typography/typing-code-block/TypingCodeBlock.tsx",
+  "sourceId": "typing-code-block",
+  "sourceStem": "TypingCodeBlock",
+  "liveEntry": "index.html",
+  "optimizedFrom": "上游 video-shotcraft e1d15d9^ 原版 TypingCodeBlock，2026-10-31 本机按上游第二轮打磨标准重做"
+}

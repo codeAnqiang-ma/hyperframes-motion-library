@@ -1,0 +1,53 @@
+{
+  "schemaVersion": 1,
+  "id": "shotcraft-timeline-travel",
+  "name": "时间线穿行",
+  "description": "时间轴横移——镜头沿水平刻度轴加速掠过版本刻度，每过一格卡片弹立短停，末刻度急停推近。本卡取其中 TimelineTravel 这一式。整段横屏镜头，独占时间。",
+  "category": "数据与指标",
+  "tags": [
+    "shotcraft复刻",
+    "shotcraft-v2",
+    "data",
+    "timeline-travel",
+    "整段镜头",
+    "时间线穿行",
+    "固定演示内容",
+    "非透明叠加",
+    "能量中高",
+    "上游第一版"
+  ],
+  "roles": [
+    "compare"
+  ],
+  "upstreamRoles": [
+    "data"
+  ],
+  "roleNotes": "把产品的版本史拍成一次沿时间轴的旅行（《反恐王国》片头判例）：镜头缓起->冲刺->急刹三段变速横移，v1.0/v2.0/v3.0 刻度依次掠过，每过一格对应卡片从刻度线上 spring 弹立——历史在窗外闪过，急停在“今天”并推近。",
+  "useWhen": "changelog、里程碑、发展史段落（“我们一直在发货”的另一种拍法）；与 scroll-brake-moves 分工：那卡是纵向列表急刹，本卡是横向时间旅行。",
+  "avoidWhen": "演示数据是固定值，不能当作真实数据展示；不要连续接另一段图表入场。预置文案、数据、品牌或素材与口播不符时，换可编辑模板；不要叠在另一段完整画面上。",
+  "kind": "composition",
+  "version": 2,
+  "entry": "index.html",
+  "duration": 5.3333,
+  "createdAt": "2026-10-31T12:00:00+08:00",
+  "defaults": {
+    "width": 1920,
+    "height": 1080,
+    "duration": 5.3333
+  },
+  "parameterSchema": [],
+  "mediaFields": [],
+  "inputs": [
+    "无工作台可填的文案、数据、颜色或素材参数，按当前固定演示播放。",
+    "画幅固定为 1920×1080，带背景整段使用，不是透明叠加层；不支持直接改宽高转竖屏。",
+    "duration 为当前完整动画时长；排片裁短须避开未完成动作，阅读不足时在清晰稳定段另留停顿。",
+    "画面里的品牌标志、字标和宣传文案是中性占位（几何标志加 Brand 字样），实际使用前按需要换成自己的品牌。"
+  ],
+  "outputState": "结束帧：末刻度急停推近。末段画面基本停稳，可以直接接下一镜。",
+  "posterSec": 3.97,
+  "thumbnail": "thumbnail.jpg",
+  "referenceVideo": "demos/data/timeline-travel/TimelineTravel.tsx",
+  "sourceId": "timeline-travel",
+  "sourceStem": "TimelineTravel",
+  "liveEntry": "index.html"
+}

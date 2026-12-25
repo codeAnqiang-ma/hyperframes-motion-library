@@ -1,0 +1,23 @@
+{
+  "id": "particle-sand-fill",
+  "stem": "ParticleSandFill",
+  "source": "video-shotcraft/demos/data/particle-sand-fill/ParticleSandFill.tsx",
+  "category": "data",
+  "sourceCard": "particle-sand-fill",
+  "sourceStyleCandidates": [
+    "particle-sand-fill"
+  ],
+  "durationInFrames": 150,
+  "fps": 30,
+  "width": 1920,
+  "height": 1080,
+  "status": "rendered-reviewed",
+  "description": "粒子落斗成柱——柱状图不长高而是\"下雨下出来\"：方点粒子逐颗坠落堆积成柱，堆满凝成实体+数值弹出",
+  "useWhen": "柱状图/量级对比入场；讲\"积累/汇聚\"语义的数据段落",
+  "registryDurationInFrames": 150,
+  "durationAdjusted": false,
+  "durationSource": "default",
+  "generation": "Source arithmetic retained; JSX lowered to native DOM descriptors; paused GSAP timeline drives absolute source frame. No React renderer or Remotion player. Numeric helpers (interpolate, interpolateColors, spring, Easing) are an independent implementation; no Remotion code is included.",
+  "verification": "verification/particle-sand-fill.json",
+  "preview": "previews/particle-sand-fill.mp4"
+}

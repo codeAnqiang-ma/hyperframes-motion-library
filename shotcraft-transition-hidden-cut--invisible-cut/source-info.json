@@ -1,0 +1,35 @@
+{
+  "id": "transition-hidden-cut--invisible-cut",
+  "stem": "InvisibleCut",
+  "upstreamCommit": "1266a3ec4831289c4d893d42dd5102723658039a",
+  "upstreamRepo": "https://github.com/Vincentwei1021/video-shotcraft",
+  "source": "demos/transition/transition-hidden-cut/InvisibleCut.tsx",
+  "category": "transition",
+  "sourceCard": "transition-hidden-cut",
+  "sourceStyle": "invisible-cut",
+  "sourceStyleCandidates": [
+    "invisible-cut",
+    "versus-slam",
+    "light-leak-burn"
+  ],
+  "chosenVersion": "第二版",
+  "chosenVersionKey": "after",
+  "upstreamName": "前景遮挡隐形切",
+  "durationInFrames": 110,
+  "durationConst": "INVISIBLE_CUT_DURATION",
+  "durationSource": "export",
+  "cardDocDurationInFrames": null,
+  "fps": 30,
+  "width": 1920,
+  "height": 1080,
+  "status": "generated",
+  "description": "一张超画幅卡片带重运动模糊贴脸横扫，糊满全屏的遮挡帧内背景 A→B 硬切，卡片飞出观众以为还是同一镜",
+  "useWhen": "两镜衔接处需要\"无痕换景\"或\"仪式感开屏\"时（技法卡，与 shot-transitions 三式同层选型）",
+  "brandReplacement": [
+    "源码闭包引用 _fixtures/Brand.tsx（标志、字标、品牌色或文案库），已换成中性占位品牌件；入口文件直接画了标志或字标",
+    "transition/transition-hidden-cut/InvisibleCut.tsx：Direct the film. -> Start the work.",
+    "transition/transition-hidden-cut/InvisibleCut.tsx：MP4 and JianYing project saved to your folder -> MP4 and editor project saved to your folder"
+  ],
+  "generation": "Source arithmetic retained; JSX lowered to native DOM descriptors; paused GSAP timeline drives absolute source frame. No React renderer or Remotion player. Numeric helpers (interpolate, interpolateColors, spring, Easing) are an independent implementation; no Remotion code is included. v2: generic hook shims, Brand.tsx replaced by neutral placeholder, brand and product names in text literals replaced.",
+  "libraryId": "shotcraft-transition-hidden-cut--invisible-cut"
+}

@@ -1,0 +1,25 @@
+{
+  "id": "trailer-grammar-moves--card-footage-cadence",
+  "stem": "CardFootageCadence",
+  "source": "video-shotcraft/demos/rhythm/trailer-grammar-moves/CardFootageCadence.tsx",
+  "category": "rhythm",
+  "sourceCard": "trailer-grammar-moves",
+  "sourceStyleCandidates": [
+    "trailer-bumper",
+    "card-footage-cadence",
+    "smash-cut"
+  ],
+  "durationInFrames": 150,
+  "fps": 30,
+  "width": 1920,
+  "height": 1080,
+  "status": "rendered-reviewed",
+  "description": "预告片语法三式——trailer-bumper 前置速剪钩子、card-footage-cadence 字卡穿插对话、smash-cut 猛切入定",
+  "useWhen": "预告片的三个结构性时刻：开场怎么钩（A）、中段怎么对话（B）、高潮怎么收（C）；三式合用即一支预告片的骨架",
+  "registryDurationInFrames": 150,
+  "durationAdjusted": false,
+  "durationSource": "default",
+  "generation": "Source arithmetic retained; JSX lowered to native DOM descriptors; paused GSAP timeline drives absolute source frame. No React renderer or Remotion player. Numeric helpers (interpolate, interpolateColors, spring, Easing) are an independent implementation; no Remotion code is included.",
+  "verification": "verification/trailer-grammar-moves--card-footage-cadence.json",
+  "preview": "previews/trailer-grammar-moves--card-footage-cadence.mp4"
+}

@@ -1,0 +1,31 @@
+{
+  "id": "stroke-segment-build",
+  "stem": "StrokeSegmentBuild",
+  "upstreamCommit": "1266a3ec4831289c4d893d42dd5102723658039a",
+  "upstreamRepo": "https://github.com/Vincentwei1021/video-shotcraft",
+  "source": "demos/opening/stroke-segment-build/StrokeSegmentBuild.tsx",
+  "category": "opening",
+  "sourceCard": "stroke-segment-build",
+  "sourceStyle": "stroke-segment-build",
+  "sourceStyleCandidates": [
+    "stroke-segment-build"
+  ],
+  "chosenVersion": "第二版",
+  "chosenVersionKey": "after",
+  "upstreamName": "描边分段构建",
+  "durationInFrames": 165,
+  "durationConst": "STROKE_SEGMENT_BUILD_DURATION",
+  "durationSource": "export",
+  "cardDocDurationInFrames": 165,
+  "fps": 30,
+  "width": 1920,
+  "height": 1080,
+  "status": "generated",
+  "description": "断笔成字——标题拆成十几段互不相连的笔画乱序逐段点亮，前 70% 不可读，末段落位瞬间语义\"啪\"地成立",
+  "useWhen": "开场吊悬念的产品名/大数字揭晓；一支片 ≤1 次；与 type-assembly/draw-svg-trace 分工：那些是\"看着字被组装/描画\"，本卡是\"意义延迟揭晓\"",
+  "brandReplacement": [
+    "源码闭包引用 _fixtures/Brand.tsx（标志、字标、品牌色或文案库），已换成中性占位品牌件"
+  ],
+  "generation": "Source arithmetic retained; JSX lowered to native DOM descriptors; paused GSAP timeline drives absolute source frame. No React renderer or Remotion player. Numeric helpers (interpolate, interpolateColors, spring, Easing) are an independent implementation; no Remotion code is included. v2: generic hook shims, Brand.tsx replaced by neutral placeholder, brand and product names in text literals replaced.",
+  "libraryId": "shotcraft-stroke-segment-build"
+}

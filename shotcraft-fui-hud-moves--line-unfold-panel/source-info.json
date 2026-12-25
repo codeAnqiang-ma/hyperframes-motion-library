@@ -1,0 +1,24 @@
+{
+  "id": "fui-hud-moves--line-unfold-panel",
+  "stem": "LineUnfoldPanel",
+  "source": "video-shotcraft/demos/effects/fui-hud-moves/LineUnfoldPanel.tsx",
+  "category": "effects",
+  "sourceCard": "fui-hud-moves",
+  "sourceStyleCandidates": [
+    "line-unfold-panel",
+    "reticle-lock-on"
+  ],
+  "durationInFrames": 150,
+  "fps": 30,
+  "width": 1920,
+  "height": 1080,
+  "status": "rendered-reviewed",
+  "description": "FUI/HUD 两式——line-unfold-panel 一线展面（线→面 CRT 语法）与 reticle-lock-on 准星咬合（取景框飞入锁定目标）",
+  "useWhen": "暗场/科技感段落的面板入退场用 A；任何\"看这里\"的目标点名用 B（替代箭头圈红，画面不冻结）",
+  "registryDurationInFrames": 150,
+  "durationAdjusted": false,
+  "durationSource": "default",
+  "generation": "Source arithmetic retained; JSX lowered to native DOM descriptors; paused GSAP timeline drives absolute source frame. No React renderer or Remotion player. Numeric helpers (interpolate, interpolateColors, spring, Easing) are an independent implementation; no Remotion code is included.",
+  "verification": "verification/fui-hud-moves--line-unfold-panel.json",
+  "preview": "previews/fui-hud-moves--line-unfold-panel.mp4"
+}

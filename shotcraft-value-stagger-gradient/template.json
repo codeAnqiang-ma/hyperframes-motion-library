@@ -1,0 +1,50 @@
+{
+  "schemaVersion": 1,
+  "id": "shotcraft-value-stagger-gradient",
+  "name": "数值梯度铺开",
+  "description": "16 根柱入场时 delay 是时间错峰，同时高度、色相、位移、模糊四个属性各自铺成从首到末的数值梯度；第二拍把错峰原点换成中心，脉冲幅度以中心为最大重新铺开。本卡取其中 ValueStaggerGradient 这一式。整段横屏镜头，独占时间。",
+  "category": "界面登场与陈列",
+  "tags": [
+    "shotcraft复刻",
+    "shotcraft-v2",
+    "ui-entrance",
+    "value-stagger-gradient",
+    "整段镜头",
+    "数值梯度铺开",
+    "固定演示内容",
+    "非透明叠加",
+    "能量中高",
+    "上游第一版"
+  ],
+  "roles": [
+    "media-showcase"
+  ],
+  "roleNotes": "stagger 通常只被用来错开时间。",
+  "useWhen": "技法演示与参数化能力的展示镜头；也可直接当数据、频谱、均衡器类界面的入场。",
+  "avoidWhen": "不适合逐条细读界面内容；不要接另一段同类陈列入场。预置文案、数据、品牌或素材与口播不符时，换可编辑模板；不要叠在另一段完整画面上。",
+  "kind": "composition",
+  "version": 2,
+  "entry": "index.html",
+  "duration": 5.0,
+  "createdAt": "2026-10-31T12:00:00+08:00",
+  "defaults": {
+    "width": 1920,
+    "height": 1080,
+    "duration": 5.0
+  },
+  "parameterSchema": [],
+  "mediaFields": [],
+  "inputs": [
+    "无工作台可填的文案、数据、颜色或素材参数，按当前固定演示播放。",
+    "画幅固定为 1920×1080，带背景整段使用，不是透明叠加层；不支持直接改宽高转竖屏。",
+    "duration 为当前完整动画时长；排片裁短须避开未完成动作，阅读不足时在清晰稳定段另留停顿。",
+    "画面里的品牌标志、字标和宣传文案是中性占位（几何标志加 Brand 字样），实际使用前按需要换成自己的品牌。"
+  ],
+  "outputState": "结束帧：脉冲幅度以中心为最大重新铺开。末段画面基本停稳，可以直接接下一镜。",
+  "posterSec": 3.73,
+  "thumbnail": "thumbnail.jpg",
+  "referenceVideo": "demos/ui-entrance/value-stagger-gradient/ValueStaggerGradient.tsx",
+  "sourceId": "value-stagger-gradient",
+  "sourceStem": "ValueStaggerGradient",
+  "liveEntry": "index.html"
+}

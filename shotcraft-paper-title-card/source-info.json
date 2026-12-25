@@ -1,0 +1,29 @@
+{
+  "id": "paper-title-card",
+  "stem": "PaperTitleCard",
+  "upstreamCommit": "1266a3ec4831289c4d893d42dd5102723658039a",
+  "upstreamRepo": "https://github.com/Vincentwei1021/video-shotcraft",
+  "source": "demos/typography/paper-title-card/PaperTitleCard.tsx",
+  "category": "typography",
+  "sourceCard": "paper-title-card",
+  "sourceStyle": "paper-title-card",
+  "sourceStyleCandidates": [
+    "paper-title-card"
+  ],
+  "chosenVersion": "原版",
+  "chosenVersionKey": "before",
+  "upstreamName": "纸张标题卡",
+  "durationInFrames": 55,
+  "durationConst": "PAPER_TITLE_CARD_DURATION",
+  "durationSource": "export",
+  "cardDocDurationInFrames": null,
+  "fps": 30,
+  "width": 1920,
+  "height": 1080,
+  "status": "generated",
+  "description": "一句话逐词压印上纸、一个词标强调色斜体、短划线收束",
+  "useWhen": "章节转场/价值主张字卡；重要功能出场前的引导卡；全片呼吸位",
+  "brandReplacement": [],
+  "generation": "Source arithmetic retained; JSX lowered to native DOM descriptors; paused GSAP timeline drives absolute source frame. No React renderer or Remotion player. Numeric helpers (interpolate, interpolateColors, spring, Easing) are an independent implementation; no Remotion code is included. v2: generic hook shims, Brand.tsx replaced by neutral placeholder, brand and product names in text literals replaced.",
+  "libraryId": "shotcraft-paper-title-card"
+}

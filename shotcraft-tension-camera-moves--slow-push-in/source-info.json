@@ -1,0 +1,12 @@
+{
+  "id": "tension-camera-moves--slow-push-in",
+  "stem": "SlowPushIn",
+  "source": "SlowPushIn.tsx",
+  "durationInFrames": 170,
+  "durationConst": "SLOW_PUSH_IN_DURATION",
+  "fps": 30,
+  "width": 1920,
+  "height": 1080,
+  "libraryId": "shotcraft-tension-camera-moves--slow-push-in",
+  "optimizedBy": "anchor 本机优化（2026-10-31），原版取自上游 e1d15d9^，按上游 shot-polish/BRIEF.md 第二轮标准重做"
+}

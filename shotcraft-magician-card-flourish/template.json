@@ -1,0 +1,55 @@
+{
+  "schemaVersion": 1,
+  "id": "shotcraft-magician-card-flourish",
+  "name": "魔术卡弹射",
+  "description": "午夜蓝暗场上蓝色星芒闪现 0.3s（X 形针状光束旋转 90°+中心辉光放射小光芒），卡片从闪光点弹射而出——极速自旋弧线飞向镜头、自旋随靠近衰减、瞬间硬定格（卡高 86% 画高）、光脉冲 + sheen 扫光，右侧文案随后逐行揭示。本卡取其中 MagicianCardFlourish 这一式。整段横屏镜头，独占时间。",
+  "category": "开场与品牌",
+  "tags": [
+    "shotcraft复刻",
+    "shotcraft-v2",
+    "opening",
+    "magician-card-flourish",
+    "整段镜头",
+    "魔术卡弹射",
+    "固定演示内容",
+    "非透明叠加",
+    "能量高",
+    "上游第二版"
+  ],
+  "roles": [
+    "hook",
+    "overlay-type"
+  ],
+  "upstreamRoles": [
+    "hook",
+    "title"
+  ],
+  "roleNotes": "魔术师甩牌：一道蓝色星芒闪过，卡片仿佛从光里被变出来——从画面中心极远处（视觉上一个小点）弹射而出，沿弧线极速自旋飞向镜头，到达中心瞬间硬定格成近满幅展示。",
+  "useWhen": "单张卡片、海报、封面的魔术性登场（片头主视觉、产品卡揭晓）；纯黑暗场；需要“变出来”仪式感的爆点。",
+  "avoidWhen": "不要放在片中段落之间当过场；不要紧接另一段开场镜头。预置文案、数据、品牌或素材与口播不符时，换可编辑模板；不要叠在另一段完整画面上。",
+  "kind": "composition",
+  "version": 2,
+  "entry": "index.html",
+  "duration": 5.2,
+  "createdAt": "2026-10-31T12:00:00+08:00",
+  "defaults": {
+    "width": 1920,
+    "height": 1080,
+    "duration": 5.2
+  },
+  "parameterSchema": [],
+  "mediaFields": [],
+  "inputs": [
+    "无工作台可填的文案、数据、颜色或素材参数，按当前固定演示播放。",
+    "画幅固定为 1920×1080，带背景整段使用，不是透明叠加层；不支持直接改宽高转竖屏。",
+    "duration 为当前完整动画时长；排片裁短须避开未完成动作，阅读不足时在清晰稳定段另留停顿。",
+    "画面里的品牌标志、字标和宣传文案是中性占位（几何标志加 Brand 字样），实际使用前按需要换成自己的品牌。"
+  ],
+  "outputState": "结束帧：右侧文案随后逐行揭示。末段画面基本停稳，可以直接接下一镜。",
+  "posterSec": 4.3,
+  "thumbnail": "thumbnail.jpg",
+  "referenceVideo": "demos/opening/magician-card-flourish/MagicianCardFlourish.tsx",
+  "sourceId": "magician-card-flourish",
+  "sourceStem": "MagicianCardFlourish",
+  "liveEntry": "index.html"
+}

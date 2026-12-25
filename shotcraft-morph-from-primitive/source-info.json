@@ -1,0 +1,23 @@
+{
+  "id": "morph-from-primitive",
+  "stem": "MorphFromPrimitive",
+  "source": "video-shotcraft/demos/ui-entrance/morph-from-primitive/MorphFromPrimitive.tsx",
+  "category": "ui-entrance",
+  "sourceCard": "morph-from-primitive",
+  "sourceStyleCandidates": [
+    "morph-from-primitive"
+  ],
+  "durationInFrames": 150,
+  "fps": 30,
+  "width": 1920,
+  "height": 1080,
+  "status": "rendered-reviewed",
+  "description": "原型变形——正圆呼吸一拍（anticipation）后 SVG path 插值 24f 长成圆角卡轮廓，内容淡入",
+  "useWhen": "图形/图标/卡轮廓类主体的入场；logo→UI 容器的经典原语",
+  "registryDurationInFrames": 20,
+  "durationAdjusted": true,
+  "durationSource": "card",
+  "generation": "Source arithmetic retained; JSX lowered to native DOM descriptors; paused GSAP timeline drives absolute source frame. No React renderer or Remotion player. Numeric helpers (interpolate, interpolateColors, spring, Easing) are an independent implementation; no Remotion code is included.",
+  "verification": "verification/morph-from-primitive.json",
+  "preview": "previews/morph-from-primitive.mp4"
+}

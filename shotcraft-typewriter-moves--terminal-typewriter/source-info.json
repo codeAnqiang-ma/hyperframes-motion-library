@@ -1,0 +1,12 @@
+{
+  "id": "typewriter-moves--terminal-typewriter",
+  "stem": "TerminalTypewriter",
+  "source": "TerminalTypewriter.tsx",
+  "durationInFrames": 150,
+  "durationConst": "TERMINAL_TYPEWRITER_DURATION",
+  "fps": 30,
+  "width": 1920,
+  "height": 1080,
+  "libraryId": "shotcraft-typewriter-moves--terminal-typewriter",
+  "optimizedBy": "anchor 本机优化（2026-10-31），原版取自上游 e1d15d9^，按上游 shot-polish/BRIEF.md 第二轮标准重做"
+}

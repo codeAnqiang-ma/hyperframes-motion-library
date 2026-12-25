@@ -1,0 +1,36 @@
+{
+  "id": "print-texture-transitions",
+  "stem": "InkBleedReveal",
+  "upstreamCommit": "1266a3ec4831289c4d893d42dd5102723658039a",
+  "upstreamRepo": "https://github.com/Vincentwei1021/video-shotcraft",
+  "source": "demos/transition/print-texture-transitions/InkBleedReveal.tsx",
+  "category": "transition",
+  "sourceCard": "print-texture-transitions",
+  "sourceStyle": "ink-bleed-reveal",
+  "sourceStyleCandidates": [
+    "ink-bleed-reveal"
+  ],
+  "chosenVersion": "第一版",
+  "chosenVersionKey": "v1",
+  "upstreamName": "墨渗揭示",
+  "durationInFrames": 130,
+  "durationConst": "INK_BLEED_REVEAL_DURATION",
+  "durationSource": "export",
+  "cardDocDurationInFrames": null,
+  "fps": 30,
+  "width": 1920,
+  "height": 1080,
+  "status": "generated",
+  "description": "印刷质感转场——ink-bleed-reveal 墨渗揭示（须状渗边洇开吃掉旧景）",
+  "useWhen": "换景接缝的纸墨审美款；与交棒三式/穿越式并列的第三族——\"介质显影\"型转场",
+  "brandReplacement": [
+    "源码闭包引用 _fixtures/Brand.tsx（标志、字标、品牌色或文案库），已换成中性占位品牌件",
+    "transition/print-texture-transitions/InkBleedReveal.tsx：Frame motion. -> Brand line.",
+    "transition/print-texture-transitions/InkBleedReveal.tsx：Craft the shot. -> Your line here.",
+    "transition/print-texture-transitions/InkBleedReveal.tsx：Every shot, tuned in one place. -> Every part, shown in one place.",
+    "_fixtures/Fixtures.tsx：video-shotcraft -> Brand",
+    "_fixtures/Fixtures.tsx：video-shotcraft -> Brand"
+  ],
+  "generation": "Source arithmetic retained; JSX lowered to native DOM descriptors; paused GSAP timeline drives absolute source frame. No React renderer or Remotion player. Numeric helpers (interpolate, interpolateColors, spring, Easing) are an independent implementation; no Remotion code is included. v2: generic hook shims, Brand.tsx replaced by neutral placeholder, brand and product names in text literals replaced.",
+  "libraryId": "shotcraft-print-texture-transitions"
+}

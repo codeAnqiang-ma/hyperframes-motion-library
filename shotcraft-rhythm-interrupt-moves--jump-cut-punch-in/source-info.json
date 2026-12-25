@@ -1,0 +1,24 @@
+{
+  "id": "rhythm-interrupt-moves--jump-cut-punch-in",
+  "stem": "JumpCutPunchIn",
+  "source": "video-shotcraft/demos/rhythm/rhythm-interrupt-moves/JumpCutPunchIn.tsx",
+  "category": "rhythm",
+  "sourceCard": "rhythm-interrupt-moves",
+  "sourceStyleCandidates": [
+    "jump-cut-punch-in",
+    "strobe-black-frames"
+  ],
+  "durationInFrames": 150,
+  "fps": 30,
+  "width": 1920,
+  "height": 1080,
+  "status": "rendered-reviewed",
+  "description": "打断节奏两式——jump-cut-punch-in 三级跳切推近、strobe-black-frames 频闪黑帧",
+  "useWhen": "用\"打断连续性\"本身当节奏器：顿挫推近（B）、窒息逼近（C）；与 beat-cut-moves（切点排布）、montage-rhythm（段落呼吸）互补",
+  "registryDurationInFrames": 150,
+  "durationAdjusted": false,
+  "durationSource": "default",
+  "generation": "Source arithmetic retained; JSX lowered to native DOM descriptors; paused GSAP timeline drives absolute source frame. No React renderer or Remotion player. Numeric helpers (interpolate, interpolateColors, spring, Easing) are an independent implementation; no Remotion code is included.",
+  "verification": "verification/rhythm-interrupt-moves--jump-cut-punch-in.json",
+  "preview": "previews/rhythm-interrupt-moves--jump-cut-punch-in.mp4"
+}

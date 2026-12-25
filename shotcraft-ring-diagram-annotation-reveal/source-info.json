@@ -1,0 +1,23 @@
+{
+  "id": "ring-diagram-annotation-reveal",
+  "stem": "RingDiagramAnnotationReveal",
+  "source": "video-shotcraft/demos/data/ring-diagram-annotation-reveal/RingDiagramAnnotationReveal.tsx",
+  "category": "data",
+  "sourceCard": "ring-diagram-annotation-reveal",
+  "sourceStyleCandidates": [
+    "ring-diagram-annotation-reveal"
+  ],
+  "durationInFrames": 190,
+  "fps": 30,
+  "width": 1920,
+  "height": 1080,
+  "status": "rendered-reviewed-with-findings",
+  "description": "全屏主体被圆形窗口收束成同心环图解，分段外环与 12 支向心箭头建立机制，整组随后左移缩小并为四块标题和两级注释让出右栏",
+  "useWhen": "把抽象名词解释成结构图；系统/装置/流程的“主体→机制→注释”镜头；需要先制造沉浸特写、再退成可读说明图的横屏 B-roll",
+  "registryDurationInFrames": 190,
+  "durationAdjusted": false,
+  "durationSource": "export",
+  "generation": "Source arithmetic retained; JSX lowered to native DOM descriptors; paused GSAP timeline drives absolute source frame. No React renderer or Remotion player. Numeric helpers (interpolate, interpolateColors, spring, Easing) are an independent implementation; no Remotion code is included.",
+  "verification": "verification/ring-diagram-annotation-reveal.json",
+  "preview": "previews/ring-diagram-annotation-reveal.mp4"
+}

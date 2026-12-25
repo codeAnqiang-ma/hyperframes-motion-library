@@ -1,0 +1,33 @@
+{
+  "id": "magician-card-flourish",
+  "stem": "MagicianCardFlourish",
+  "upstreamCommit": "1266a3ec4831289c4d893d42dd5102723658039a",
+  "upstreamRepo": "https://github.com/Vincentwei1021/video-shotcraft",
+  "source": "demos/opening/magician-card-flourish/MagicianCardFlourish.tsx",
+  "category": "opening",
+  "sourceCard": "magician-card-flourish",
+  "sourceStyle": "magician-card-flourish",
+  "sourceStyleCandidates": [
+    "magician-card-flourish"
+  ],
+  "chosenVersion": "第二版",
+  "chosenVersionKey": "after",
+  "upstreamName": "魔术卡弹射",
+  "durationInFrames": 156,
+  "durationConst": "MAGICIAN_CARD_FLOURISH_DURATION",
+  "durationSource": "export",
+  "cardDocDurationInFrames": 156,
+  "fps": 30,
+  "width": 1920,
+  "height": 1080,
+  "status": "generated",
+  "description": "午夜蓝暗场上蓝色星芒闪现 0.3s（X 形针状光束旋转 90°+中心辉光放射小光芒），卡片从闪光点弹射而出——极速自旋弧线飞向镜头、自旋随靠近衰减、瞬间硬定格（卡高 86% 画高）、光脉冲 + sheen 扫光，右侧文案随后逐行揭示",
+  "useWhen": "单张卡片/海报/封面的魔术性登场（片头主视觉、产品卡揭晓）；纯黑暗场；需要\"变出来\"仪式感的爆点",
+  "brandReplacement": [
+    "源码闭包引用 _fixtures/Brand.tsx（标志、字标、品牌色或文案库），已换成中性占位品牌件；入口文件直接画了标志或字标",
+    "opening/magician-card-flourish/MagicianCardFlourish.tsx：'Craft\\nthe shot.' -> 'Your\\nline here.'",
+    "opening/magician-card-flourish/MagicianCardFlourish.tsx：'Cinematic product videos,\\ncrafted by your agent.' -> 'Placeholder product copy,\\nwritten for a brand.'"
+  ],
+  "generation": "Source arithmetic retained; JSX lowered to native DOM descriptors; paused GSAP timeline drives absolute source frame. No React renderer or Remotion player. Numeric helpers (interpolate, interpolateColors, spring, Easing) are an independent implementation; no Remotion code is included. v2: generic hook shims, Brand.tsx replaced by neutral placeholder, brand and product names in text literals replaced.",
+  "libraryId": "shotcraft-magician-card-flourish"
+}

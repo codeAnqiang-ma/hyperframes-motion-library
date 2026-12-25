@@ -1,0 +1,34 @@
+{
+  "id": "wall-reveal-moves--wireframe-draw-on",
+  "stem": "WireframeDrawOn",
+  "upstreamCommit": "1266a3ec4831289c4d893d42dd5102723658039a",
+  "upstreamRepo": "https://github.com/Vincentwei1021/video-shotcraft",
+  "source": "demos/ui-entrance/wall-reveal-moves/WireframeDrawOn.tsx",
+  "category": "ui-entrance",
+  "sourceCard": "wall-reveal-moves",
+  "sourceStyle": "wireframe-draw-on",
+  "sourceStyleCandidates": [
+    "bento-light-up",
+    "wireframe-draw-on"
+  ],
+  "chosenVersion": "第一版",
+  "chosenVersionKey": "v1",
+  "upstreamName": "蓝图描线成形",
+  "durationInFrames": 150,
+  "durationConst": "WIREFRAME_DRAW_ON_DURATION",
+  "durationSource": "export",
+  "cardDocDurationInFrames": null,
+  "fps": 30,
+  "width": 1920,
+  "height": 1080,
+  "status": "generated",
+  "description": "界面先以 SVG 细线蓝图分组描画，再一条琥珀发光竖线左→右扫过，扫过处线框实体化成真实界面",
+  "useWhen": "功能墙/卡片墙/整页界面的整体亮相；内容已在原位、要\"显形\"而非\"涌入\"的段落",
+  "brandReplacement": [
+    "源码闭包引用 _fixtures/Brand.tsx（标志、字标、品牌色或文案库），已换成中性占位品牌件；入口文件直接画了标志或字标",
+    "_fixtures/Fixtures.tsx：video-shotcraft -> Brand",
+    "_fixtures/Fixtures.tsx：video-shotcraft -> Brand"
+  ],
+  "generation": "Source arithmetic retained; JSX lowered to native DOM descriptors; paused GSAP timeline drives absolute source frame. No React renderer or Remotion player. Numeric helpers (interpolate, interpolateColors, spring, Easing) are an independent implementation; no Remotion code is included. v2: generic hook shims, Brand.tsx replaced by neutral placeholder, brand and product names in text literals replaced.",
+  "libraryId": "shotcraft-wall-reveal-moves--wireframe-draw-on"
+}

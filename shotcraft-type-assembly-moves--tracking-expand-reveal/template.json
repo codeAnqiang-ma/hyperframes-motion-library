@@ -1,0 +1,48 @@
+{
+  "schemaVersion": 1,
+  "id": "shotcraft-type-assembly-moves--tracking-expand-reveal",
+  "name": "紧叠字母舒展字距变清晰",
+  "description": "字母从紧密叠压和模糊状态同步展开，副标题随后出现。整段横屏镜头，独占时间。",
+  "category": "字效",
+  "tags": [
+    "shotcraft复刻",
+    "typography",
+    "type-assembly-moves",
+    "整段镜头",
+    "紧叠字母舒展字距变清晰",
+    "固定演示内容",
+    "非透明叠加",
+    "能量低"
+  ],
+  "roles": [
+    "overlay-type"
+  ],
+  "roleNotes": "与逐字升起相比，整词一同呼吸，语气更舒缓。",
+  "useWhen": "需要安静章节题字、给高能段后留一点阅读空间时使用。",
+  "avoidWhen": "不适合短促重击；默认副标题不符时不能直接充当正文。预置文案、数据、品牌或素材与口播不符时，换可编辑模板；不要叠在另一段完整画面上。",
+  "kind": "composition",
+  "version": 1,
+  "entry": "index.html",
+  "duration": 5.0,
+  "createdAt": "2026-09-19T01:33:34+08:00",
+  "defaults": {
+    "width": 1920,
+    "height": 1080,
+    "duration": 5.0
+  },
+  "parameterSchema": [],
+  "mediaFields": [],
+  "inputs": [
+    "无工作台可填的文案、数据、颜色或素材参数，按当前固定演示播放。",
+    "画幅固定为 1920×1080，带背景整段使用，不是透明叠加层；不支持直接改宽高转竖屏。",
+    "duration 为当前完整动画时长；排片裁短须避开未完成动作，阅读不足时在清晰稳定段另留停顿。"
+  ],
+  "outputState": "浅底中央 BREATHE 大字距标题与细小副标题均清楚；读完接低到中能量内容，不马上砸字。",
+  "posterSec": 2.25,
+  "thumbnail": "thumbnail.jpg",
+  "referenceVideo": "video-shotcraft/demos/typography/type-assembly-moves/TrackingExpandReveal.tsx",
+  "sourceId": "type-assembly-moves--tracking-expand-reveal",
+  "sourceStem": "TrackingExpandReveal",
+  "preview": "preview.mp4",
+  "liveEntry": "index.html"
+}

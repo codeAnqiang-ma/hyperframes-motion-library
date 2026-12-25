@@ -1,0 +1,48 @@
+{
+  "schemaVersion": 1,
+  "id": "shotcraft-beat-cut-moves--beat-cut-accelerando",
+  "name": "硬切间隔递减后收回全页",
+  "description": "多个界面裁切以越来越短的间隔硬切，最后回到全页收住。整段横屏镜头，独占时间。",
+  "category": "节奏与蒙太奇",
+  "tags": [
+    "shotcraft复刻",
+    "rhythm",
+    "beat-cut-moves",
+    "整段镜头",
+    "硬切间隔递减后收回全页",
+    "固定演示内容",
+    "非透明叠加",
+    "能量高"
+  ],
+  "roles": [
+    "emphasis"
+  ],
+  "roleNotes": "区别于同镜头变速，这是多次切点加密；连闪定格则靠白闪突出一个数字。",
+  "useWhen": "冲刺、功能连报后要落一个结论时，切串对齐语气加速段。",
+  "avoidWhen": "上一镜已是高密度快切时不用；切完不要再接撞击或急推。预置文案、数据、品牌或素材与口播不符时，换可编辑模板；不要叠在另一段完整画面上。",
+  "kind": "composition",
+  "version": 1,
+  "entry": "index.html",
+  "duration": 5.0,
+  "createdAt": "2026-09-19T01:33:34+08:00",
+  "defaults": {
+    "width": 1920,
+    "height": 1080,
+    "duration": 5.0
+  },
+  "parameterSchema": [],
+  "mediaFields": [],
+  "inputs": [
+    "无工作台可填的文案、数据、颜色或素材参数，按当前固定演示播放。",
+    "画幅固定为 1920×1080，带背景整段使用，不是透明叠加层；不支持直接改宽高转竖屏。",
+    "duration 为当前完整动画时长；排片裁短须避开未完成动作，阅读不足时在清晰稳定段另留停顿。"
+  ],
+  "outputState": "浅底全页卡片网格重新出现，末段轻推后收住；接低能量的单项解释，留足读结论的停顿。",
+  "posterSec": 2.25,
+  "thumbnail": "thumbnail.jpg",
+  "referenceVideo": "video-shotcraft/demos/rhythm/beat-cut-moves/BeatCutAccelerando.tsx",
+  "sourceId": "beat-cut-moves--beat-cut-accelerando",
+  "sourceStem": "BeatCutAccelerando",
+  "preview": "preview.mp4",
+  "liveEntry": "index.html"
+}

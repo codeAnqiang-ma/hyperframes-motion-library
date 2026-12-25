@@ -1,0 +1,26 @@
+{
+  "id": "tension-camera-moves--dutch-roll-to-level",
+  "stem": "DutchRollToLevel",
+  "source": "video-shotcraft/demos/camera/tension-camera-moves/DutchRollToLevel.tsx",
+  "category": "camera",
+  "sourceCard": "tension-camera-moves",
+  "sourceStyleCandidates": [
+    "bullet-time-freeze-orbit",
+    "dutch-roll-to-level",
+    "slow-push-in",
+    "pull-back-isolation"
+  ],
+  "durationInFrames": 150,
+  "fps": 30,
+  "width": 1920,
+  "height": 1080,
+  "status": "rendered-reviewed",
+  "description": "情绪运镜四式——bullet-time 冻结环绕、dutch-roll 斜角滚正、slow-push 慢推压迫、pull-back 拉远孤立，相机替观众\"感受\"而非\"看\"",
+  "useWhen": "情绪节点（震撼/纠偏/积压/收束）的运镜语言；与 space-camera-moves 的\"炫技大动作\"互补——这四式动作小、情绪重",
+  "registryDurationInFrames": 150,
+  "durationAdjusted": false,
+  "durationSource": "default",
+  "generation": "Source arithmetic retained; JSX lowered to native DOM descriptors; paused GSAP timeline drives absolute source frame. No React renderer or Remotion player. Numeric helpers (interpolate, interpolateColors, spring, Easing) are an independent implementation; no Remotion code is included.",
+  "verification": "verification/tension-camera-moves--dutch-roll-to-level.json",
+  "preview": "previews/tension-camera-moves--dutch-roll-to-level.mp4"
+}

@@ -1,0 +1,50 @@
+{
+  "schemaVersion": 1,
+  "id": "shotcraft-icon-performance-moves--pop-burst-confirm",
+  "name": "点下发布按钮后对勾弹出",
+  "description": "暖白纸面上光标滑到黑色 Publish 按钮点下，按钮收成深绿圆形徽章，先挤一下蓄力，再弹出打勾并过冲回落，同时放射短线、冲击环和朱红、深绿小纸点。随后 Published 逐字升起，下面是发布平台和时间。整段横屏镜头，独占时间。",
+  "category": "光效与强调",
+  "tags": [
+    "shotcraft复刻",
+    "effects",
+    "icon-performance-moves",
+    "整段镜头",
+    "固定演示内容",
+    "非透明叠加",
+    "点下发布按钮后对勾弹出",
+    "能量中",
+    "本机优化"
+  ],
+  "roles": [
+    "emphasis",
+    "outro"
+  ],
+  "roleNotes": "从点击到确认有完整因果，蓄力和过冲各只一次，粒子用两种颜色点缀，不花哨。",
+  "useWhen": "讲发布成功、提交完成、一键搞定的确认时刻；功能演示的收尾。",
+  "avoidWhen": "按钮文字、标题、元信息都要按口播改；同一支片子不要和别的庆祝卡相邻使用。",
+  "kind": "composition",
+  "version": 2,
+  "entry": "index.html",
+  "duration": 4.0,
+  "createdAt": "2026-10-31T21:00:00+08:00",
+  "defaults": {
+    "width": 1920,
+    "height": 1080,
+    "duration": 4.0
+  },
+  "parameterSchema": [],
+  "mediaFields": [],
+  "inputs": [
+    "画面里的英文文案和数字是占位内容，用 studio_get_template 读 contentSchema 后按口播替换。",
+    "画幅固定为 1920×1080，带背景整段使用，不是透明叠加层；不支持直接改宽高转竖屏。",
+    "duration 为当前完整动画时长；排片裁短须避开未完成动作，阅读不足时在清晰稳定段另留停顿。"
+  ],
+  "outputState": "结束帧：深绿打勾徽章、Published 大标题和发布信息居中排开，纸点已落尽，画面停稳。",
+  "posterSec": 3.6,
+  "thumbnail": "thumbnail.jpg",
+  "referenceVideo": "video-shotcraft/demos/effects/icon-performance-moves/PopBurstConfirm.tsx",
+  "sourceId": "icon-performance-moves--pop-burst-confirm",
+  "sourceStem": "PopBurstConfirm",
+  "liveEntry": "index.html",
+  "optimizedFrom": "上游 video-shotcraft e1d15d9^ 原版 PopBurstConfirm，2026-10-31 本机按上游第二轮打磨标准重做"
+}

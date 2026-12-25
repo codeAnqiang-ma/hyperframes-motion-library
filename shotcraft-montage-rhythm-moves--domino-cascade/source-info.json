@@ -1,0 +1,25 @@
+{
+  "id": "montage-rhythm-moves--domino-cascade",
+  "stem": "DominoCascade",
+  "source": "video-shotcraft/demos/rhythm/montage-rhythm-moves/DominoCascade.tsx",
+  "category": "rhythm",
+  "sourceCard": "montage-rhythm-moves",
+  "sourceStyleCandidates": [
+    "drop-blackout-slam",
+    "wright-triple-cut",
+    "domino-cascade"
+  ],
+  "durationInFrames": 150,
+  "fps": 30,
+  "width": 1920,
+  "height": 1080,
+  "status": "rendered-reviewed",
+  "description": "蒙太奇节奏三式——drop-blackout-slam 黑场蓄爆、wright-triple-cut 三连咔哒特写、domino-cascade 多米诺连锁入场",
+  "useWhen": "段落级节奏设计：蓄力爆发（A）、流程速写（B）、开场连锁（C）；与 beat-cut-moves（切点排布）互补——这三式管\"段落的呼吸形状\"",
+  "registryDurationInFrames": 12,
+  "durationAdjusted": true,
+  "durationSource": "inline",
+  "generation": "Source arithmetic retained; JSX lowered to native DOM descriptors; paused GSAP timeline drives absolute source frame. No React renderer or Remotion player. Numeric helpers (interpolate, interpolateColors, spring, Easing) are an independent implementation; no Remotion code is included.",
+  "verification": "verification/montage-rhythm-moves--domino-cascade.json",
+  "preview": "previews/montage-rhythm-moves--domino-cascade.mp4"
+}

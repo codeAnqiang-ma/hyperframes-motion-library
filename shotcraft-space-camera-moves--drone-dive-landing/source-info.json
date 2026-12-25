@@ -1,0 +1,34 @@
+{
+  "id": "space-camera-moves--drone-dive-landing",
+  "stem": "DroneDiveLanding",
+  "upstreamCommit": "1266a3ec4831289c4d893d42dd5102723658039a",
+  "upstreamRepo": "https://github.com/Vincentwei1021/video-shotcraft",
+  "source": "demos/camera/space-camera-moves/DroneDiveLanding.tsx",
+  "category": "camera",
+  "sourceCard": "space-camera-moves",
+  "sourceStyle": "drone-dive-landing",
+  "sourceStyleCandidates": [
+    "exploded-view",
+    "drone-dive-landing"
+  ],
+  "chosenVersion": "第一版",
+  "chosenVersionKey": "v1",
+  "upstreamName": "无人机俯冲落点",
+  "durationInFrames": 105,
+  "durationConst": "DRONE_DIVE_LANDING_DURATION",
+  "durationSource": "export",
+  "cardDocDurationInFrames": null,
+  "fps": 30,
+  "width": 1920,
+  "height": 1080,
+  "status": "generated",
+  "description": "近垂直俯角悬停 → 猛扎俯冲 → 气垫减速停在 hero 卡特写",
+  "useWhen": "把平面页面当 3D 实体拍的高光段落；两式都是\"大动作\"，一支片合计 ≤2 次",
+  "brandReplacement": [
+    "源码闭包引用 _fixtures/Brand.tsx（标志、字标、品牌色或文案库），已换成中性占位品牌件",
+    "_fixtures/Fixtures.tsx：video-shotcraft -> Brand",
+    "_fixtures/Fixtures.tsx：video-shotcraft -> Brand"
+  ],
+  "generation": "Source arithmetic retained; JSX lowered to native DOM descriptors; paused GSAP timeline drives absolute source frame. No React renderer or Remotion player. Numeric helpers (interpolate, interpolateColors, spring, Easing) are an independent implementation; no Remotion code is included. v2: generic hook shims, Brand.tsx replaced by neutral placeholder, brand and product names in text literals replaced.",
+  "libraryId": "shotcraft-space-camera-moves--drone-dive-landing"
+}

@@ -1,0 +1,24 @@
+{
+  "id": "paper-craft-moves--masking-tape-slap",
+  "stem": "MaskingTapeSlap",
+  "source": "video-shotcraft/demos/ui-entrance/paper-craft-moves/MaskingTapeSlap.tsx",
+  "category": "ui-entrance",
+  "sourceCard": "paper-craft-moves",
+  "sourceStyleCandidates": [
+    "masking-tape-slap",
+    "popup-book-rise"
+  ],
+  "durationInFrames": 150,
+  "fps": 30,
+  "width": 1920,
+  "height": 1080,
+  "status": "rendered-reviewed",
+  "description": "纸艺两式——masking-tape-slap 纸胶带拍定（悬浮微晃被\"啪啪\"按死）与 popup-book-rise 立体书立起（卡片沿底边错峰立墙）",
+  "useWhen": "纸墨主视觉片的实体材料语言：单卡定妆入场用 A、整版 dashboard 开场建立用 B；与纸墨+强调色的主视觉（模板片为纸/墨/琥珀）天然同源",
+  "registryDurationInFrames": 38,
+  "durationAdjusted": true,
+  "durationSource": "inline",
+  "generation": "Source arithmetic retained; JSX lowered to native DOM descriptors; paused GSAP timeline drives absolute source frame. No React renderer or Remotion player. Numeric helpers (interpolate, interpolateColors, spring, Easing) are an independent implementation; no Remotion code is included.",
+  "verification": "verification/paper-craft-moves--masking-tape-slap.json",
+  "preview": "previews/paper-craft-moves--masking-tape-slap.mp4"
+}

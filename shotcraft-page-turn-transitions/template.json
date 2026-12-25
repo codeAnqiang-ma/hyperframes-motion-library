@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 1,
+  "id": "shotcraft-page-turn-transitions",
+  "name": "双门裂开",
+  "description": "整页体块转场——barn-door-split 对开门裂幕（旧页裂两半滑出、新页迎上）。本卡取其中 BarnDoorSplit 这一式。整段横屏镜头，独占时间。",
+  "category": "转场",
+  "tags": [
+    "shotcraft复刻",
+    "shotcraft-v2",
+    "transition",
+    "page-turn-transitions",
+    "barn-door-split",
+    "整段镜头",
+    "双门裂开",
+    "固定演示内容",
+    "非透明叠加",
+    "能量中高",
+    "上游第二版"
+  ],
+  "roles": [
+    "transition"
+  ],
+  "roleNotes": "shot-transitions 三式和 transition-travel、hidden-cut 都把页面当“场景”——相机在场景间移动。",
+  "useWhen": "章节级换页：新旧交替的两个大段落之间的“翻篇”仪式；与 shot-transitions 系（镜头交棒）分工——那是“航拍机移过去”，这是“页面自己是实体”。",
+  "avoidWhen": "这是转场镜头，不要单独作为信息段使用；不要连续接另一段转场。预置文案、数据、品牌或素材与口播不符时，换可编辑模板；不要叠在另一段完整画面上。",
+  "kind": "composition",
+  "version": 1,
+  "entry": "index.html",
+  "duration": 5.0,
+  "createdAt": "2026-10-31T12:00:00+08:00",
+  "defaults": {
+    "width": 1920,
+    "height": 1080,
+    "duration": 5.0
+  },
+  "parameterSchema": [],
+  "mediaFields": [],
+  "inputs": [
+    "无工作台可填的文案、数据、颜色或素材参数，按当前固定演示播放。",
+    "画幅固定为 1920×1080，带背景整段使用，不是透明叠加层；不支持直接改宽高转竖屏。",
+    "duration 为当前完整动画时长；排片裁短须避开未完成动作，阅读不足时在清晰稳定段另留停顿。",
+    "画面里的品牌标志、字标和宣传文案是中性占位（几何标志加 Brand 字样），实际使用前按需要换成自己的品牌。"
+  ],
+  "outputState": "结束帧：整页体块转场——barn-door-split 对开门裂幕（旧页裂两半滑出、新页迎上）。末段画面基本停稳，可以直接接下一镜。",
+  "posterSec": 3.73,
+  "thumbnail": "thumbnail.jpg",
+  "referenceVideo": "demos/transition/page-turn-transitions/BarnDoorSplit.tsx",
+  "sourceId": "page-turn-transitions",
+  "sourceStem": "BarnDoorSplit",
+  "liveEntry": "index.html"
+}

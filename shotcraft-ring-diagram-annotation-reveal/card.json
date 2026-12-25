@@ -1,0 +1,24 @@
+{
+  "id": "shotcraft-ring-diagram-annotation-reveal",
+  "duration": 6.3333,
+  "sheet": "sheet.jpg",
+  "frames": [
+    {"t": 0.0, "roles": ["start"]},
+    {"t": 0.9, "roles": ["second"]},
+    {"t": 1.6, "roles": ["second"]},
+    {"t": 2.8, "roles": ["poster", "second"]},
+    {"t": 3.0, "roles": ["second"]},
+    {"t": 3.7, "roles": ["gap"]},
+    {"t": 4.2, "roles": ["gap"]},
+    {"t": 4.9, "roles": ["second"]},
+    {"t": 5.2, "roles": ["second"]},
+    {"t": 6.1, "roles": ["end", "second"]}
+  ],
+  "主体": "同心圆，中心写 SUBJECT。外圈是刻度。右侧后来出现编号 1 到 4，以及 EXPLANATION、SUPPORTING DETAIL。",
+  "运动": "0.0 秒灰底上只有一个点。0.9 秒长出两圈。1.6 秒外圈刻度出现。2.8 秒和 3.0 秒刻度收拢，两格几乎一样。3.7 秒圆整体左移，右侧只露出一块灰。4.2 秒右侧滑入编号和 EXPLANATION。4.9 秒补上 SUPPORTING DETAIL。5.2 秒和 6.1 秒停在这个布局。",
+  "哪一格能读清字": "圆心 SUBJECT 从 0.0 秒就能读，但很小。右侧英文从 4.2 秒起能读，4.9 秒最全。",
+  "全幅深色或浅色或透明叠加": "全幅浅色。0.0 秒是灰底，后面是暖白。不是透明叠加。",
+  "坑": "英文标签烘死。2.8 秒和 3.0 秒重复。3.7 秒右侧还没有成形的说明。",
+  "能改的槽": "没有。parameterSchema 为空，画面上的英文是烘死的。",
+  "不要用来讲什么": "不要用来讲需要换成中文标签的结构。编号是装饰，不要当成步骤顺序。"
+}

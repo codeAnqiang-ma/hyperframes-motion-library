@@ -1,0 +1,33 @@
+{
+  "id": "cursor-flyover",
+  "stem": "CursorFlyover",
+  "upstreamCommit": "1266a3ec4831289c4d893d42dd5102723658039a",
+  "upstreamRepo": "https://github.com/Vincentwei1021/video-shotcraft",
+  "source": "demos/camera/cursor-flyover/CursorFlyover.tsx",
+  "category": "camera",
+  "sourceCard": "cursor-flyover",
+  "sourceStyle": "cursor-flyover",
+  "sourceStyleCandidates": [
+    "cursor-flyover"
+  ],
+  "chosenVersion": "第二版",
+  "chosenVersionKey": "after",
+  "upstreamName": "四角巡览指点",
+  "durationInFrames": 240,
+  "durationConst": "CURSOR_FLYOVER_DURATION",
+  "durationSource": "export",
+  "cardDocDurationInFrames": null,
+  "fps": 30,
+  "width": 1920,
+  "height": 1080,
+  "status": "generated",
+  "description": "整页俯瞰后，相机依次飞到四个功能区 zoom-in 特写，SVG 光标先一步到位指点、点击留下涟漪并触发界面响应，最后拉回俯瞰",
+  "useWhen": "单页产品的功能巡览：一镜带观众看完四个功能区，光标当\"导游手指\"",
+  "brandReplacement": [
+    "源码闭包引用 _fixtures/Brand.tsx（标志、字标、品牌色或文案库），已换成中性占位品牌件；入口文件直接画了标志或字标",
+    "camera/cursor-flyover/CursorFlyover.tsx：'JianYing export' -> 'Project export'",
+    "camera/cursor-flyover/CursorFlyover.tsx：'Open the edit as a JianYing draft' -> 'Open the edit as an editor draft'"
+  ],
+  "generation": "Source arithmetic retained; JSX lowered to native DOM descriptors; paused GSAP timeline drives absolute source frame. No React renderer or Remotion player. Numeric helpers (interpolate, interpolateColors, spring, Easing) are an independent implementation; no Remotion code is included. v2: generic hook shims, Brand.tsx replaced by neutral placeholder, brand and product names in text literals replaced.",
+  "libraryId": "shotcraft-cursor-flyover"
+}

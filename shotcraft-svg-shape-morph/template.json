@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 1,
+  "id": "shotcraft-svg-shape-morph",
+  "name": "有机轮廓变形并回到起形",
+  "description": "发光闭合轮廓平滑变为另一形状，再回到原形，颜色和角度同步变化。整段横屏镜头，独占时间。",
+  "category": "录屏教程",
+  "tags": [
+    "shotcraft复刻",
+    "ui-entrance",
+    "svg-shape-morph",
+    "整段镜头",
+    "有机轮廓变形并回到起形",
+    "固定演示内容",
+    "非透明叠加",
+    "能量中"
+  ],
+  "roles": [
+    "media-showcase",
+    "transition"
+  ],
+  "roleNotes": "与圆变卡片相比，没有业务对象，适合抽象自适应概念。",
+  "useWhen": "讲形态变化或在章节间留短暂抽象过渡时使用。",
+  "avoidWhen": "不能当数据、流程证据，也不是自动连接两页的转场；连续抽象镜头不宜太长。预置文案、数据、品牌或素材与口播不符时，换可编辑模板；不要叠在另一段完整画面上。",
+  "kind": "composition",
+  "version": 1,
+  "entry": "index.html",
+  "duration": 5.2,
+  "createdAt": "2026-09-19T01:33:34+08:00",
+  "defaults": {
+    "width": 1920,
+    "height": 1080,
+    "duration": 5.2
+  },
+  "parameterSchema": [],
+  "mediaFields": [],
+  "inputs": [
+    "无工作台可填的文案、数据、颜色或素材参数，按当前固定演示播放。",
+    "画幅固定为 1920×1080，带背景整段使用，不是透明叠加层；不支持直接改宽高转竖屏。",
+    "duration 为当前完整动画时长；排片裁短须避开未完成动作，阅读不足时在清晰稳定段另留停顿。"
+  ],
+  "outputState": "暗底中央青色有机轮廓回到近起始形态，仍有缓慢自转，下方技术标签保留；接一个明确产品主体，不再接抽象变形。",
+  "posterSec": 2.34,
+  "thumbnail": "thumbnail.jpg",
+  "referenceVideo": "video-shotcraft/demos/ui-entrance/svg-shape-morph/SvgShapeMorph.tsx",
+  "sourceId": "svg-shape-morph",
+  "sourceStem": "SvgShapeMorph",
+  "preview": "preview.mp4",
+  "liveEntry": "index.html"
+}

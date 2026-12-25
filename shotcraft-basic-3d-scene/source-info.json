@@ -1,0 +1,34 @@
+{
+  "id": "basic-3d-scene",
+  "stem": "Basic3DScene",
+  "upstreamCommit": "1266a3ec4831289c4d893d42dd5102723658039a",
+  "upstreamRepo": "https://github.com/Vincentwei1021/video-shotcraft",
+  "source": "demos/camera/basic-3d-scene/Basic3DScene.tsx",
+  "category": "camera",
+  "sourceCard": "basic-3d-scene",
+  "sourceStyle": "basic-3d-scene",
+  "sourceStyleCandidates": [
+    "basic-3d-scene"
+  ],
+  "chosenVersion": "第二版",
+  "chosenVersionKey": "after",
+  "upstreamName": "空间步进演示",
+  "durationInFrames": 225,
+  "durationConst": "BASIC_3D_SCENE_DURATION",
+  "durationSource": "export",
+  "cardDocDurationInFrames": null,
+  "fps": 30,
+  "width": 1920,
+  "height": 1080,
+  "status": "generated",
+  "description": "impress.js 式空间演示：卡片以不同位置/旋转/缩放散布 3D 空间，相机取各步姿态之逆依次飞行对齐，末步拉到 OVERVIEW 总览",
+  "useWhen": "概念/路线图/三步法的空间化讲述；替代平面 slides 的\"每一步都换个空间视角\"",
+  "brandReplacement": [
+    "源码闭包引用 _fixtures/Brand.tsx（标志、字标、品牌色或文案库），已换成中性占位品牌件；入口文件直接画了标志或字标",
+    "camera/basic-3d-scene/Basic3DScene.tsx：'One prompt to a finished promo.' -> 'One line for your product here.'",
+    "camera/basic-3d-scene/Basic3DScene.tsx：\"Craft the shot.\" -> \"Your line here.\"",
+    "camera/basic-3d-scene/Basic3DScene.tsx：Shot recipes for cinematic product films. -> Sample copy for a product film."
+  ],
+  "generation": "Source arithmetic retained; JSX lowered to native DOM descriptors; paused GSAP timeline drives absolute source frame. No React renderer or Remotion player. Numeric helpers (interpolate, interpolateColors, spring, Easing) are an independent implementation; no Remotion code is included. v2: generic hook shims, Brand.tsx replaced by neutral placeholder, brand and product names in text literals replaced.",
+  "libraryId": "shotcraft-basic-3d-scene"
+}

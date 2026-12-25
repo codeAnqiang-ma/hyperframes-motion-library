@@ -1,0 +1,55 @@
+{
+  "schemaVersion": 1,
+  "id": "shotcraft-fracture",
+  "name": "碎片聚合飞散",
+  "description": "5×5 瓦片从 3D 碎片态按中心波纹逐圈聚合成整面海报，停一拍亮字，随后全部碎片背离中心加速旋转飞出画面。本卡取其中 Fracture 这一式。整段横屏镜头，独占时间。",
+  "category": "开场与品牌",
+  "tags": [
+    "shotcraft复刻",
+    "shotcraft-v2",
+    "opening",
+    "fracture",
+    "整段镜头",
+    "碎片聚合飞散",
+    "固定演示内容",
+    "非透明叠加",
+    "能量高",
+    "上游第一版"
+  ],
+  "roles": [
+    "hook",
+    "overlay-type"
+  ],
+  "upstreamRoles": [
+    "hook",
+    "title"
+  ],
+  "roleNotes": "把“产品成形”拍成物理事件：碎片从三维空间各自带着旋转飞回原位，观众看着一面完整画面从无序中长出来；hold 读字后再整体炸出画面，把注意力干净地交给下一镜。",
+  "useWhen": "开场第一镜“从混沌到成形”的品牌、海报揭示；倒放或只取后半可作硬转场。",
+  "avoidWhen": "不要放在片中段落之间当过场；不要紧接另一段开场镜头。预置文案、数据、品牌或素材与口播不符时，换可编辑模板；不要叠在另一段完整画面上。",
+  "kind": "composition",
+  "version": 2,
+  "entry": "index.html",
+  "duration": 5.2,
+  "createdAt": "2026-10-31T12:00:00+08:00",
+  "defaults": {
+    "width": 1920,
+    "height": 1080,
+    "duration": 5.2
+  },
+  "parameterSchema": [],
+  "mediaFields": [],
+  "inputs": [
+    "无工作台可填的文案、数据、颜色或素材参数，按当前固定演示播放。",
+    "画幅固定为 1920×1080，带背景整段使用，不是透明叠加层；不支持直接改宽高转竖屏。",
+    "duration 为当前完整动画时长；排片裁短须避开未完成动作，阅读不足时在清晰稳定段另留停顿。",
+    "画面里的品牌标志、字标和宣传文案是中性占位（几何标志加 Brand 字样），实际使用前按需要换成自己的品牌。"
+  ],
+  "outputState": "结束帧：随后全部碎片背离中心加速旋转飞出画面。末段画面基本停稳，可以直接接下一镜。",
+  "posterSec": 3.43,
+  "thumbnail": "thumbnail.jpg",
+  "referenceVideo": "demos/opening/fracture/Fracture.tsx",
+  "sourceId": "fracture",
+  "sourceStem": "Fracture",
+  "liveEntry": "index.html"
+}

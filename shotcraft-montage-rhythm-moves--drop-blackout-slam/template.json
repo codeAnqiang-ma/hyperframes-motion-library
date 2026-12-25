@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 1,
+  "id": "shotcraft-montage-rhythm-moves--drop-blackout-slam",
+  "name": "短黑场蓄力后砸入结论",
+  "description": "页面突然切黑短暂停顿，随后 DROP 大字带冲击环砸入。整段横屏镜头，独占时间。",
+  "category": "节奏与蒙太奇",
+  "tags": [
+    "shotcraft复刻",
+    "rhythm",
+    "montage-rhythm-moves",
+    "整段镜头",
+    "短黑场蓄力后砸入结论",
+    "固定演示内容",
+    "非透明叠加",
+    "能量高"
+  ],
+  "roles": [
+    "emphasis",
+    "overlay-type"
+  ],
+  "roleNotes": "与直接撞字相比，先用空拍蓄力，再给一次重落点。",
+  "useWhen": "口播有明确停顿后给出强结论时使用。",
+  "avoidWhen": "不能为了踩音乐强行打断词语；前后不要继续黑闪、震屏或撞字。预置文案、数据、品牌或素材与口播不符时，换可编辑模板；不要叠在另一段完整画面上。",
+  "kind": "composition",
+  "version": 1,
+  "entry": "index.html",
+  "duration": 5.0,
+  "createdAt": "2026-09-19T01:33:34+08:00",
+  "defaults": {
+    "width": 1920,
+    "height": 1080,
+    "duration": 5.0
+  },
+  "parameterSchema": [],
+  "mediaFields": [],
+  "inputs": [
+    "无工作台可填的文案、数据、颜色或素材参数，按当前固定演示播放。",
+    "画幅固定为 1920×1080，带背景整段使用，不是透明叠加层；不支持直接改宽高转竖屏。",
+    "duration 为当前完整动画时长；排片裁短须避开未完成动作，阅读不足时在清晰稳定段另留停顿。"
+  ],
+  "outputState": "深灰底中央 DROP 白字停住，冲击环已退；接低能量内容或留字读完，不再插黑场蓄爆。",
+  "posterSec": 2.25,
+  "thumbnail": "thumbnail.jpg",
+  "referenceVideo": "video-shotcraft/demos/rhythm/montage-rhythm-moves/DropBlackoutSlam.tsx",
+  "sourceId": "montage-rhythm-moves--drop-blackout-slam",
+  "sourceStem": "DropBlackoutSlam",
+  "preview": "preview.mp4",
+  "liveEntry": "index.html"
+}

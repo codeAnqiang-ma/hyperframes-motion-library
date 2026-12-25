@@ -1,0 +1,50 @@
+{
+  "schemaVersion": 1,
+  "id": "shotcraft-radial-wave",
+  "name": "点阵涟漪",
+  "description": "17×9 圆点阵列按到波源的欧氏距离错峰点亮，每点 scale 过冲到 1.5 再落回常亮，第一道波扫完后第二道亮蓝脉冲从外圈反向收拢回中心。本卡取其中 RadialWave 这一式。整段横屏镜头，独占时间。",
+  "category": "界面登场与陈列",
+  "tags": [
+    "shotcraft复刻",
+    "shotcraft-v2",
+    "ui-entrance",
+    "radial-wave",
+    "整段镜头",
+    "点阵涟漪",
+    "固定演示内容",
+    "非透明叠加",
+    "能量中高",
+    "上游原版"
+  ],
+  "roles": [
+    "media-showcase"
+  ],
+  "roleNotes": "把“很多点同时存在”这件静态事实，改写成“能量从一个源头扩散到全体”的动态事实。",
+  "useWhen": "产品、品牌开场的“系统上电”一拍；也用作数据网格、节点地图、覆盖范围类叙事的建立镜头。",
+  "avoidWhen": "不适合逐条细读界面内容；不要接另一段同类陈列入场。预置文案、数据、品牌或素材与口播不符时，换可编辑模板；不要叠在另一段完整画面上。",
+  "kind": "composition",
+  "version": 2,
+  "entry": "index.html",
+  "duration": 3.8,
+  "createdAt": "2026-10-31T12:00:00+08:00",
+  "defaults": {
+    "width": 1920,
+    "height": 1080,
+    "duration": 3.8
+  },
+  "parameterSchema": [],
+  "mediaFields": [],
+  "inputs": [
+    "无工作台可填的文案、数据、颜色或素材参数，按当前固定演示播放。",
+    "画幅固定为 1920×1080，带背景整段使用，不是透明叠加层；不支持直接改宽高转竖屏。",
+    "duration 为当前完整动画时长；排片裁短须避开未完成动作，阅读不足时在清晰稳定段另留停顿。",
+    "画面里的品牌标志、字标和宣传文案是中性占位（几何标志加 Brand 字样），实际使用前按需要换成自己的品牌。"
+  ],
+  "outputState": "结束帧：第一道波扫完后第二道亮蓝脉冲从外圈反向收拢回中心。末段仍有明显运动或环境微动，接下一镜时用硬切，或在动作完成后裁掉尾部。",
+  "posterSec": 3.13,
+  "thumbnail": "thumbnail.jpg",
+  "referenceVideo": "demos/ui-entrance/radial-wave/RadialWave.tsx",
+  "sourceId": "radial-wave",
+  "sourceStem": "RadialWave",
+  "liveEntry": "index.html"
+}

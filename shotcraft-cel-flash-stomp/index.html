@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><title>shotcraft-cel-flash-stomp</title><style>
+html,body{margin:0;width:100%;height:100%;overflow:hidden;background:transparent}#shotcraft-cel-flash-stomp-stage{position:relative;width:100%;height:100%;overflow:hidden}#shotcraft-cel-flash-stomp-scene{position:absolute;inset:0}
+</style></head><body>
+<div id="shotcraft-cel-flash-stomp-stage" data-composition-id="shotcraft-cel-flash-stomp" data-start="0" data-duration="4" data-fps="30" data-width="1920" data-height="1080"><div id="shotcraft-cel-flash-stomp-scene"></div></div>
+<script src="./assets/gsap.min.js"></script><script src="./composition.js"></script>
+<script>
+(()=>{
+ const root=document.getElementById('shotcraft-cel-flash-stomp-scene');
+ const {native,component,assets}=window.HFCardFactories["CelFlashStomp"]();
+ const config={assets,compositionId:'shotcraft-cel-flash-stomp',width:1920,height:1080,fps:30,durationInFrames:120};
+ const clock={frame:0};
+ const apply=()=>{native.setFrameContext(Math.max(0,Math.min(119,Math.floor(clock.frame+1e-4))),config);native.drawScene(root,component);};
+ const tl=gsap.timeline({paused:true});
+ tl.to(clock,{frame:120,duration:4,ease:'none',onUpdate:apply},0);
+ window.__timelines=window.__timelines||{};window.__timelines["shotcraft-cel-flash-stomp"]=tl;
+ apply();
+ // Re-apply after fonts are ready without starting playback.
+ if(document.fonts)document.fonts.ready.then(()=>{native.invalidateLayout();apply();});
+})();
+</script></body></html>

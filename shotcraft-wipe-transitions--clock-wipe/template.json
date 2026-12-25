@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 1,
+  "id": "shotcraft-wipe-transitions--clock-wipe",
+  "name": "时钟指针扫一圈从早到晚换页",
+  "description": "暖白纸面的 A 页是早上 9:00 和三条未勾的待办，指针从 12 点方向出现，先慢后快再慢地顺时针扫一圈，暖黑的 B 页按扇形张开：17:00、Everything shipped，三条待办全部打勾划掉。两页版式完全对位，扫完后三个勾依次轻弹。整段横屏镜头，独占时间。",
+  "category": "原站画面转场",
+  "tags": [
+    "shotcraft复刻",
+    "transition",
+    "wipe-transitions",
+    "整段镜头",
+    "固定演示内容",
+    "非透明叠加",
+    "时钟指针扫一圈从早到晚换页",
+    "能量中",
+    "本机优化"
+  ],
+  "roles": [
+    "transition"
+  ],
+  "roleNotes": "擦除本身就讲了时间流逝，前后两页对位，观众能看出同一份清单从没做到做完。",
+  "useWhen": "讲一天之内、一段时间之后的变化；前后状态对比的转场。",
+  "avoidWhen": "时间、待办文案要按口播改；指针扫过中间文字是手法本身，不适合中间有关键数字的画面。",
+  "kind": "composition",
+  "version": 2,
+  "entry": "index.html",
+  "duration": 4.0,
+  "createdAt": "2026-10-31T21:00:00+08:00",
+  "defaults": {
+    "width": 1920,
+    "height": 1080,
+    "duration": 4.0
+  },
+  "parameterSchema": [],
+  "mediaFields": [],
+  "inputs": [
+    "画面里的英文文案和数字是占位内容，用 studio_get_template 读 contentSchema 后按口播替换。",
+    "画幅固定为 1920×1080，带背景整段使用，不是透明叠加层；不支持直接改宽高转竖屏。",
+    "duration 为当前完整动画时长；排片裁短须避开未完成动作，阅读不足时在清晰稳定段另留停顿。"
+  ],
+  "outputState": "结束帧：暖黑 B 页，左侧 17:00 和 Everything shipped，右侧三条已完成待办，画面停稳。",
+  "posterSec": 3.6,
+  "thumbnail": "thumbnail.jpg",
+  "referenceVideo": "video-shotcraft/demos/transition/wipe-transitions/ClockWipe.tsx",
+  "sourceId": "wipe-transitions--clock-wipe",
+  "sourceStem": "ClockWipe",
+  "liveEntry": "index.html",
+  "optimizedFrom": "上游 video-shotcraft e1d15d9^ 原版 ClockWipe，2026-10-31 本机按上游第二轮打磨标准重做"
+}

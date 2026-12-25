@@ -1,0 +1,32 @@
+{
+  "id": "draw-svg-trace",
+  "stem": "DrawSvgTrace",
+  "upstreamCommit": "1266a3ec4831289c4d893d42dd5102723658039a",
+  "upstreamRepo": "https://github.com/Vincentwei1021/video-shotcraft",
+  "source": "demos/ui-entrance/draw-svg-trace/DrawSvgTrace.tsx",
+  "category": "ui-entrance",
+  "sourceCard": "draw-svg-trace",
+  "sourceStyle": "draw-svg-trace",
+  "sourceStyleCandidates": [
+    "draw-svg-trace"
+  ],
+  "chosenVersion": "第二版",
+  "chosenVersionKey": "after",
+  "upstreamName": "SVG 描线追踪",
+  "durationInFrames": 132,
+  "durationConst": "DRAW_SVG_TRACE_DURATION",
+  "durationSource": "export",
+  "cardDocDurationInFrames": 132,
+  "fps": 30,
+  "width": 1920,
+  "height": 1080,
+  "status": "generated",
+  "description": "描边生长圈注——一条带笔头的墨线沿元素轮廓跑一圈把它\"画\"出来，闭合瞬间闪黑交棒、内容淡入；同套路可给标题画下划线",
+  "useWhen": "单个卡片/图表/标题的被点名入场；元素级手法（整页级蓝图描线归 wall-reveal-moves B 式）",
+  "brandReplacement": [
+    "源码闭包引用 _fixtures/Brand.tsx（标志、字标、品牌色或文案库），已换成中性占位品牌件；入口文件直接画了标志或字标",
+    "ui-entrance/draw-svg-trace/DrawSvgTrace.tsx：Every cut snaps to the downbeat. Rendered by video-shotcraft. -> Every cut snaps to the downbeat. Rendered by Brand."
+  ],
+  "generation": "Source arithmetic retained; JSX lowered to native DOM descriptors; paused GSAP timeline drives absolute source frame. No React renderer or Remotion player. Numeric helpers (interpolate, interpolateColors, spring, Easing) are an independent implementation; no Remotion code is included. v2: generic hook shims, Brand.tsx replaced by neutral placeholder, brand and product names in text literals replaced.",
+  "libraryId": "shotcraft-draw-svg-trace"
+}

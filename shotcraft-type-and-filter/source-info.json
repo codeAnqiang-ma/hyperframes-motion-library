@@ -1,0 +1,31 @@
+{
+  "id": "type-and-filter",
+  "stem": "TypeAndFilter",
+  "upstreamCommit": "1266a3ec4831289c4d893d42dd5102723658039a",
+  "upstreamRepo": "https://github.com/Vincentwei1021/video-shotcraft",
+  "source": "demos/interaction/type-and-filter/TypeAndFilter.tsx",
+  "category": "interaction",
+  "sourceCard": "type-and-filter",
+  "sourceStyle": "type-and-filter",
+  "sourceStyleCandidates": [
+    "type-and-filter"
+  ],
+  "chosenVersion": "第一版",
+  "chosenVersionKey": "v1",
+  "upstreamName": "打字筛选",
+  "durationInFrames": 73,
+  "durationConst": "TYPE_AND_FILTER_DURATION",
+  "durationSource": "export",
+  "cardDocDurationInFrames": null,
+  "fps": 30,
+  "width": 1920,
+  "height": 1080,
+  "status": "generated",
+  "description": "真实 UI 上打字搜索、网格自己收敛成一张卡、点击穿透进详情页",
+  "useWhen": "功能演示的\"操作叙事\"段；搜索/筛选/进入详情的任何交互链路",
+  "brandReplacement": [
+    "使用页面截图贴图；贴图页头的标志与字标已换成占位品牌（见 shared/textures/live）"
+  ],
+  "generation": "Source arithmetic retained; JSX lowered to native DOM descriptors; paused GSAP timeline drives absolute source frame. No React renderer or Remotion player. Numeric helpers (interpolate, interpolateColors, spring, Easing) are an independent implementation; no Remotion code is included. v2: generic hook shims, Brand.tsx replaced by neutral placeholder, brand and product names in text literals replaced.",
+  "libraryId": "shotcraft-type-and-filter"
+}

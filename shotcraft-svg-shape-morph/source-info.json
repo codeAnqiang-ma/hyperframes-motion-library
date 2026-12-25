@@ -1,0 +1,23 @@
+{
+  "id": "svg-shape-morph",
+  "stem": "SvgShapeMorph",
+  "source": "video-shotcraft/demos/ui-entrance/svg-shape-morph/SvgShapeMorph.tsx",
+  "category": "ui-entrance",
+  "sourceCard": "svg-shape-morph",
+  "sourceStyleCandidates": [
+    "svg-shape-morph"
+  ],
+  "durationInFrames": 156,
+  "fps": 30,
+  "width": 1920,
+  "height": 1080,
+  "status": "rendered-reviewed",
+  "description": "一条 140 点闭合轮廓平滑变形为另一条再变回，两形状先在极坐标下重采样到相同点数、逐点半径插值 + inOutCubic，变形中段叠轻微 scale 呼吸、缓慢自转与色相从 185° 漂到 305°",
+  "useWhen": "抽象概念的\"形态转换/自适应/有机生长\"表达；开场 logo 前的氛围一拍，或章节之间的过渡形",
+  "registryDurationInFrames": 156,
+  "durationAdjusted": false,
+  "durationSource": "export",
+  "generation": "Source arithmetic retained; JSX lowered to native DOM descriptors; paused GSAP timeline drives absolute source frame. No React renderer or Remotion player. Numeric helpers (interpolate, interpolateColors, spring, Easing) are an independent implementation; no Remotion code is included.",
+  "verification": "verification/svg-shape-morph.json",
+  "preview": "previews/svg-shape-morph.mp4"
+}

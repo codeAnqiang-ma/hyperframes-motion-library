@@ -1,0 +1,35 @@
+{
+  "id": "terminal-3d",
+  "stem": "Terminal3D",
+  "upstreamCommit": "1266a3ec4831289c4d893d42dd5102723658039a",
+  "upstreamRepo": "https://github.com/Vincentwei1021/video-shotcraft",
+  "source": "demos/camera/terminal-3d/Terminal3D.tsx",
+  "category": "camera",
+  "sourceCard": "terminal-3d",
+  "sourceStyle": "terminal-3d",
+  "sourceStyleCandidates": [
+    "terminal-3d"
+  ],
+  "chosenVersion": "第二版",
+  "chosenVersionKey": "after",
+  "upstreamName": "终端空间飞行",
+  "durationInFrames": 246,
+  "durationConst": "TERMINAL_3D_DURATION",
+  "durationSource": "export",
+  "cardDocDurationInFrames": null,
+  "fps": 30,
+  "width": 1920,
+  "height": 1080,
+  "status": "generated",
+  "description": "三个终端窗散布 3D 空间，相机窗间飞行、途中正弦拉远，每到一窗打字机敲命令、结果逐行滑出——命令执行的空间叙事流",
+  "useWhen": "开发者产品的 CLI/工作流演示：把\"三步命令\"拍成三站空间旅程",
+  "brandReplacement": [
+    "camera/terminal-3d/Terminal3D.tsx：'shotcraft init' -> 'brand init'",
+    "camera/terminal-3d/Terminal3D.tsx：'next: shotcraft render' -> 'next: brand render'",
+    "camera/terminal-3d/Terminal3D.tsx：'shotcraft render' -> 'brand render'",
+    "camera/terminal-3d/Terminal3D.tsx：'shotcraft export' -> 'brand export'",
+    "camera/terminal-3d/Terminal3D.tsx：'jianying   ' -> 'editor   '"
+  ],
+  "generation": "Source arithmetic retained; JSX lowered to native DOM descriptors; paused GSAP timeline drives absolute source frame. No React renderer or Remotion player. Numeric helpers (interpolate, interpolateColors, spring, Easing) are an independent implementation; no Remotion code is included. v2: generic hook shims, Brand.tsx replaced by neutral placeholder, brand and product names in text literals replaced.",
+  "libraryId": "shotcraft-terminal-3d"
+}

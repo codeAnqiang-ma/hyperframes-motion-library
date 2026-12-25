@@ -1,0 +1,24 @@
+{
+  "id": "input-trigger-moves--keycap-smash-cut",
+  "stem": "KeycapSmashCut",
+  "source": "video-shotcraft/demos/interaction/input-trigger-moves/KeycapSmashCut.tsx",
+  "category": "interaction",
+  "sourceCard": "input-trigger-moves",
+  "sourceStyleCandidates": [
+    "cursor-performance",
+    "keycap-smash-cut"
+  ],
+  "durationInFrames": 150,
+  "fps": 30,
+  "width": 1920,
+  "height": 1080,
+  "status": "rendered-reviewed",
+  "description": "输入触发两式——cursor-performance 光标表演点击推近、keycap-smash-cut 键帽引信引爆猛切",
+  "useWhen": "发布片的第一人称段落：演示核心交互、开场即高潮；观众\"在用\"而不是\"在看\"产品",
+  "registryDurationInFrames": 150,
+  "durationAdjusted": false,
+  "durationSource": "default",
+  "generation": "Source arithmetic retained; JSX lowered to native DOM descriptors; paused GSAP timeline drives absolute source frame. No React renderer or Remotion player. Numeric helpers (interpolate, interpolateColors, spring, Easing) are an independent implementation; no Remotion code is included.",
+  "verification": "verification/input-trigger-moves--keycap-smash-cut.json",
+  "preview": "previews/input-trigger-moves--keycap-smash-cut.mp4"
+}

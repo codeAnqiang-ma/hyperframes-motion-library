@@ -1,0 +1,32 @@
+{
+  "id": "line-carry-transition",
+  "stem": "LineCarryTransition",
+  "upstreamCommit": "1266a3ec4831289c4d893d42dd5102723658039a",
+  "upstreamRepo": "https://github.com/Vincentwei1021/video-shotcraft",
+  "source": "demos/transition/line-carry-transition/LineCarryTransition.tsx",
+  "category": "transition",
+  "sourceCard": "line-carry-transition",
+  "sourceStyle": "line-carry-transition",
+  "sourceStyleCandidates": [
+    "line-carry-transition"
+  ],
+  "chosenVersion": "第二版",
+  "chosenVersionKey": "after",
+  "upstreamName": "线条接力转场",
+  "durationInFrames": 190,
+  "durationConst": "LINE_CARRY_TRANSITION_DURATION",
+  "durationSource": "export",
+  "cardDocDurationInFrames": null,
+  "fps": 30,
+  "width": 1920,
+  "height": 1080,
+  "status": "generated",
+  "description": "线条接力横移转场——场景 A 的进度条延伸出画，镜头跟线横移，线在移动中拐角围出场景 B 的卡框，全程无剪切",
+  "useWhen": "两个有图形亲缘的场景之间（进度条→卡框、下划线→图表轴）；一支片子的招牌转场位，Catch Me If You Can 片头的图形接力",
+  "brandReplacement": [
+    "源码闭包引用 _fixtures/Brand.tsx（标志、字标、品牌色或文案库），已换成中性占位品牌件",
+    "transition/line-carry-transition/LineCarryTransition.tsx：CRAFT THE SHOT. -> YOUR LINE HERE."
+  ],
+  "generation": "Source arithmetic retained; JSX lowered to native DOM descriptors; paused GSAP timeline drives absolute source frame. No React renderer or Remotion player. Numeric helpers (interpolate, interpolateColors, spring, Easing) are an independent implementation; no Remotion code is included. v2: generic hook shims, Brand.tsx replaced by neutral placeholder, brand and product names in text literals replaced.",
+  "libraryId": "shotcraft-line-carry-transition"
+}

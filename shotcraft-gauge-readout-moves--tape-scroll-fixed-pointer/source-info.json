@@ -1,0 +1,32 @@
+{
+  "id": "gauge-readout-moves--tape-scroll-fixed-pointer",
+  "stem": "TapeScrollFixedPointer",
+  "upstreamCommit": "1266a3ec4831289c4d893d42dd5102723658039a",
+  "upstreamRepo": "https://github.com/Vincentwei1021/video-shotcraft",
+  "source": "demos/data/gauge-readout-moves/TapeScrollFixedPointer.tsx",
+  "category": "data",
+  "sourceCard": "gauge-readout-moves",
+  "sourceStyle": "tape-scroll-fixed-pointer",
+  "sourceStyleCandidates": [
+    "needle-sweep-selftest",
+    "tape-scroll-fixed-pointer"
+  ],
+  "chosenVersion": "第二版",
+  "chosenVersionKey": "after",
+  "upstreamName": "滚带定针",
+  "durationInFrames": 150,
+  "durationConst": "TAPE_SCROLL_FIXED_POINTER_DURATION",
+  "durationSource": "export",
+  "cardDocDurationInFrames": null,
+  "fps": 30,
+  "width": 1920,
+  "height": 1080,
+  "status": "generated",
+  "description": "长刻度带 translate：慢爬段→45px/f 冲刺 ~25f→spring 刹车过冲回摆停位；窗内读数同步刷新",
+  "useWhen": "dashboard 开场仪式/性能指标揭晓；A 多表盘开机感，B 单指标大跳变",
+  "brandReplacement": [
+    "源码闭包引用 _fixtures/Brand.tsx（标志、字标、品牌色或文案库），已换成中性占位品牌件"
+  ],
+  "generation": "Source arithmetic retained; JSX lowered to native DOM descriptors; paused GSAP timeline drives absolute source frame. No React renderer or Remotion player. Numeric helpers (interpolate, interpolateColors, spring, Easing) are an independent implementation; no Remotion code is included. v2: generic hook shims, Brand.tsx replaced by neutral placeholder, brand and product names in text literals replaced.",
+  "libraryId": "shotcraft-gauge-readout-moves--tape-scroll-fixed-pointer"
+}

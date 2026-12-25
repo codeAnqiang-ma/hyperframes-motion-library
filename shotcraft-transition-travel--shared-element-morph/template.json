@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 1,
+  "id": "shotcraft-transition-travel--shared-element-morph",
+  "name": "全屏卡片缩回网格所属位置",
+  "description": "一张特写卡缩小、移动并长出圆角，落入整体仪表盘的对应槽位。整段横屏镜头，独占时间。",
+  "category": "原站画面转场",
+  "tags": [
+    "shotcraft复刻",
+    "transition",
+    "transition-travel",
+    "整段镜头",
+    "全屏卡片缩回网格所属位置",
+    "固定演示内容",
+    "非透明叠加",
+    "能量中"
+  ],
+  "roles": [
+    "transition",
+    "process"
+  ],
+  "roleNotes": "与穿窗放大相反，从细节返回全局，并保留同一对象身份。",
+  "useWhen": "讲完一张卡后要交代它属于哪里时使用。",
+  "avoidWhen": "无共同元素的两页不适合；不要下一镜又立刻放大同一卡。预置文案、数据、品牌或素材与口播不符时，换可编辑模板；不要叠在另一段完整画面上。",
+  "kind": "composition",
+  "version": 1,
+  "entry": "index.html",
+  "duration": 5.0,
+  "createdAt": "2026-09-19T01:33:34+08:00",
+  "defaults": {
+    "width": 1920,
+    "height": 1080,
+    "duration": 5.0
+  },
+  "parameterSchema": [],
+  "mediaFields": [],
+  "inputs": [
+    "无工作台可填的文案、数据、颜色或素材参数，按当前固定演示播放。",
+    "画幅固定为 1920×1080，带背景整段使用，不是透明叠加层；不支持直接改宽高转竖屏。",
+    "duration 为当前完整动画时长；排片裁短须避开未完成动作，阅读不足时在清晰稳定段另留停顿。"
+  ],
+  "outputState": "浅底网格全页出现，原特写卡已经归位，左栏保留；接邻接模块或全局关系，换一个明确焦点。",
+  "posterSec": 2.25,
+  "thumbnail": "thumbnail.jpg",
+  "referenceVideo": "video-shotcraft/demos/transition/transition-travel/SharedElementMorph.tsx",
+  "sourceId": "transition-travel--shared-element-morph",
+  "sourceStem": "SharedElementMorph",
+  "preview": "preview.mp4",
+  "liveEntry": "index.html"
+}

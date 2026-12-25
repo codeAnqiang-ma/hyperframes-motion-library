@@ -1,0 +1,25 @@
+{
+  "id": "panel-grid-moves--flip-grid-reflow",
+  "stem": "FlipGridReflow",
+  "source": "video-shotcraft/demos/rhythm/panel-grid-moves/FlipGridReflow.tsx",
+  "category": "rhythm",
+  "sourceCard": "panel-grid-moves",
+  "sourceStyleCandidates": [
+    "grid-flash-mosaic",
+    "flip-grid-reflow",
+    "comic-panel-split"
+  ],
+  "durationInFrames": 150,
+  "fps": 30,
+  "width": 1920,
+  "height": 1080,
+  "status": "rendered-reviewed",
+  "description": "分格节奏三式——grid-flash-mosaic 九宫格闪切填墙吞屏、flip-grid-reflow 网格集体重排、comic-panel-split 漫画斜格三机位并列",
+  "useWhen": "把\"格子\"当节奏器：逐格踩拍亮相（A）、节拍点集体换位（B）、同主体多机位定格并列（C）；三式都吃拍点",
+  "registryDurationInFrames": 150,
+  "durationAdjusted": false,
+  "durationSource": "default",
+  "generation": "Source arithmetic retained; JSX lowered to native DOM descriptors; paused GSAP timeline drives absolute source frame. No React renderer or Remotion player. Numeric helpers (interpolate, interpolateColors, spring, Easing) are an independent implementation; no Remotion code is included.",
+  "verification": "verification/panel-grid-moves--flip-grid-reflow.json",
+  "preview": "previews/panel-grid-moves--flip-grid-reflow.mp4"
+}

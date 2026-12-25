@@ -1,0 +1,22 @@
+{
+  "id": "cube-navigation",
+  "stem": "CubeNavigation",
+  "source": "video-shotcraft/demos/transition/cube-navigation/CubeNavigation.tsx",
+  "category": "transition",
+  "sourceCard": "cube-navigation",
+  "sourceStyleCandidates": [
+    "cube-navigation"
+  ],
+  "durationInFrames": 180,
+  "fps": 30,
+  "width": 1920,
+  "height": 1080,
+  "status": "library-installed",
+  "description": "内容贴满 3D 立方体六面，相机正面特写→拉远等轴看棱角→转面推近交替步进，每面按法线朝向实时算明暗",
+  "useWhen": "多模块产品的\"逐面导航\"陈列：Overview/Metrics/Timeline 等 3–6 个板块的空间化串讲",
+  "registryDurationInFrames": 180,
+  "durationAdjusted": false,
+  "durationSource": "export",
+  "generation": "Source arithmetic retained; JSX lowered to native DOM descriptors; paused GSAP timeline drives absolute source frame. No React renderer or Remotion player. Numeric helpers (interpolate, interpolateColors, spring, Easing) are an independent implementation; no Remotion code is included.",
+  "libraryId": "shotcraft-cube-navigation"
+}

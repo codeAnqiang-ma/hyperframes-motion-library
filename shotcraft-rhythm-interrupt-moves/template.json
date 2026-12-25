@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "id": "shotcraft-rhythm-interrupt-moves",
+  "name": "跳切递进推近",
+  "description": "打断节奏——jump-cut-punch-in 三级跳切推近：同构图三次无补间硬跳放大，逐级逼近目标。本卡取其中 JumpCutPunchIn 这一式。整段横屏镜头，独占时间。",
+  "category": "节奏与蒙太奇",
+  "tags": [
+    "shotcraft复刻",
+    "shotcraft-v2",
+    "rhythm",
+    "rhythm-interrupt-moves",
+    "jump-cut-punch-in",
+    "整段镜头",
+    "跳切递进推近",
+    "固定演示内容",
+    "非透明叠加",
+    "能量中",
+    "上游第一版"
+  ],
+  "roles": [
+    "transition"
+  ],
+  "upstreamRoles": [
+    "montage"
+  ],
+  "roleNotes": "库内节奏卡管的都是“怎么切、切多密”；本卡管怎么断——观众预期连续，你偏打断，打断方式即表达：A 是空间断——同构图三次无补间跳大（1x->1.6x->2.6x），戈达尔跳切的顿挫，比连续推近更有“看这里、再近点、就是它”的指令感。",
+  "useWhen": "用“打断连续性”本身当节奏器：顿挫推近（A）；与 beat-cut-moves（切点排布）互补。",
+  "avoidWhen": "节奏密集，不适合需要读字的段落；不要和另一段快切连用。预置文案、数据、品牌或素材与口播不符时，换可编辑模板；不要叠在另一段完整画面上。",
+  "kind": "composition",
+  "version": 1,
+  "entry": "index.html",
+  "duration": 4.5,
+  "createdAt": "2026-10-31T12:00:00+08:00",
+  "defaults": {
+    "width": 1920,
+    "height": 1080,
+    "duration": 4.5
+  },
+  "parameterSchema": [],
+  "mediaFields": [],
+  "inputs": [
+    "无工作台可填的文案、数据、颜色或素材参数，按当前固定演示播放。",
+    "画幅固定为 1920×1080，带背景整段使用，不是透明叠加层；不支持直接改宽高转竖屏。",
+    "duration 为当前完整动画时长；排片裁短须避开未完成动作，阅读不足时在清晰稳定段另留停顿。",
+    "画面里的品牌标志、字标和宣传文案是中性占位（几何标志加 Brand 字样），实际使用前按需要换成自己的品牌。"
+  ],
+  "outputState": "结束帧：逐级逼近目标。末段画面基本停稳，可以直接接下一镜。",
+  "posterSec": 2.6,
+  "thumbnail": "thumbnail.jpg",
+  "referenceVideo": "demos/rhythm/rhythm-interrupt-moves/JumpCutPunchIn.tsx",
+  "sourceId": "rhythm-interrupt-moves",
+  "sourceStem": "JumpCutPunchIn",
+  "liveEntry": "index.html"
+}

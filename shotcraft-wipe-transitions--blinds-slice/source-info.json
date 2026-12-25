@@ -1,0 +1,24 @@
+{
+  "id": "wipe-transitions--blinds-slice",
+  "stem": "BlindsSlice",
+  "source": "video-shotcraft/demos/transition/wipe-transitions/BlindsSlice.tsx",
+  "category": "transition",
+  "sourceCard": "wipe-transitions",
+  "sourceStyleCandidates": [
+    "clock-wipe",
+    "blinds-slice"
+  ],
+  "durationInFrames": 150,
+  "fps": 30,
+  "width": 1920,
+  "height": 1080,
+  "status": "rendered-reviewed",
+  "description": "几何擦除转场两式——clock-wipe 时钟扫描（雷达指针扫一圈换页）与 blinds-slice 百叶窗切条（12 竖条错峰翻换成波）",
+  "useWhen": "新旧页都不动、一条几何边界扫过完成交接的通用转场；不依赖构图里有合适元素，哪儿都能用",
+  "registryDurationInFrames": 20,
+  "durationAdjusted": true,
+  "durationSource": "card",
+  "generation": "Source arithmetic retained; JSX lowered to native DOM descriptors; paused GSAP timeline drives absolute source frame. No React renderer or Remotion player. Numeric helpers (interpolate, interpolateColors, spring, Easing) are an independent implementation; no Remotion code is included.",
+  "verification": "verification/wipe-transitions--blinds-slice.json",
+  "preview": "previews/wipe-transitions--blinds-slice.mp4"
+}

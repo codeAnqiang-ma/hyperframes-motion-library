@@ -1,0 +1,33 @@
+{
+  "id": "wipe-transitions",
+  "stem": "BlindsSlice",
+  "upstreamCommit": "1266a3ec4831289c4d893d42dd5102723658039a",
+  "upstreamRepo": "https://github.com/Vincentwei1021/video-shotcraft",
+  "source": "demos/transition/wipe-transitions/BlindsSlice.tsx",
+  "category": "transition",
+  "sourceCard": "wipe-transitions",
+  "sourceStyle": "blinds-slice",
+  "sourceStyleCandidates": [
+    "blinds-slice"
+  ],
+  "chosenVersion": "第二版",
+  "chosenVersionKey": "after",
+  "upstreamName": "百叶窗切条",
+  "durationInFrames": 132,
+  "durationConst": "BLINDS_SLICE_DURATION",
+  "durationSource": "export",
+  "cardDocDurationInFrames": null,
+  "fps": 30,
+  "width": 1920,
+  "height": 1080,
+  "status": "generated",
+  "description": "几何擦除转场——blinds-slice 百叶窗切条（12 根 3D 叶片错峰翻面成波，波扫过后整页由 A 换成 B）",
+  "useWhen": "新旧页都不动、一条几何边界扫过完成交接的通用转场；不依赖构图里有合适元素，哪儿都能用",
+  "brandReplacement": [
+    "源码闭包引用 _fixtures/Brand.tsx（标志、字标、品牌色或文案库），已换成中性占位品牌件；入口文件直接画了标志或字标",
+    "transition/wipe-transitions/BlindsSlice.tsx：\"Shot recipes for\\ncinematic product films.\" -> \"Sample copy for\\na product film.\"",
+    "transition/wipe-transitions/BlindsSlice.tsx：\"Direct the film.\\nLet the agent shoot it.\" -> \"Start the work.\\nLet the team ship it.\""
+  ],
+  "generation": "Source arithmetic retained; JSX lowered to native DOM descriptors; paused GSAP timeline drives absolute source frame. No React renderer or Remotion player. Numeric helpers (interpolate, interpolateColors, spring, Easing) are an independent implementation; no Remotion code is included. v2: generic hook shims, Brand.tsx replaced by neutral placeholder, brand and product names in text literals replaced.",
+  "libraryId": "shotcraft-wipe-transitions"
+}

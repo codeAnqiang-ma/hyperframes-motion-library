@@ -1,0 +1,32 @@
+{
+  "id": "lead-word-zoom-assemble",
+  "stem": "LeadWordZoomAssemble",
+  "upstreamCommit": "1266a3ec4831289c4d893d42dd5102723658039a",
+  "upstreamRepo": "https://github.com/Vincentwei1021/video-shotcraft",
+  "source": "demos/typography/lead-word-zoom-assemble/LeadWordZoomAssemble.tsx",
+  "category": "typography",
+  "sourceCard": "lead-word-zoom-assemble",
+  "sourceStyle": "lead-word-zoom-assemble",
+  "sourceStyleCandidates": [
+    "lead-word-zoom-assemble"
+  ],
+  "chosenVersion": "第一版",
+  "chosenVersionKey": "v1",
+  "upstreamName": "首词推近组句",
+  "durationInFrames": 84,
+  "durationConst": "LEAD_WORD_ZOOM_ASSEMBLE_DURATION",
+  "durationSource": "export",
+  "cardDocDurationInFrames": null,
+  "fps": 30,
+  "width": 1920,
+  "height": 1080,
+  "status": "generated",
+  "description": "首词以 2.3 倍字号占据画面中央、hold 期间继续推近 6%，随后一条曲线同时完成「缩回终字号」与「整行左滑归位」，后续词各自从槽位右侧 0.5em 被推进来；支点横向钉首词中心、纵向钉基线（挂载时实测），整行上移的同一时窗副行浮出，停一拍后整幕 crash-zoom 推近失焦交棒",
+  "useWhen": "品牌名/产品名的 Introducing 字卡；发布会式开场第二镜；一句话主张需要\"先让一个词占满画面、再把整句补齐\"的场合",
+  "brandReplacement": [
+    "typography/lead-word-zoom-assemble/LeadWordZoomAssemble.tsx：'Introducing video-shotcraft' -> 'Introducing Brand'",
+    "typography/lead-word-zoom-assemble/LeadWordZoomAssemble.tsx：'video-shotcraft' -> 'Brand'"
+  ],
+  "generation": "Source arithmetic retained; JSX lowered to native DOM descriptors; paused GSAP timeline drives absolute source frame. No React renderer or Remotion player. Numeric helpers (interpolate, interpolateColors, spring, Easing) are an independent implementation; no Remotion code is included. v2: generic hook shims, Brand.tsx replaced by neutral placeholder, brand and product names in text literals replaced.",
+  "libraryId": "shotcraft-lead-word-zoom-assemble"
+}

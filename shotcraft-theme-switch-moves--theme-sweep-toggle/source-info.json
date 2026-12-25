@@ -1,0 +1,32 @@
+{
+  "id": "theme-switch-moves--theme-sweep-toggle",
+  "stem": "ThemeSweepToggle",
+  "upstreamCommit": "1266a3ec4831289c4d893d42dd5102723658039a",
+  "upstreamRepo": "https://github.com/Vincentwei1021/video-shotcraft",
+  "source": "demos/interaction/theme-switch-moves/ThemeSweepToggle.tsx",
+  "category": "interaction",
+  "sourceCard": "theme-switch-moves",
+  "sourceStyle": "theme-sweep-toggle",
+  "sourceStyleCandidates": [
+    "theme-sweep-toggle",
+    "palette-theme-ripple"
+  ],
+  "chosenVersion": "第二版",
+  "chosenVersionKey": "after",
+  "upstreamName": "主题斜扫切换",
+  "durationInFrames": 140,
+  "durationConst": "THEME_SWEEP_TOGGLE_DURATION",
+  "durationSource": "export",
+  "cardDocDurationInFrames": null,
+  "fps": 30,
+  "width": 1920,
+  "height": 1080,
+  "status": "generated",
+  "description": "深色版 clip-path polygon 15° 斜边扫场（out poly3 先快后缓 ~38f），边界 4px 白亮线+18px 辉光，扫完 2f 淡出；深版 scale 1→0.995→1 坐实",
+  "useWhen": "深色模式/主题功能的叙事段落；同一 UI \"在你眼前变色\"而非切到新场景",
+  "brandReplacement": [
+    "源码闭包引用 _fixtures/Brand.tsx（标志、字标、品牌色或文案库），已换成中性占位品牌件；入口文件直接画了标志或字标"
+  ],
+  "generation": "Source arithmetic retained; JSX lowered to native DOM descriptors; paused GSAP timeline drives absolute source frame. No React renderer or Remotion player. Numeric helpers (interpolate, interpolateColors, spring, Easing) are an independent implementation; no Remotion code is included. v2: generic hook shims, Brand.tsx replaced by neutral placeholder, brand and product names in text literals replaced.",
+  "libraryId": "shotcraft-theme-switch-moves--theme-sweep-toggle"
+}

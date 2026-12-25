@@ -1,0 +1,26 @@
+{
+  "id": "type-assembly-moves--tracking-expand-reveal",
+  "stem": "TrackingExpandReveal",
+  "source": "video-shotcraft/demos/typography/type-assembly-moves/TrackingExpandReveal.tsx",
+  "category": "typography",
+  "sourceCard": "type-assembly-moves",
+  "sourceStyleCandidates": [
+    "split-text-stagger",
+    "drift-assembly",
+    "tracking-expand",
+    "text-on-path"
+  ],
+  "durationInFrames": 150,
+  "fps": 30,
+  "width": 1920,
+  "height": 1080,
+  "status": "rendered-reviewed",
+  "description": "文字集结四式——split-text-stagger 逐字裂升、letterform-drift-assembly 漂移合拢、tracking-expand-reveal 字距呼吸、text-on-path 沿线流入",
+  "useWhen": "大标题/标语的入场；与 type-entrance-moves 两式、split-flap-title、document-typewriter-reveal 同属标题入场大品类，全片 ≤2 种",
+  "registryDurationInFrames": 56,
+  "durationAdjusted": true,
+  "durationSource": "card",
+  "generation": "Source arithmetic retained; JSX lowered to native DOM descriptors; paused GSAP timeline drives absolute source frame. No React renderer or Remotion player. Numeric helpers (interpolate, interpolateColors, spring, Easing) are an independent implementation; no Remotion code is included.",
+  "verification": "verification/type-assembly-moves--tracking-expand-reveal.json",
+  "preview": "previews/type-assembly-moves--tracking-expand-reveal.mp4"
+}

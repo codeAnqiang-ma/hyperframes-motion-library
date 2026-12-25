@@ -1,0 +1,37 @@
+{
+  "id": "timeline-travel",
+  "stem": "TimelineTravel",
+  "upstreamCommit": "1266a3ec4831289c4d893d42dd5102723658039a",
+  "upstreamRepo": "https://github.com/Vincentwei1021/video-shotcraft",
+  "source": "demos/data/timeline-travel/TimelineTravel.tsx",
+  "category": "data",
+  "sourceCard": "timeline-travel",
+  "sourceStyle": "timeline-travel",
+  "sourceStyleCandidates": [
+    "timeline-travel"
+  ],
+  "chosenVersion": "第一版",
+  "chosenVersionKey": "v1",
+  "upstreamName": "时间线穿行",
+  "durationInFrames": 160,
+  "durationConst": "TIMELINE_TRAVEL_DURATION",
+  "durationSource": "export",
+  "cardDocDurationInFrames": null,
+  "fps": 30,
+  "width": 1920,
+  "height": 1080,
+  "status": "generated",
+  "description": "时间轴横移——镜头沿水平刻度轴加速掠过版本刻度，每过一格卡片弹立短停，末刻度急停推近",
+  "useWhen": "changelog/里程碑/发展史段落（\"我们一直在发货\"的另一种拍法）；与 scroll-brake-moves 分工：那卡是纵向列表急刹，本卡是横向时间旅行",
+  "brandReplacement": [
+    "源码闭包引用 _fixtures/Brand.tsx（标志、字标、品牌色或文案库），已换成中性占位品牌件；入口文件直接画了标志或字标",
+    "data/timeline-travel/TimelineTravel.tsx：'Remotion render' -> 'Video render'",
+    "data/timeline-travel/TimelineTravel.tsx：'Every shot, tuned in one place.' -> 'Every part, shown in one place.'",
+    "data/timeline-travel/TimelineTravel.tsx：'Direct the film. Let the agent shoot it.' -> 'Start the project. Let the team ship it.'",
+    "data/timeline-travel/TimelineTravel.tsx：'Claude Code & Codex' -> 'Any coding agent'",
+    "_fixtures/Fixtures.tsx：video-shotcraft -> Brand",
+    "_fixtures/Fixtures.tsx：video-shotcraft -> Brand"
+  ],
+  "generation": "Source arithmetic retained; JSX lowered to native DOM descriptors; paused GSAP timeline drives absolute source frame. No React renderer or Remotion player. Numeric helpers (interpolate, interpolateColors, spring, Easing) are an independent implementation; no Remotion code is included. v2: generic hook shims, Brand.tsx replaced by neutral placeholder, brand and product names in text literals replaced.",
+  "libraryId": "shotcraft-timeline-travel"
+}

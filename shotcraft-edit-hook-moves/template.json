@@ -1,0 +1,48 @@
+{
+  "schemaVersion": 1,
+  "id": "shotcraft-edit-hook-moves",
+  "name": "片尾字标后插彩蛋再收回",
+  "description": "界面收黑后出现字标，中间短插 UI 特写彩蛋，再回字标。整段横屏镜头，独占时间。",
+  "category": "口播与教程",
+  "tags": [
+    "shotcraft复刻",
+    "outro",
+    "edit-hook-moves",
+    "整段镜头",
+    "片尾字标后插彩蛋再收回",
+    "固定演示内容",
+    "非透明叠加",
+    "能量中"
+  ],
+  "roles": [
+    "outro"
+  ],
+  "roleNotes": "与普通淡出片尾相比，多一次结束后的短暂返场。",
+  "useWhen": "全片信息已经讲完，要用一次短彩蛋留下记忆时使用。",
+  "avoidWhen": "不要用作中段转场；彩蛋不能承载必须读懂的新信息。预置文案、数据、品牌或素材与口播不符时，换可编辑模板；不要叠在另一段完整画面上。",
+  "kind": "composition",
+  "version": 1,
+  "entry": "index.html",
+  "duration": 5.0,
+  "createdAt": "2026-09-19T01:33:34+08:00",
+  "defaults": {
+    "width": 1920,
+    "height": 1080,
+    "duration": 5.0
+  },
+  "parameterSchema": [],
+  "mediaFields": [],
+  "inputs": [
+    "无工作台可填的文案、数据、颜色或素材参数，按当前固定演示播放。",
+    "画幅固定为 1920×1080，带背景整段使用，不是透明叠加层；不支持直接改宽高转竖屏。",
+    "duration 为当前完整动画时长；排片裁短须避开未完成动作，阅读不足时在清晰稳定段另留停顿。"
+  ],
+  "outputState": "纯黑底中央 ACME 字标停住；可接黑场结束或留尾帧，不要再开启新功能段。",
+  "posterSec": 2.25,
+  "thumbnail": "thumbnail.jpg",
+  "referenceVideo": "video-shotcraft/demos/outro/edit-hook-moves/LogoStingButton.tsx",
+  "sourceId": "edit-hook-moves",
+  "sourceStem": "LogoStingButton",
+  "preview": "preview.mp4",
+  "liveEntry": "index.html"
+}

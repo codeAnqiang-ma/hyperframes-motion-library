@@ -1,0 +1,36 @@
+{
+  "id": "assemble-then-type-flyin",
+  "stem": "AssembleThenTypeFlyin",
+  "upstreamCommit": "1266a3ec4831289c4d893d42dd5102723658039a",
+  "upstreamRepo": "https://github.com/Vincentwei1021/video-shotcraft",
+  "source": "demos/effects/assemble-then-type-flyin/AssembleThenTypeFlyin.tsx",
+  "category": "effects",
+  "sourceCard": "assemble-then-type-flyin",
+  "sourceStyle": "assemble-then-type-flyin",
+  "sourceStyleCandidates": [
+    "assemble-then-type-flyin"
+  ],
+  "chosenVersion": "第二版",
+  "chosenVersionKey": "after",
+  "upstreamName": "骨架装配落字",
+  "durationInFrames": 168,
+  "durationConst": "ASSEMBLE_THEN_TYPE_FLYIN_DURATION",
+  "durationSource": "export",
+  "cardDocDurationInFrames": null,
+  "fps": 30,
+  "width": 1920,
+  "height": 1080,
+  "status": "generated",
+  "description": "空的暗底网格上，无文字的组件骨架先从四面八方飞入贴合；随后各处文字逐字从 3D 空间旋转着飞来落位，先大标题后小标注，全部落位后页面成形",
+  "useWhen": "页面/海报\"自己长出来\"的开场；排版类产品的能力展示；从骨架到成稿的两段式叙事",
+  "brandReplacement": [
+    "源码闭包引用 _fixtures/Brand.tsx（标志、字标、品牌色或文案库），已换成中性占位品牌件；入口文件直接画了标志或字标",
+    "effects/assemble-then-type-flyin/AssembleThenTypeFlyin.tsx：'Frame motion.' -> 'Brand line.'",
+    "effects/assemble-then-type-flyin/AssembleThenTypeFlyin.tsx：'Craft the ' -> 'Your line '",
+    "effects/assemble-then-type-flyin/AssembleThenTypeFlyin.tsx：'shot.' -> 'here.'",
+    "effects/assemble-then-type-flyin/AssembleThenTypeFlyin.tsx：'AGENT SKILL · BUILT ON REMOTION' -> 'AGENT SKILL · BUILT FOR MOTION'",
+    "effects/assemble-then-type-flyin/AssembleThenTypeFlyin.tsx：'Cinematic product videos, crafted by your agent.' -> 'Placeholder product copy, written for a brand.'"
+  ],
+  "generation": "Source arithmetic retained; JSX lowered to native DOM descriptors; paused GSAP timeline drives absolute source frame. No React renderer or Remotion player. Numeric helpers (interpolate, interpolateColors, spring, Easing) are an independent implementation; no Remotion code is included. v2: generic hook shims, Brand.tsx replaced by neutral placeholder, brand and product names in text literals replaced.",
+  "libraryId": "shotcraft-assemble-then-type-flyin"
+}

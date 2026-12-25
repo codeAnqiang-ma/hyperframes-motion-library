@@ -1,0 +1,50 @@
+{
+  "schemaVersion": 1,
+  "id": "shotcraft-circle-match-iris",
+  "name": "圆心匹配光圈切",
+  "description": "圆心匹配光圈切——光圈从页面上圆形元素的圆心炸开，圈内新页的圆形图表接在同一个圆上；匹配剪辑给光圈一个语义锚点。本卡取其中 CircleMatchIris 这一式。整段横屏镜头，独占时间。",
+  "category": "转场",
+  "tags": [
+    "shotcraft复刻",
+    "shotcraft-v2",
+    "transition",
+    "circle-match-iris",
+    "整段镜头",
+    "圆心匹配光圈切",
+    "固定演示内容",
+    "非透明叠加",
+    "能量中高",
+    "上游第二版"
+  ],
+  "roles": [
+    "transition"
+  ],
+  "roleNotes": "普通 iris 光圈（词汇表原条目）从任意点开圈，观众只读到“换页了”。",
+  "useWhen": "前景有圆形元素（头像、图标、圆钮）、后景有圆形主体（donut 图、圆环进度）的接缝；转场技法卡。",
+  "avoidWhen": "这是转场镜头，不要单独作为信息段使用；不要连续接另一段转场。预置文案、数据、品牌或素材与口播不符时，换可编辑模板；不要叠在另一段完整画面上。",
+  "kind": "composition",
+  "version": 2,
+  "entry": "index.html",
+  "duration": 5.5,
+  "createdAt": "2026-10-31T12:00:00+08:00",
+  "defaults": {
+    "width": 1920,
+    "height": 1080,
+    "duration": 5.5
+  },
+  "parameterSchema": [],
+  "mediaFields": [],
+  "inputs": [
+    "无工作台可填的文案、数据、颜色或素材参数，按当前固定演示播放。",
+    "画幅固定为 1920×1080，带背景整段使用，不是透明叠加层；不支持直接改宽高转竖屏。",
+    "duration 为当前完整动画时长；排片裁短须避开未完成动作，阅读不足时在清晰稳定段另留停顿。",
+    "画面里的品牌标志、字标和宣传文案是中性占位（几何标志加 Brand 字样），实际使用前按需要换成自己的品牌。"
+  ],
+  "outputState": "结束帧：匹配剪辑给光圈一个语义锚点。末段画面基本停稳，可以直接接下一镜。",
+  "posterSec": 4.1,
+  "thumbnail": "thumbnail.jpg",
+  "referenceVideo": "demos/transition/circle-match-iris/CircleMatchIris.tsx",
+  "sourceId": "circle-match-iris",
+  "sourceStem": "CircleMatchIris",
+  "liveEntry": "index.html"
+}

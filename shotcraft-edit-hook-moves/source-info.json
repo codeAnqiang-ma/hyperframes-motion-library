@@ -1,0 +1,23 @@
+{
+  "id": "edit-hook-moves",
+  "stem": "LogoStingButton",
+  "source": "video-shotcraft/demos/outro/edit-hook-moves/LogoStingButton.tsx",
+  "category": "outro",
+  "sourceCard": "edit-hook-moves",
+  "sourceStyleCandidates": [
+    "logo-sting-button"
+  ],
+  "durationInFrames": 150,
+  "fps": 30,
+  "width": 1920,
+  "height": 1080,
+  "status": "rendered-reviewed",
+  "description": "logo-sting-button 片尾钩子——片尾 logo 定住后突插 12f 彩蛋再收，预告片 button ending",
+  "useWhen": "片尾收束（全片 ≤1 次）",
+  "registryDurationInFrames": 150,
+  "durationAdjusted": false,
+  "durationSource": "default",
+  "generation": "Source arithmetic retained; JSX lowered to native DOM descriptors; paused GSAP timeline drives absolute source frame. No React renderer or Remotion player. Numeric helpers (interpolate, interpolateColors, spring, Easing) are an independent implementation; no Remotion code is included.",
+  "verification": "verification/edit-hook-moves.json",
+  "preview": "previews/edit-hook-moves.mp4"
+}

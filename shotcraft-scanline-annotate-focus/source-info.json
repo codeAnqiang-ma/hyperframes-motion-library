@@ -1,0 +1,34 @@
+{
+  "id": "scanline-annotate-focus",
+  "stem": "ScanlineAnnotateFocus",
+  "upstreamCommit": "1266a3ec4831289c4d893d42dd5102723658039a",
+  "upstreamRepo": "https://github.com/Vincentwei1021/video-shotcraft",
+  "source": "demos/effects/scanline-annotate-focus/ScanlineAnnotateFocus.tsx",
+  "category": "effects",
+  "sourceCard": "scanline-annotate-focus",
+  "sourceStyle": "scanline-annotate-focus",
+  "sourceStyleCandidates": [
+    "scanline-annotate-focus"
+  ],
+  "chosenVersion": "第二版",
+  "chosenVersionKey": "after",
+  "upstreamName": "扫描取景标注",
+  "durationInFrames": 150,
+  "durationConst": "SCANLINE_ANNOTATE_FOCUS_DURATION",
+  "durationSource": "export",
+  "cardDocDurationInFrames": null,
+  "fps": 30,
+  "width": 1920,
+  "height": 1080,
+  "status": "generated",
+  "description": "一条扫描线自上而下匀速掠过已存在的页面，越过哪块区块的下缘，哪块就被四角取景框从外扩处弹簧收拢对准（一次过冲），随后贴出一枚逐字打出的机器标签，顶部状态行同步计数 00/06→06/06",
+  "useWhen": "\"AI 正在读你的页面/品牌\"的分析镜头；设计系统/品牌规范的拆解介绍；产品能力的自我说明段",
+  "brandReplacement": [
+    "源码闭包引用 _fixtures/Brand.tsx（标志、字标、品牌色或文案库），已换成中性占位品牌件；入口文件直接画了标志或字标",
+    "effects/scanline-annotate-focus/ScanlineAnnotateFocus.tsx：'Frame Chisel' -> 'Brand'",
+    "effects/scanline-annotate-focus/ScanlineAnnotateFocus.tsx：GitHub -> Source",
+    "effects/scanline-annotate-focus/ScanlineAnnotateFocus.tsx：Cinematic product videos, crafted by your agent. From screenshot to showreel. -> Placeholder product copy, written for a brand. From idea to launch."
+  ],
+  "generation": "Source arithmetic retained; JSX lowered to native DOM descriptors; paused GSAP timeline drives absolute source frame. No React renderer or Remotion player. Numeric helpers (interpolate, interpolateColors, spring, Easing) are an independent implementation; no Remotion code is included. v2: generic hook shims, Brand.tsx replaced by neutral placeholder, brand and product names in text literals replaced.",
+  "libraryId": "shotcraft-scanline-annotate-focus"
+}

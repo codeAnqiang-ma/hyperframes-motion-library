@@ -1,0 +1,23 @@
+{
+  "id": "depth-layer-moves--dolly-zoom-real",
+  "stem": "DollyZoomReal",
+  "source": "video-shotcraft/demos/camera/depth-layer-moves/DollyZoomReal.tsx",
+  "category": "camera",
+  "sourceCard": "depth-layer-moves",
+  "sourceStyleCandidates": [
+    "multiplane",
+    "dolly-zoom"
+  ],
+  "durationInFrames": 135,
+  "fps": 30,
+  "width": 1920,
+  "height": 1080,
+  "status": "library-installed",
+  "description": "分层深度两款运镜——多层视差滑轨（3 层速度梯度横移出纵深）与伪 dolly-zoom（主体钉死、背景膨胀压来）",
+  "useWhen": "平面截图要\"有厚度\"的段落；戏剧性蓄力时刻用 dolly-zoom（一支片 ≤1 次）",
+  "registryDurationInFrames": 135,
+  "durationAdjusted": false,
+  "durationSource": "export",
+  "generation": "Source arithmetic retained; JSX lowered to native DOM descriptors; paused GSAP timeline drives absolute source frame. No React renderer or Remotion player. Numeric helpers (interpolate, interpolateColors, spring, Easing) are an independent implementation; no Remotion code is included.",
+  "libraryId": "shotcraft-depth-layer-moves--dolly-zoom-real"
+}

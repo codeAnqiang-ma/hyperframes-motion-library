@@ -1,0 +1,36 @@
+{
+  "id": "slam-entrance-moves--score-slam",
+  "stem": "ScoreSlam",
+  "upstreamCommit": "1266a3ec4831289c4d893d42dd5102723658039a",
+  "upstreamRepo": "https://github.com/Vincentwei1021/video-shotcraft",
+  "source": "demos/effects/slam-entrance-moves/ScoreSlam.tsx",
+  "category": "effects",
+  "sourceCard": "slam-entrance-moves",
+  "sourceStyle": "score-slam",
+  "sourceStyleCandidates": [
+    "kanada-perspective-snap",
+    "score-slam",
+    "impact-burst-kit"
+  ],
+  "chosenVersion": "第二版",
+  "chosenVersionKey": "after",
+  "upstreamName": "比分砸入",
+  "durationInFrames": 135,
+  "durationConst": "SCORE_SLAM_DURATION",
+  "durationSource": "export",
+  "cardDocDurationInFrames": null,
+  "fps": 30,
+  "width": 1920,
+  "height": 1080,
+  "status": "generated",
+  "description": "卡从 scale 2.5/rotate 5° 六帧 Easing.in(quad) 砸落，落点帧圆环扩散+尘点飞散+震屏同帧",
+  "useWhen": "主角卡/KPI 卡的重拳入场；impact-feedback 管落位后的反馈，本卡管入场本身就是冲击",
+  "brandReplacement": [
+    "源码闭包引用 _fixtures/Brand.tsx（标志、字标、品牌色或文案库），已换成中性占位品牌件；入口文件直接画了标志或字标",
+    "effects/slam-entrance-moves/ScoreSlam.tsx：MOTION CUP FINAL · BUILT ON REMOTION -> MOTION CUP FINAL · BUILT FOR MOTION",
+    "effects/slam-entrance-moves/ScoreSlam.tsx：\"Shotcraft lifts the\" -> \"Brand lifts the\"",
+    "effects/slam-entrance-moves/ScoreSlam.tsx：Camera moves I would have keyframed for a week. -> A second placeholder quote goes right here."
+  ],
+  "generation": "Source arithmetic retained; JSX lowered to native DOM descriptors; paused GSAP timeline drives absolute source frame. No React renderer or Remotion player. Numeric helpers (interpolate, interpolateColors, spring, Easing) are an independent implementation; no Remotion code is included. v2: generic hook shims, Brand.tsx replaced by neutral placeholder, brand and product names in text literals replaced.",
+  "libraryId": "shotcraft-slam-entrance-moves--score-slam"
+}

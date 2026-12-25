@@ -1,0 +1,24 @@
+{
+  "id": "beat-cut-moves--paparazzi-flash",
+  "stem": "PaparazziFlash",
+  "source": "video-shotcraft/demos/rhythm/beat-cut-moves/PaparazziFlash.tsx",
+  "category": "rhythm",
+  "sourceCard": "beat-cut-moves",
+  "sourceStyleCandidates": [
+    "beat-cut-accelerando",
+    "paparazzi-flash"
+  ],
+  "durationInFrames": 150,
+  "fps": 30,
+  "width": 1920,
+  "height": 1080,
+  "status": "rendered-reviewed",
+  "description": "硬切当节拍乐器的两式——递进硬切串（间隔减半加速逼近）与连闪定格（三次白闪各切一个裁切）",
+  "useWhen": "高光/冲刺段落把\"切\"本身打成鼓点；A 式预告片式加速逼近，B 式颁奖连拍仪式感",
+  "registryDurationInFrames": 49,
+  "durationAdjusted": true,
+  "durationSource": "card",
+  "generation": "Source arithmetic retained; JSX lowered to native DOM descriptors; paused GSAP timeline drives absolute source frame. No React renderer or Remotion player. Numeric helpers (interpolate, interpolateColors, spring, Easing) are an independent implementation; no Remotion code is included.",
+  "verification": "verification/beat-cut-moves--paparazzi-flash.json",
+  "preview": "previews/beat-cut-moves--paparazzi-flash.mp4"
+}

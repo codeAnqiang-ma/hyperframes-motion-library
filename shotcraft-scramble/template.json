@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 1,
+  "id": "shotcraft-scramble",
+  "name": "两行乱码从左到右锁定成标题",
+  "description": "暖白纸面上的瑞士网格海报，顶部细线和两个坐标标注，下面两行 230px 等宽大字 ACCESS 和 GRANTED 先是高速跳动的浅色乱码，再从左到右逐字锁定，锁定瞬间字块反白成朱红底再落成墨色。下方锁定进度条计到 100% 变朱红，说明句逐词升起。整段横屏镜头，独占时间。",
+  "category": "字效",
+  "tags": [
+    "shotcraft复刻",
+    "typography",
+    "scramble",
+    "整段镜头",
+    "固定演示内容",
+    "非透明叠加",
+    "两行乱码从左到右锁定成标题",
+    "能量中",
+    "本机优化"
+  ],
+  "roles": [
+    "overlay-type"
+  ],
+  "roleNotes": "亮场海报版的乱码锁定，字占满画面；和暗场黑客风的乱码卡互为备选。",
+  "useWhen": "揭晓一个标题、验证通过、解密完成；需要有点技术感但画面要干净的标题卡。",
+  "avoidWhen": "两行标题要按口播改，每行不超过 7 个字母效果最好；不适合中文长句。",
+  "kind": "composition",
+  "version": 2,
+  "entry": "index.html",
+  "duration": 4.0,
+  "createdAt": "2026-10-31T21:00:00+08:00",
+  "defaults": {
+    "width": 1920,
+    "height": 1080,
+    "duration": 4.0
+  },
+  "parameterSchema": [],
+  "mediaFields": [],
+  "inputs": [
+    "画面里的英文文案和数字是占位内容，用 studio_get_template 读 contentSchema 后按口播替换。",
+    "画幅固定为 1920×1080，带背景整段使用，不是透明叠加层；不支持直接改宽高转竖屏。",
+    "duration 为当前完整动画时长；排片裁短须避开未完成动作，阅读不足时在清晰稳定段另留停顿。"
+  ],
+  "outputState": "结束帧：ACCESS GRANTED 两行墨色大字、满格朱红进度条和说明句，画面停稳。",
+  "posterSec": 3.7,
+  "thumbnail": "thumbnail.jpg",
+  "referenceVideo": "video-shotcraft/demos/typography/scramble/Scramble.tsx",
+  "sourceId": "scramble",
+  "sourceStem": "Scramble",
+  "liveEntry": "index.html",
+  "optimizedFrom": "上游 video-shotcraft e1d15d9^ 原版 Scramble，2026-10-31 本机按上游第二轮打磨标准重做"
+}

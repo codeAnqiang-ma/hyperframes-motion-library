@@ -1,0 +1,48 @@
+{
+  "schemaVersion": 1,
+  "id": "shotcraft-element-body-moves--contact-shadow-lift",
+  "name": "卡片抬升并用阴影显示离面",
+  "description": "卡片逐张抬起，阴影变大变淡，随后落回原位。整段横屏镜头，独占时间。",
+  "category": "录屏教程",
+  "tags": [
+    "shotcraft复刻",
+    "ui-entrance",
+    "element-body-moves",
+    "整段镜头",
+    "卡片抬升并用阴影显示离面",
+    "固定演示内容",
+    "非透明叠加",
+    "能量中"
+  ],
+  "roles": [
+    "emphasis"
+  ],
+  "roleNotes": "相比轴向拉伸，以阴影交代高度，不改变卡片形状。",
+  "useWhen": "需要在同排卡里依次点名，同时保持位置关系时使用。",
+  "avoidWhen": "要永久选中一张时不合适；不要在落回前切成相似静帧造成跳动。预置文案、数据、品牌或素材与口播不符时，换可编辑模板；不要叠在另一段完整画面上。",
+  "kind": "composition",
+  "version": 1,
+  "entry": "index.html",
+  "duration": 5.3333,
+  "createdAt": "2026-09-19T01:33:34+08:00",
+  "defaults": {
+    "width": 1920,
+    "height": 1080,
+    "duration": 5.3333
+  },
+  "parameterSchema": [],
+  "mediaFields": [],
+  "inputs": [
+    "无工作台可填的文案、数据、颜色或素材参数，按当前固定演示播放。",
+    "画幅固定为 1920×1080，带背景整段使用，不是透明叠加层；不支持直接改宽高转竖屏。",
+    "duration 为当前完整动画时长；排片裁短须避开未完成动作，阅读不足时在清晰稳定段另留停顿。"
+  ],
+  "outputState": "浅底三张卡回到横排基线，阴影收回，页面上沿仍在；接被点名卡的详情，避免再抬升一轮。",
+  "posterSec": 2.4,
+  "thumbnail": "thumbnail.jpg",
+  "referenceVideo": "video-shotcraft/demos/ui-entrance/element-body-moves/ContactShadowLift.tsx",
+  "sourceId": "element-body-moves--contact-shadow-lift",
+  "sourceStem": "ContactShadowLift",
+  "preview": "preview.mp4",
+  "liveEntry": "index.html"
+}

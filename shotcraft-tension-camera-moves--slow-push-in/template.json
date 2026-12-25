@@ -1,0 +1,50 @@
+{
+  "schemaVersion": 1,
+  "id": "shotcraft-tension-camera-moves--slow-push-in",
+  "name": "导出卡住时慢推压迫、硬切到三分钟",
+  "description": "深海军蓝暗场，标签写着正在导出 4K 视频，260px 计时器每秒跳一下，进度条卡在 97% 只爬一点点，背后一圈虚化的大进度环。三层按不同倍率越推越快，暗角同步收紧。第 4 秒零过渡硬切到冷白亮场：同位置的进度条已满，大字 3 min，结论句逐词升起。整段横屏镜头，独占时间。",
+  "category": "运镜与空间",
+  "tags": [
+    "shotcraft复刻",
+    "camera",
+    "tension-camera-moves",
+    "整段镜头",
+    "固定演示内容",
+    "非透明叠加",
+    "导出卡住时慢推压迫、硬切到三分钟",
+    "能量中",
+    "本机优化"
+  ],
+  "roles": [
+    "emphasis",
+    "transition"
+  ],
+  "roleNotes": "压迫感来自三层视差慢推和暗角收紧，硬切前后进度条位置对齐，切点有对位。",
+  "useWhen": "讲以前很慢、现在很快的前后对比；痛点铺垫后揭晓新方案的那一刀。",
+  "avoidWhen": "前后两景的文案和数字要按口播改；硬切点固定在第 4 秒，排片时不要裁掉。",
+  "kind": "composition",
+  "version": 2,
+  "entry": "index.html",
+  "duration": 5.6667,
+  "createdAt": "2026-10-31T21:00:00+08:00",
+  "defaults": {
+    "width": 1920,
+    "height": 1080,
+    "duration": 5.6667
+  },
+  "parameterSchema": [],
+  "mediaFields": [],
+  "inputs": [
+    "画面里的英文文案和数字是占位内容，用 studio_get_template 读 contentSchema 后按口播替换。",
+    "画幅固定为 1920×1080，带背景整段使用，不是透明叠加层；不支持直接改宽高转竖屏。",
+    "duration 为当前完整动画时长；排片裁短须避开未完成动作，阅读不足时在清晰稳定段另留停顿。"
+  ],
+  "outputState": "结束帧：冷白亮场上 3 min 大字、满格进度条和结论句，画面停稳。",
+  "posterSec": 5.4,
+  "thumbnail": "thumbnail.jpg",
+  "referenceVideo": "video-shotcraft/demos/camera/tension-camera-moves/SlowPushIn.tsx",
+  "sourceId": "tension-camera-moves--slow-push-in",
+  "sourceStem": "SlowPushIn",
+  "liveEntry": "index.html",
+  "optimizedFrom": "上游 video-shotcraft e1d15d9^ 原版 SlowPushIn，2026-10-31 本机按上游第二轮打磨标准重做"
+}

@@ -1,0 +1,50 @@
+{
+  "schemaVersion": 1,
+  "id": "shotcraft-counter-confetti",
+  "name": "数字冲到十万后纸屑炸开",
+  "description": "暖黑配橙金的暗场，上方标签 WEEKLY DOWNLOADS，260px 大数字从 0 冲到 100,000，快的时候带竖向虚化。落定瞬间数字放大一拍，冲击环扩散，橙、金、暖白三色纸屑从数字背后扇形炸开，翻面下落。下方升起增长胶囊 312% vs last month。整段横屏镜头，独占时间。",
+  "category": "口播与教程",
+  "tags": [
+    "shotcraft复刻",
+    "data",
+    "counter-confetti",
+    "整段镜头",
+    "固定演示内容",
+    "非透明叠加",
+    "数字冲到十万后纸屑炸开",
+    "能量高",
+    "本机优化"
+  ],
+  "roles": [
+    "emphasis",
+    "overlay-type"
+  ],
+  "roleNotes": "数字有标签和增长对比，不是孤零零一个数；计数不在尾数上磨蹭，冲击集中在落定那一拍。",
+  "useWhen": "讲里程碑数字、增长成绩、下载量和用户数破某个关口。",
+  "avoidWhen": "数字、标签、增长率都要按口播改；同一支片子里不要连用两次庆祝类收尾。",
+  "kind": "composition",
+  "version": 2,
+  "entry": "index.html",
+  "duration": 5.0,
+  "createdAt": "2026-10-31T21:00:00+08:00",
+  "defaults": {
+    "width": 1920,
+    "height": 1080,
+    "duration": 5.0
+  },
+  "parameterSchema": [],
+  "mediaFields": [],
+  "inputs": [
+    "画面里的英文文案和数字是占位内容，用 studio_get_template 读 contentSchema 后按口播替换。",
+    "画幅固定为 1920×1080，带背景整段使用，不是透明叠加层；不支持直接改宽高转竖屏。",
+    "duration 为当前完整动画时长；排片裁短须避开未完成动作，阅读不足时在清晰稳定段另留停顿。"
+  ],
+  "outputState": "结束帧：标签、100,000 大数字和增长胶囊上下排开，纸屑已落尽，暖光停在数字后面。",
+  "posterSec": 4.6,
+  "thumbnail": "thumbnail.jpg",
+  "referenceVideo": "video-shotcraft/demos/data/counter-confetti/CounterConfetti.tsx",
+  "sourceId": "counter-confetti",
+  "sourceStem": "CounterConfetti",
+  "liveEntry": "index.html",
+  "optimizedFrom": "上游 video-shotcraft e1d15d9^ 原版 CounterConfetti，2026-10-31 本机按上游第二轮打磨标准重做"
+}

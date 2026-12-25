@@ -1,0 +1,23 @@
+{
+  "id": "line-boil",
+  "stem": "LineBoil",
+  "source": "video-shotcraft/demos/effects/line-boil/LineBoil.tsx",
+  "category": "effects",
+  "sourceCard": "line-boil",
+  "sourceStyleCandidates": [
+    "line-boil"
+  ],
+  "durationInFrames": 150,
+  "fps": 30,
+  "width": 1920,
+  "height": 1080,
+  "status": "rendered-reviewed",
+  "description": "线条沸腾——hold 期间文字/描边轮廓每 3 帧轻微扭动一次，像手绘逐帧重描，静止画面保持\"活着\"的呼吸感",
+  "useWhen": "标题字卡/描边元素的长 hold 段（黑场字卡升级首选）；质感层手法，寄生在别的镜头上",
+  "registryDurationInFrames": 105,
+  "durationAdjusted": true,
+  "durationSource": "inline",
+  "generation": "Source arithmetic retained; JSX lowered to native DOM descriptors; paused GSAP timeline drives absolute source frame. No React renderer or Remotion player. Numeric helpers (interpolate, interpolateColors, spring, Easing) are an independent implementation; no Remotion code is included.",
+  "verification": "verification/line-boil.json",
+  "preview": "previews/line-boil.mp4"
+}

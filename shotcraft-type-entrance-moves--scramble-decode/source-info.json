@@ -1,0 +1,24 @@
+{
+  "id": "type-entrance-moves--scramble-decode",
+  "stem": "ScrambleDecode",
+  "source": "video-shotcraft/demos/typography/type-entrance-moves/ScrambleDecode.tsx",
+  "category": "typography",
+  "sourceCard": "type-entrance-moves",
+  "sourceStyleCandidates": [
+    "scramble-decode",
+    "letter-drop-physics"
+  ],
+  "durationInFrames": 150,
+  "fps": 30,
+  "width": 1920,
+  "height": 1080,
+  "status": "rendered-reviewed",
+  "description": "标题文字入场两式——scramble-decode 乱码解码（噪声里长出答案）与 letter-drop-physics 字符坠落（重力砸落弹跳归位），按调性二选一",
+  "useWhen": "大标题/章节字卡的入场；与 split-flap-title（机械翻牌）、document-typewriter-reveal（打字机）同品类互斥选用",
+  "registryDurationInFrames": 66,
+  "durationAdjusted": true,
+  "durationSource": "card",
+  "generation": "Source arithmetic retained; JSX lowered to native DOM descriptors; paused GSAP timeline drives absolute source frame. No React renderer or Remotion player. Numeric helpers (interpolate, interpolateColors, spring, Easing) are an independent implementation; no Remotion code is included.",
+  "verification": "verification/type-entrance-moves--scramble-decode.json",
+  "preview": "previews/type-entrance-moves--scramble-decode.mp4"
+}

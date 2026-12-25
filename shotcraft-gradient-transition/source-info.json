@@ -1,0 +1,31 @@
+{
+  "id": "gradient-transition",
+  "stem": "GradientTransition",
+  "upstreamCommit": "1266a3ec4831289c4d893d42dd5102723658039a",
+  "upstreamRepo": "https://github.com/Vincentwei1021/video-shotcraft",
+  "source": "demos/transition/gradient-transition/GradientTransition.tsx",
+  "category": "transition",
+  "sourceCard": "gradient-transition",
+  "sourceStyle": "gradient-transition",
+  "sourceStyleCandidates": [
+    "gradient-transition"
+  ],
+  "chosenVersion": "第二版",
+  "chosenVersionKey": "after",
+  "upstreamName": "渐变参数变奏",
+  "durationInFrames": 200,
+  "durationConst": "GRADIENT_TRANSITION_DURATION",
+  "durationSource": "export",
+  "cardDocDurationInFrames": null,
+  "fps": 30,
+  "width": 1920,
+  "height": 1080,
+  "status": "generated",
+  "description": "背景在 linear、radial、conic 三类 CSS 渐变间平滑过渡——角度、色标、中心、半径逐参数插值，段间交叉淡化换类型",
+  "useWhen": "氛围底/章节底色的连续变奏；给静态排版段落提供\"活着\"的背景层",
+  "brandReplacement": [
+    "源码闭包引用 _fixtures/Brand.tsx（标志、字标、品牌色或文案库），已换成中性占位品牌件；入口文件直接画了标志或字标"
+  ],
+  "generation": "Source arithmetic retained; JSX lowered to native DOM descriptors; paused GSAP timeline drives absolute source frame. No React renderer or Remotion player. Numeric helpers (interpolate, interpolateColors, spring, Easing) are an independent implementation; no Remotion code is included. v2: generic hook shims, Brand.tsx replaced by neutral placeholder, brand and product names in text literals replaced.",
+  "libraryId": "shotcraft-gradient-transition"
+}

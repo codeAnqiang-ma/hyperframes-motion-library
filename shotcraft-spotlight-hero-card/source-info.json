@@ -1,0 +1,32 @@
+{
+  "id": "spotlight-hero-card",
+  "stem": "SpotlightHeroCard",
+  "upstreamCommit": "1266a3ec4831289c4d893d42dd5102723658039a",
+  "upstreamRepo": "https://github.com/Vincentwei1021/video-shotcraft",
+  "source": "demos/opening/spotlight-hero-card/SpotlightHeroCard.tsx",
+  "category": "opening",
+  "sourceCard": "spotlight-hero-card",
+  "sourceStyle": "spotlight-hero-card",
+  "sourceStyleCandidates": [
+    "spotlight-hero-card"
+  ],
+  "chosenVersion": "第二版",
+  "chosenVersionKey": "after",
+  "upstreamName": "聚光主角卡",
+  "durationInFrames": 172,
+  "durationConst": "SPOTLIGHT_HERO_CARD_DURATION",
+  "durationSource": "export",
+  "cardDocDurationInFrames": 172,
+  "fps": 30,
+  "width": 1920,
+  "height": 1080,
+  "status": "generated",
+  "description": "关灯的剧场里一束钨丝聚光（带体积光柱）扫过页面锁定一张卡，斜侧推进后卡片弹起悬浮、香槟色光束沿轮廓两圈、连同 3D 注记一起贴回原位",
+  "useWhen": "\"单一主角\"式产品开场；把一个核心对象（卡片/条目/模块）立成全片主角",
+  "brandReplacement": [
+    "opening/spotlight-hero-card/SpotlightHeroCard.tsx：in motion. -> on screen.",
+    "使用页面截图贴图；贴图页头的标志与字标已换成占位品牌（见 shared/textures/live）"
+  ],
+  "generation": "Source arithmetic retained; JSX lowered to native DOM descriptors; paused GSAP timeline drives absolute source frame. No React renderer or Remotion player. Numeric helpers (interpolate, interpolateColors, spring, Easing) are an independent implementation; no Remotion code is included. v2: generic hook shims, Brand.tsx replaced by neutral placeholder, brand and product names in text literals replaced.",
+  "libraryId": "shotcraft-spotlight-hero-card"
+}

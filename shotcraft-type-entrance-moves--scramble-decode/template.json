@@ -1,0 +1,48 @@
+{
+  "schemaVersion": 1,
+  "id": "shotcraft-type-entrance-moves--scramble-decode",
+  "name": "乱码解码并完成底部进度线",
+  "description": "乱码从左到右锁定为真字，锁定有短闪，底部进度线同步增长。整段横屏镜头，独占时间。",
+  "category": "字效",
+  "tags": [
+    "shotcraft复刻",
+    "typography",
+    "type-entrance-moves",
+    "整段镜头",
+    "乱码解码并完成底部进度线",
+    "固定演示内容",
+    "非透明叠加",
+    "能量中"
+  ],
+  "roles": [
+    "overlay-type"
+  ],
+  "roleNotes": "与暗底 scramble 相比，浅底并带可见完成进度，强调解码过程结束。",
+  "useWhen": "代码名、技术标题或系统就绪提示适合机器语气时使用。",
+  "avoidWhen": "不适合长文阅读；不要连用两种乱码模板。预置文案、数据、品牌或素材与口播不符时，换可编辑模板；不要叠在另一段完整画面上。",
+  "kind": "composition",
+  "version": 1,
+  "entry": "index.html",
+  "duration": 5.0,
+  "createdAt": "2026-09-19T01:33:34+08:00",
+  "defaults": {
+    "width": 1920,
+    "height": 1080,
+    "duration": 5.0
+  },
+  "parameterSchema": [],
+  "mediaFields": [],
+  "inputs": [
+    "无工作台可填的文案、数据、颜色或素材参数，按当前固定演示播放。",
+    "画幅固定为 1920×1080，带背景整段使用，不是透明叠加层；不支持直接改宽高转竖屏。",
+    "duration 为当前完整动画时长；排片裁短须避开未完成动作，阅读不足时在清晰稳定段另留停顿。"
+  ],
+  "outputState": "浅底中央 DECODE SPEED 完整，下方进度线已长满，字符停止跳动；接功能说明或结果，不再展示加载。",
+  "posterSec": 2.25,
+  "thumbnail": "thumbnail.jpg",
+  "referenceVideo": "video-shotcraft/demos/typography/type-entrance-moves/ScrambleDecode.tsx",
+  "sourceId": "type-entrance-moves--scramble-decode",
+  "sourceStem": "ScrambleDecode",
+  "preview": "preview.mp4",
+  "liveEntry": "index.html"
+}

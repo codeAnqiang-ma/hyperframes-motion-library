@@ -1,0 +1,48 @@
+{
+  "schemaVersion": 1,
+  "id": "shotcraft-page-turn-transitions--cube-rotate",
+  "name": "两页贴立方体相邻面翻转",
+  "description": "旧页转向侧面变暗，新页从另一面转正变亮。整段横屏镜头，独占时间。",
+  "category": "原站画面转场",
+  "tags": [
+    "shotcraft复刻",
+    "transition",
+    "page-turn-transitions",
+    "整段镜头",
+    "两页贴立方体相邻面翻转",
+    "固定演示内容",
+    "非透明叠加",
+    "能量中"
+  ],
+  "roles": [
+    "transition"
+  ],
+  "roleNotes": "比对开门多空间转面，强调翻过一页进入下一章。",
+  "useWhen": "章节之间关系清楚且片子允许三维页面风格时使用。",
+  "avoidWhen": "不能连续转两次；同一页的操作细节不要借翻面断开。预置文案、数据、品牌或素材与口播不符时，换可编辑模板；不要叠在另一段完整画面上。",
+  "kind": "composition",
+  "version": 1,
+  "entry": "index.html",
+  "duration": 5.0,
+  "createdAt": "2026-09-19T13:10:00+08:00",
+  "defaults": {
+    "width": 1920,
+    "height": 1080,
+    "duration": 5.0
+  },
+  "parameterSchema": [],
+  "mediaFields": [],
+  "inputs": [
+    "无工作台可填的文案、数据、颜色或素材参数，按当前固定演示播放。",
+    "画幅固定为 1920×1080，带背景整段使用，不是透明叠加层；不支持直接改宽高转竖屏。",
+    "duration 为当前完整动画时长；排片裁短须避开未完成动作，阅读不足时在清晰稳定段另留停顿。"
+  ],
+  "outputState": "浅底中间的列表页转正，左右留浅灰边，左侧导航保留；接正面内容近景，避免接反方向旋转。",
+  "posterSec": 2.25,
+  "thumbnail": "thumbnail.jpg",
+  "referenceVideo": "video-shotcraft/demos/transition/page-turn-transitions/CubeRotate.tsx",
+  "sourceId": "page-turn-transitions--cube-rotate",
+  "sourceStem": "CubeRotate",
+  "preview": "preview.mp4",
+  "liveEntry": "index.html"
+}

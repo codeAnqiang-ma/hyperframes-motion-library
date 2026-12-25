@@ -1,0 +1,50 @@
+{
+  "schemaVersion": 1,
+  "id": "shotcraft-card-stack",
+  "name": "牌堆扇展",
+  "description": "一组模板卡（demo 9 张）从屏幕下方逐张 spring 弹入、越落越快叠成一摞，全员落位后整摞一次性展成扇面——每张按序号偏转 6.5°、横移 138px，最后中心卡被抽出。本卡取其中 CardStack 这一式。整段横屏镜头，独占时间。",
+  "category": "界面登场与陈列",
+  "tags": [
+    "shotcraft复刻",
+    "shotcraft-v2",
+    "ui-entrance",
+    "card-stack",
+    "整段镜头",
+    "牌堆扇展",
+    "固定演示内容",
+    "非透明叠加",
+    "能量中高",
+    "上游第二版"
+  ],
+  "roles": [
+    "media-showcase"
+  ],
+  "roleNotes": "一摞卡先聚成一个物体，再摊开成一组物体——顺序很关键：先给“整体”再给“个体”。",
+  "useWhen": "需要交代“我们有一组东西”的产品段落；卡片墙、模板库、方案列表的建立镜头，也能当 logo 前的一拍蓄势。",
+  "avoidWhen": "不适合逐条细读界面内容；不要接另一段同类陈列入场。预置文案、数据、品牌或素材与口播不符时，换可编辑模板；不要叠在另一段完整画面上。",
+  "kind": "composition",
+  "version": 2,
+  "entry": "index.html",
+  "duration": 5.0,
+  "createdAt": "2026-10-31T12:00:00+08:00",
+  "defaults": {
+    "width": 1920,
+    "height": 1080,
+    "duration": 5.0
+  },
+  "parameterSchema": [],
+  "mediaFields": [],
+  "inputs": [
+    "无工作台可填的文案、数据、颜色或素材参数，按当前固定演示播放。",
+    "画幅固定为 1920×1080，带背景整段使用，不是透明叠加层；不支持直接改宽高转竖屏。",
+    "duration 为当前完整动画时长；排片裁短须避开未完成动作，阅读不足时在清晰稳定段另留停顿。",
+    "画面里的品牌标志、字标和宣传文案是中性占位（几何标志加 Brand 字样），实际使用前按需要换成自己的品牌。"
+  ],
+  "outputState": "结束帧：最后中心卡被抽出。末段画面基本停稳，可以直接接下一镜。",
+  "posterSec": 4.13,
+  "thumbnail": "thumbnail.jpg",
+  "referenceVideo": "demos/ui-entrance/card-stack/CardStack.tsx",
+  "sourceId": "card-stack",
+  "sourceStem": "CardStack",
+  "liveEntry": "index.html"
+}

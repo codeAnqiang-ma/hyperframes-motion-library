@@ -1,0 +1,24 @@
+{
+  "id": "page-turn-transitions--barn-door-split",
+  "stem": "BarnDoorSplit",
+  "source": "video-shotcraft/demos/transition/page-turn-transitions/BarnDoorSplit.tsx",
+  "category": "transition",
+  "sourceCard": "page-turn-transitions",
+  "sourceStyleCandidates": [
+    "cube-rotate",
+    "barn-door-split"
+  ],
+  "durationInFrames": 150,
+  "fps": 30,
+  "width": 1920,
+  "height": 1080,
+  "status": "rendered-reviewed",
+  "description": "整页体块转场两式——cube-rotate 立方体翻转（两页贴盒子相邻面转 90°）与 barn-door-split 对开门裂幕（旧页裂两半滑出、新页迎上）",
+  "useWhen": "章节级换页：两个并列大段落之间的\"翻篇\"仪式；与 shot-transitions 系（镜头交棒）分工——那是\"航拍机移过去\"，这是\"页面自己是实体\"",
+  "registryDurationInFrames": 30,
+  "durationAdjusted": true,
+  "durationSource": "card",
+  "generation": "Source arithmetic retained; JSX lowered to native DOM descriptors; paused GSAP timeline drives absolute source frame. No React renderer or Remotion player. Numeric helpers (interpolate, interpolateColors, spring, Easing) are an independent implementation; no Remotion code is included.",
+  "verification": "verification/page-turn-transitions--barn-door-split.json",
+  "preview": "previews/page-turn-transitions--barn-door-split.mp4"
+}

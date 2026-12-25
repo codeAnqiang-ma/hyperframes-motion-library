@@ -1,0 +1,50 @@
+{
+  "schemaVersion": 1,
+  "id": "shotcraft-cel-flash-stomp",
+  "name": "三个大词砸进画面、底色闪切",
+  "description": "石墨暗场上三个白色粗斜体大词 SHIP、FASTER、TODAY. 逐拍硬切砸进画面，每词像图章一样带歪斜弹落，落定瞬间背景在暗底和荧光黄绿之间每两帧闪切，同时出一圈放射速度线，文字层不动。第三个词闪得更久并改成荧光字，最后底部荧光标签条滑入。整段横屏镜头，独占时间。",
+  "category": "字效",
+  "tags": [
+    "shotcraft复刻",
+    "typography",
+    "cel-flash-stomp",
+    "整段镜头",
+    "固定演示内容",
+    "非透明叠加",
+    "三个大词砸进画面、底色闪切",
+    "能量高",
+    "本机优化"
+  ],
+  "roles": [
+    "overlay-type",
+    "emphasis"
+  ],
+  "roleNotes": "闪切用整屏荧光色和速度线，冲击比灰底闪强得多；白字黑描边保证在两种底色上都读得清。",
+  "useWhen": "口号、三连词、发布倒数这类需要强节拍的字卡；卡点音乐的高潮段。",
+  "avoidWhen": "高频闪切不适合安静讲解段，也不要连续两镜都用；三个词要按口播改。",
+  "kind": "composition",
+  "version": 2,
+  "entry": "index.html",
+  "duration": 4.0,
+  "createdAt": "2026-10-31T21:00:00+08:00",
+  "defaults": {
+    "width": 1920,
+    "height": 1080,
+    "duration": 4.0
+  },
+  "parameterSchema": [],
+  "mediaFields": [],
+  "inputs": [
+    "画面里的英文文案和数字是占位内容，用 studio_get_template 读 contentSchema 后按口播替换。",
+    "画幅固定为 1920×1080，带背景整段使用，不是透明叠加层；不支持直接改宽高转竖屏。",
+    "duration 为当前完整动画时长；排片裁短须避开未完成动作，阅读不足时在清晰稳定段另留停顿。"
+  ],
+  "outputState": "结束帧：荧光字 TODAY. 停在暗场中央，底部荧光标签条写着版本和网址，画面停稳。",
+  "posterSec": 3.6,
+  "thumbnail": "thumbnail.jpg",
+  "referenceVideo": "video-shotcraft/demos/typography/cel-flash-stomp/CelFlashStomp.tsx",
+  "sourceId": "cel-flash-stomp",
+  "sourceStem": "CelFlashStomp",
+  "liveEntry": "index.html",
+  "optimizedFrom": "上游 video-shotcraft e1d15d9^ 原版 CelFlashStomp，2026-10-31 本机按上游第二轮打磨标准重做"
+}

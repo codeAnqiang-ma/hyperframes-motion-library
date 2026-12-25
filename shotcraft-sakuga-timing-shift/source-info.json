@@ -1,0 +1,31 @@
+{
+  "id": "sakuga-timing-shift",
+  "stem": "SakugaTimingShift",
+  "upstreamCommit": "1266a3ec4831289c4d893d42dd5102723658039a",
+  "upstreamRepo": "https://github.com/Vincentwei1021/video-shotcraft",
+  "source": "demos/rhythm/sakuga-timing-shift/SakugaTimingShift.tsx",
+  "category": "rhythm",
+  "sourceCard": "sakuga-timing-shift",
+  "sourceStyle": "sakuga-timing-shift",
+  "sourceStyleCandidates": [
+    "sakuga-timing-shift"
+  ],
+  "chosenVersion": "第二版",
+  "chosenVersionKey": "after",
+  "upstreamName": "作画式节奏变拍",
+  "durationInFrames": 150,
+  "durationConst": "SAKUGA_TIMING_SHIFT_DURATION",
+  "durationSource": "export",
+  "cardDocDurationInFrames": 150,
+  "fps": 30,
+  "width": 1920,
+  "height": 1080,
+  "status": "generated",
+  "description": "一拍三转一拍一——元素先以每 3 帧一步的手翻书顿挫移动，高潮瞬间切成逐帧丝滑冲刺，帧率量化的突变本身就是看点",
+  "useWhen": "单元素的强调性位移（卡片入场、指标冲线）；需要\"手工感→高潮爆发\"反差的段落",
+  "brandReplacement": [
+    "源码闭包引用 _fixtures/Brand.tsx（标志、字标、品牌色或文案库），已换成中性占位品牌件；入口文件直接画了标志或字标"
+  ],
+  "generation": "Source arithmetic retained; JSX lowered to native DOM descriptors; paused GSAP timeline drives absolute source frame. No React renderer or Remotion player. Numeric helpers (interpolate, interpolateColors, spring, Easing) are an independent implementation; no Remotion code is included. v2: generic hook shims, Brand.tsx replaced by neutral placeholder, brand and product names in text literals replaced.",
+  "libraryId": "shotcraft-sakuga-timing-shift"
+}

@@ -1,0 +1,33 @@
+{
+  "id": "typewriter-moves",
+  "stem": "TypewriterErrorRetype",
+  "upstreamCommit": "1266a3ec4831289c4d893d42dd5102723658039a",
+  "upstreamRepo": "https://github.com/Vincentwei1021/video-shotcraft",
+  "source": "demos/typography/typewriter-moves/TypewriterErrorRetype.tsx",
+  "category": "typography",
+  "sourceCard": "typewriter-moves",
+  "sourceStyle": "error-retype",
+  "sourceStyleCandidates": [
+    "error-retype"
+  ],
+  "chosenVersion": "第一版",
+  "chosenVersionKey": "v1",
+  "upstreamName": "打字机动效 · TypewriterErrorRetype",
+  "durationInFrames": 160,
+  "durationConst": "TYPEWRITER_ERROR_RETYPE_DURATION",
+  "durationSource": "export",
+  "cardDocDurationInFrames": null,
+  "fps": 30,
+  "width": 1920,
+  "height": 1080,
+  "status": "generated",
+  "description": "打字机 error-retype——误删重打的\"改口\"三幕剧：打出平庸词 → 犹豫 → 退格删掉 → 更快打出卖点词",
+  "useWhen": "slogan/卖点字卡、否定式文案；文字自带时间性的入场",
+  "brandReplacement": [
+    "源码闭包引用 _fixtures/Brand.tsx（标志、字标、品牌色或文案库），已换成中性占位品牌件；入口文件直接画了标志或字标",
+    "_fixtures/Fixtures.tsx：video-shotcraft -> Brand",
+    "_fixtures/Fixtures.tsx：video-shotcraft -> Brand"
+  ],
+  "generation": "Source arithmetic retained; JSX lowered to native DOM descriptors; paused GSAP timeline drives absolute source frame. No React renderer or Remotion player. Numeric helpers (interpolate, interpolateColors, spring, Easing) are an independent implementation; no Remotion code is included. v2: generic hook shims, Brand.tsx replaced by neutral placeholder, brand and product names in text literals replaced.",
+  "libraryId": "shotcraft-typewriter-moves"
+}

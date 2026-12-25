@@ -1,0 +1,33 @@
+{
+  "id": "theme-switch-moves--palette-theme-ripple",
+  "stem": "PaletteThemeRipple",
+  "upstreamCommit": "1266a3ec4831289c4d893d42dd5102723658039a",
+  "upstreamRepo": "https://github.com/Vincentwei1021/video-shotcraft",
+  "source": "demos/interaction/theme-switch-moves/PaletteThemeRipple.tsx",
+  "category": "interaction",
+  "sourceCard": "theme-switch-moves",
+  "sourceStyle": "palette-theme-ripple",
+  "sourceStyleCandidates": [
+    "theme-sweep-toggle",
+    "palette-theme-ripple"
+  ],
+  "chosenVersion": "第二版",
+  "chosenVersionKey": "after",
+  "upstreamName": "调色板主题涟漪",
+  "durationInFrames": 156,
+  "durationConst": "PALETTE_THEME_RIPPLE_DURATION",
+  "durationSource": "export",
+  "cardDocDurationInFrames": null,
+  "fps": 30,
+  "width": 1920,
+  "height": 1080,
+  "status": "generated",
+  "description": "面板 back(1.9) 弹落→逐字输入→回车面板 ease-in 收缩到 0 + 白色高光核钉住位置→圆形 clip 半径 12→1250px cubic-out 荡开，边缘 5px 白环双向辉光",
+  "useWhen": "深色模式/主题功能的叙事段落；同一 UI \"在你眼前变色\"而非切到新场景",
+  "brandReplacement": [
+    "源码闭包引用 _fixtures/Brand.tsx（标志、字标、品牌色或文案库），已换成中性占位品牌件；入口文件直接画了标志或字标",
+    "interaction/theme-switch-moves/PaletteThemeRipple.tsx：Shotcraft Commands -> Brand Commands"
+  ],
+  "generation": "Source arithmetic retained; JSX lowered to native DOM descriptors; paused GSAP timeline drives absolute source frame. No React renderer or Remotion player. Numeric helpers (interpolate, interpolateColors, spring, Easing) are an independent implementation; no Remotion code is included. v2: generic hook shims, Brand.tsx replaced by neutral placeholder, brand and product names in text literals replaced.",
+  "libraryId": "shotcraft-theme-switch-moves--palette-theme-ripple"
+}

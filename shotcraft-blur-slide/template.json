@@ -1,0 +1,55 @@
+{
+  "schemaVersion": 1,
+  "id": "shotcraft-blur-slide",
+  "name": "逐词模糊入场",
+  "description": "标题逐词入场，y 0.38em->0 + blur 18->0 + opacity 0->1 三通道走同一条 ease-out 同步收敛，词间隔约 4f；副标题在标题收完前就错峰跟进。本卡取其中 BlurSlide 这一式。整段横屏镜头，独占时间。",
+  "category": "文字与字卡",
+  "tags": [
+    "shotcraft复刻",
+    "shotcraft-v2",
+    "typography",
+    "blur-slide",
+    "整段镜头",
+    "逐词模糊入场",
+    "固定演示内容",
+    "非透明叠加",
+    "能量低",
+    "上游第二版"
+  ],
+  "roles": [
+    "overlay-type",
+    "emphasis"
+  ],
+  "upstreamRoles": [
+    "title",
+    "emphasis"
+  ],
+  "roleNotes": "这是文字 reveal 的默认解——没有奇观、没有机械感，只是把词一个个柔和地放到位。",
+  "useWhen": "几乎所有标题、副标题成对出现的场合；产品页首屏文案、章节小标题；需要“专业但不抢戏”的默认文字 reveal。",
+  "avoidWhen": "不适合超过两行的长句；不要连续接另一段同类文字入场。预置文案、数据、品牌或素材与口播不符时，换可编辑模板；不要叠在另一段完整画面上。",
+  "kind": "composition",
+  "version": 2,
+  "entry": "index.html",
+  "duration": 4.0,
+  "createdAt": "2026-10-31T12:00:00+08:00",
+  "defaults": {
+    "width": 1920,
+    "height": 1080,
+    "duration": 4.0
+  },
+  "parameterSchema": [],
+  "mediaFields": [],
+  "inputs": [
+    "无工作台可填的文案、数据、颜色或素材参数，按当前固定演示播放。",
+    "画幅固定为 1920×1080，带背景整段使用，不是透明叠加层；不支持直接改宽高转竖屏。",
+    "duration 为当前完整动画时长；排片裁短须避开未完成动作，阅读不足时在清晰稳定段另留停顿。",
+    "画面里的品牌标志、字标和宣传文案是中性占位（几何标志加 Brand 字样），实际使用前按需要换成自己的品牌。"
+  ],
+  "outputState": "结束帧：副标题在标题收完前就错峰跟进。末段画面基本停稳，可以直接接下一镜。",
+  "posterSec": 3.3,
+  "thumbnail": "thumbnail.jpg",
+  "referenceVideo": "demos/typography/blur-slide/BlurSlide.tsx",
+  "sourceId": "blur-slide",
+  "sourceStem": "BlurSlide",
+  "liveEntry": "index.html"
+}

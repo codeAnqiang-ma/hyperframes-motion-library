@@ -1,0 +1,24 @@
+{
+  "id": "element-body-moves--contact-shadow-lift",
+  "stem": "ContactShadowLift",
+  "source": "video-shotcraft/demos/ui-entrance/element-body-moves/ContactShadowLift.tsx",
+  "category": "ui-entrance",
+  "sourceCard": "element-body-moves",
+  "sourceStyleCandidates": [
+    "axial-stretch",
+    "contact-shadow-lift"
+  ],
+  "durationInFrames": 160,
+  "fps": 30,
+  "width": 1920,
+  "height": 1080,
+  "status": "rendered-reviewed",
+  "description": "元素身体感两式——axial-stretch 轴向拉伸糖稀拉丝、contact-shadow-lift 接触阴影离面抬升",
+  "useWhen": "给\"位置在变\"之外补\"身体在变\"：高速飞入给速度肉身（A）、卡片点名给悬浮证据（B）；A 配横冲入场，B 配 2.5D 运镜与逐张点名",
+  "registryDurationInFrames": 150,
+  "durationAdjusted": true,
+  "durationSource": "default",
+  "generation": "Source arithmetic retained; JSX lowered to native DOM descriptors; paused GSAP timeline drives absolute source frame. No React renderer or Remotion player. Numeric helpers (interpolate, interpolateColors, spring, Easing) are an independent implementation; no Remotion code is included.",
+  "verification": "verification/element-body-moves--contact-shadow-lift.json",
+  "preview": "previews/element-body-moves--contact-shadow-lift.mp4"
+}

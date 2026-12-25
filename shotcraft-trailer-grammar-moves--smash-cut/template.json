@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 1,
+  "id": "shotcraft-trailer-grammar-moves--smash-cut",
+  "name": "加速冲镜后猛切静止页",
+  "description": "页面和飞卡持续加速冲向镜头，在最强运动处硬切到静止列表。整段横屏镜头，独占时间。",
+  "category": "节奏与蒙太奇",
+  "tags": [
+    "shotcraft复刻",
+    "rhythm",
+    "trailer-grammar-moves",
+    "整段镜头",
+    "加速冲镜后猛切静止页",
+    "固定演示内容",
+    "非透明叠加",
+    "能量高"
+  ],
+  "roles": [
+    "emphasis",
+    "transition"
+  ],
+  "roleNotes": "与急推撞停相比，出口用完全静止的新画面形成速度反差。",
+  "useWhen": "高潮需要戛然而止，并把注意力交给一页结果时使用。",
+  "avoidWhen": "后面不能马上再动起来；没有结论接住时不宜制造空高潮。预置文案、数据、品牌或素材与口播不符时，换可编辑模板；不要叠在另一段完整画面上。",
+  "kind": "composition",
+  "version": 1,
+  "entry": "index.html",
+  "duration": 5.0,
+  "createdAt": "2026-09-19T01:33:34+08:00",
+  "defaults": {
+    "width": 1920,
+    "height": 1080,
+    "duration": 5.0
+  },
+  "parameterSchema": [],
+  "mediaFields": [],
+  "inputs": [
+    "无工作台可填的文案、数据、颜色或素材参数，按当前固定演示播放。",
+    "画幅固定为 1920×1080，带背景整段使用，不是透明叠加层；不支持直接改宽高转竖屏。",
+    "duration 为当前完整动画时长；排片裁短须避开未完成动作，阅读不足时在清晰稳定段另留停顿。"
+  ],
+  "outputState": "浅底完整列表页静止，左栏在左，冲镜卡已不在；用这一稳定构图讲结果，保留明显停顿。",
+  "posterSec": 2.25,
+  "thumbnail": "thumbnail.jpg",
+  "referenceVideo": "video-shotcraft/demos/rhythm/trailer-grammar-moves/SmashCut.tsx",
+  "sourceId": "trailer-grammar-moves--smash-cut",
+  "sourceStem": "SmashCut",
+  "preview": "preview.mp4",
+  "liveEntry": "index.html"
+}

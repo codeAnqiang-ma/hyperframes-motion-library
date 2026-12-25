@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 1,
+  "id": "shotcraft-particle-sand-fill",
+  "name": "粒子落下堆成柱状图",
+  "description": "粒子像沙粒落入各柱，堆满后凝为实心柱并显示数值。整段横屏镜头，独占时间。",
+  "category": "口播与教程",
+  "tags": [
+    "shotcraft复刻",
+    "data",
+    "particle-sand-fill",
+    "整段镜头",
+    "粒子落下堆成柱状图",
+    "固定演示内容",
+    "非透明叠加",
+    "能量中"
+  ],
+  "roles": [
+    "compare",
+    "process"
+  ],
+  "roleNotes": "与条形直接伸长相比，强调积累、汇聚形成量级差。",
+  "useWhen": "比较多个类别的累计量，旁白能给出类别含义时使用。",
+  "avoidWhen": "不适合表示瞬时变化或连续趋势；演示柱值不能当真实统计。预置文案、数据、品牌或素材与口播不符时，换可编辑模板；不要叠在另一段完整画面上。",
+  "kind": "composition",
+  "version": 1,
+  "entry": "index.html",
+  "duration": 5.0,
+  "createdAt": "2026-09-19T01:33:34+08:00",
+  "defaults": {
+    "width": 1920,
+    "height": 1080,
+    "duration": 5.0
+  },
+  "parameterSchema": [],
+  "mediaFields": [],
+  "inputs": [
+    "无工作台可填的文案、数据、颜色或素材参数，按当前固定演示播放。",
+    "画幅固定为 1920×1080，带背景整段使用，不是透明叠加层；不支持直接改宽高转竖屏。",
+    "duration 为当前完整动画时长；排片裁短须避开未完成动作，阅读不足时在清晰稳定段另留停顿。"
+  ],
+  "outputState": "浅底白色图框内四柱停稳，第二根橙柱最高，数值为 238、336、182、294；接最高柱的解释，保持类别顺序。",
+  "posterSec": 2.25,
+  "thumbnail": "thumbnail.jpg",
+  "referenceVideo": "video-shotcraft/demos/data/particle-sand-fill/ParticleSandFill.tsx",
+  "sourceId": "particle-sand-fill",
+  "sourceStem": "ParticleSandFill",
+  "preview": "preview.mp4",
+  "liveEntry": "index.html"
+}

@@ -1,0 +1,48 @@
+{
+  "schemaVersion": 1,
+  "id": "shotcraft-split-flap-title",
+  "name": "机械翻牌逐字组成标题",
+  "description": "字符格翻过乱码，按从左到右的波浪顺序停到目标字。整段横屏镜头，独占时间。",
+  "category": "字效",
+  "tags": [
+    "shotcraft复刻",
+    "typography",
+    "split-flap-title",
+    "整段镜头",
+    "机械翻牌逐字组成标题",
+    "固定演示内容",
+    "非透明叠加",
+    "能量中"
+  ],
+  "roles": [
+    "overlay-type"
+  ],
+  "roleNotes": "与乱码解码相比，保留实体翻牌格，语气更像机械播报。",
+  "useWhen": "章节名、发布日期或短状态标题需要明确宣告感时使用。",
+  "avoidWhen": "长句不宜逐格翻；当前背景含完整示例页面，不能当透明字层。预置文案、数据、品牌或素材与口播不符时，换可编辑模板；不要叠在另一段完整画面上。",
+  "kind": "composition",
+  "version": 1,
+  "entry": "index.html",
+  "duration": 5.0,
+  "createdAt": "2026-09-19T13:10:00+08:00",
+  "defaults": {
+    "width": 1920,
+    "height": 1080,
+    "duration": 5.0
+  },
+  "parameterSchema": [],
+  "mediaFields": [],
+  "inputs": [
+    "无工作台可填的文案、数据、颜色或素材参数，按当前固定演示播放。",
+    "画幅固定为 1920×1080，带背景整段使用，不是透明叠加层；不支持直接改宽高转竖屏。",
+    "duration 为当前完整动画时长；排片裁短须避开未完成动作，阅读不足时在清晰稳定段另留停顿。"
+  ],
+  "outputState": "浅色页面压淡，中央黑色字符格组成 SHIP FASTER 并停止翻动；读完后接功能内容，不再接另一种解码标题。",
+  "posterSec": 2.25,
+  "thumbnail": "thumbnail.jpg",
+  "referenceVideo": "video-shotcraft/demos/typography/split-flap-title/SplitFlapFlip.tsx",
+  "sourceId": "split-flap-title",
+  "sourceStem": "SplitFlapFlip",
+  "preview": "preview.mp4",
+  "liveEntry": "index.html"
+}

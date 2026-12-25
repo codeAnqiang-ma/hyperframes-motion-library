@@ -1,0 +1,35 @@
+{
+  "id": "riso-print-hits",
+  "stem": "RisoMisregistrationHit",
+  "upstreamCommit": "1266a3ec4831289c4d893d42dd5102723658039a",
+  "upstreamRepo": "https://github.com/Vincentwei1021/video-shotcraft",
+  "source": "demos/effects/riso-print-hits/RisoMisregistrationHit.tsx",
+  "category": "effects",
+  "sourceCard": "riso-print-hits",
+  "sourceStyle": "misregistration-hit",
+  "sourceStyleCandidates": [
+    "misregistration-hit"
+  ],
+  "chosenVersion": "第二版",
+  "chosenVersionKey": "after",
+  "upstreamName": "孔版印刷冲击 · RisoMisregistrationHit",
+  "durationInFrames": 120,
+  "durationConst": "RISO_MISREGISTRATION_HIT_DURATION",
+  "durationSource": "export",
+  "cardDocDurationInFrames": null,
+  "fps": 30,
+  "width": 1920,
+  "height": 1080,
+  "status": "generated",
+  "description": "套印错位冲击帧——riso-misregistration-hit 单发：标题撞停瞬间裂成双色 riso 印版，抖两下\"啪\"地套准",
+  "useWhen": "标题/卡片的命中强调，纸墨审美版的\"故障闪\"；全片 1–2 次的单发高潮",
+  "brandReplacement": [
+    "源码闭包引用 _fixtures/Brand.tsx（标志、字标、品牌色或文案库），已换成中性占位品牌件；入口文件直接画了标志或字标",
+    "effects/riso-print-hits/RisoMisregistrationHit.tsx：ON REGISTER ✶ SHOTCRAFT ✶ -> ON REGISTER ✶ BRAND ✶",
+    "effects/riso-print-hits/RisoMisregistrationHit.tsx：VIDEO-SHOTCRAFT — Nº 07 -> BRAND — Nº 07",
+    "effects/riso-print-hits/RisoMisregistrationHit.tsx：'BUILT ON REMOTION' -> 'BUILT FOR MOTION'",
+    "effects/riso-print-hits/RisoMisregistrationHit.tsx：'For Claude Code & Codex' -> 'For any coding agent'"
+  ],
+  "generation": "Source arithmetic retained; JSX lowered to native DOM descriptors; paused GSAP timeline drives absolute source frame. No React renderer or Remotion player. Numeric helpers (interpolate, interpolateColors, spring, Easing) are an independent implementation; no Remotion code is included. v2: generic hook shims, Brand.tsx replaced by neutral placeholder, brand and product names in text literals replaced.",
+  "libraryId": "shotcraft-riso-print-hits"
+}

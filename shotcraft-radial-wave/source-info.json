@@ -1,0 +1,29 @@
+{
+  "id": "radial-wave",
+  "stem": "RadialWave",
+  "upstreamCommit": "1266a3ec4831289c4d893d42dd5102723658039a",
+  "upstreamRepo": "https://github.com/Vincentwei1021/video-shotcraft",
+  "source": "demos/ui-entrance/radial-wave/RadialWave.tsx",
+  "category": "ui-entrance",
+  "sourceCard": "radial-wave",
+  "sourceStyle": "radial-wave",
+  "sourceStyleCandidates": [
+    "radial-wave"
+  ],
+  "chosenVersion": "原版",
+  "chosenVersionKey": "before",
+  "upstreamName": "点阵涟漪",
+  "durationInFrames": 114,
+  "durationConst": "RADIAL_WAVE_DURATION",
+  "durationSource": "export",
+  "cardDocDurationInFrames": null,
+  "fps": 30,
+  "width": 1920,
+  "height": 1080,
+  "status": "generated",
+  "description": "17×9 圆点阵列按到波源的欧氏距离错峰点亮，每点 scale 过冲到 1.5 再落回常亮，第一道波扫完后第二道亮蓝脉冲从外圈反向收拢回中心",
+  "useWhen": "产品/品牌开场的\"系统上电\"一拍；也用作数据网格、节点地图、覆盖范围类叙事的建立镜头",
+  "brandReplacement": [],
+  "generation": "Source arithmetic retained; JSX lowered to native DOM descriptors; paused GSAP timeline drives absolute source frame. No React renderer or Remotion player. Numeric helpers (interpolate, interpolateColors, spring, Easing) are an independent implementation; no Remotion code is included. v2: generic hook shims, Brand.tsx replaced by neutral placeholder, brand and product names in text literals replaced.",
+  "libraryId": "shotcraft-radial-wave"
+}

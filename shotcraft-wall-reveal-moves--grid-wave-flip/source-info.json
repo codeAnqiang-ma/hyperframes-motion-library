@@ -1,0 +1,24 @@
+{
+  "id": "wall-reveal-moves--grid-wave-flip",
+  "stem": "GridWaveFlip",
+  "source": "video-shotcraft/demos/ui-entrance/wall-reveal-moves/GridWaveFlip.tsx",
+  "category": "ui-entrance",
+  "sourceCard": "wall-reveal-moves",
+  "sourceStyleCandidates": [
+    "bento-light-up",
+    "grid-wave-flip",
+    "wireframe-draw-on"
+  ],
+  "durationInFrames": 150,
+  "fps": 30,
+  "width": 1920,
+  "height": 1080,
+  "status": "library-installed",
+  "description": "整墙批量入场三式——bento 逐格点亮、网格波浪翻面、蓝图描线成形，全部原位显形不位移，与 deck-deal-flyin 的飞入位移型互补成品类矩阵",
+  "useWhen": "功能墙/卡片墙/整页界面的整体亮相；内容已在原位、要\"显形\"而非\"涌入\"的段落",
+  "registryDurationInFrames": 150,
+  "durationAdjusted": false,
+  "durationSource": "card",
+  "generation": "Source arithmetic retained; JSX lowered to native DOM descriptors; paused GSAP timeline drives absolute source frame. No React renderer or Remotion player. Numeric helpers (interpolate, interpolateColors, spring, Easing) are an independent implementation; no Remotion code is included.",
+  "libraryId": "shotcraft-wall-reveal-moves--grid-wave-flip"
+}

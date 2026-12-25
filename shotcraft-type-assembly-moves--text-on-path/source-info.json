@@ -1,0 +1,31 @@
+{
+  "id": "type-assembly-moves--text-on-path",
+  "stem": "TextOnPath",
+  "upstreamCommit": "1266a3ec4831289c4d893d42dd5102723658039a",
+  "upstreamRepo": "https://github.com/Vincentwei1021/video-shotcraft",
+  "source": "demos/typography/type-assembly-moves/TextOnPath.tsx",
+  "category": "typography",
+  "sourceCard": "type-assembly-moves",
+  "sourceStyle": "text-on-path",
+  "sourceStyleCandidates": [
+    "split-text-stagger",
+    "drift-assembly",
+    "text-on-path"
+  ],
+  "chosenVersion": "第二版",
+  "chosenVersionKey": "after",
+  "upstreamName": "沿线流入",
+  "durationInFrames": 160,
+  "durationConst": "TEXT_ON_PATH_DURATION",
+  "durationSource": "export",
+  "cardDocDurationInFrames": null,
+  "fps": 30,
+  "width": 1920,
+  "height": 1080,
+  "status": "generated",
+  "description": "字符沿贝塞尔曲线鱼贯滑入（切线角旋转），到达后 12f 摆正水平",
+  "useWhen": "大标题/标语的入场；与 type-entrance-moves、document-typewriter-reveal 同属标题入场大品类，全片 ≤2 种",
+  "brandReplacement": [],
+  "generation": "Source arithmetic retained; JSX lowered to native DOM descriptors; paused GSAP timeline drives absolute source frame. No React renderer or Remotion player. Numeric helpers (interpolate, interpolateColors, spring, Easing) are an independent implementation; no Remotion code is included. v2: generic hook shims, Brand.tsx replaced by neutral placeholder, brand and product names in text literals replaced.",
+  "libraryId": "shotcraft-type-assembly-moves--text-on-path"
+}

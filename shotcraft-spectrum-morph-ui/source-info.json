@@ -1,0 +1,23 @@
+{
+  "id": "spectrum-morph-ui",
+  "stem": "SpectrumMorphUi",
+  "source": "video-shotcraft/demos/rhythm/spectrum-morph-ui/SpectrumMorphUi.tsx",
+  "category": "rhythm",
+  "sourceCard": "spectrum-morph-ui",
+  "sourceStyleCandidates": [
+    "spectrum-morph-ui"
+  ],
+  "durationInFrames": 150,
+  "fps": 30,
+  "width": 1920,
+  "height": 1080,
+  "status": "rendered-reviewed",
+  "description": "频谱化 UI——标题下划线裂成一排竖条按频谱跳动两小节，再收拢还原成直线；音乐可视化长在 UI 上",
+  "useWhen": "有音轨片子的声画同步高光段（BGM 副歌起/鼓点密集段）；标题字卡、章节页的下划线/分隔线构件",
+  "registryDurationInFrames": 64,
+  "durationAdjusted": true,
+  "durationSource": "card",
+  "generation": "Source arithmetic retained; JSX lowered to native DOM descriptors; paused GSAP timeline drives absolute source frame. No React renderer or Remotion player. Numeric helpers (interpolate, interpolateColors, spring, Easing) are an independent implementation; no Remotion code is included.",
+  "verification": "verification/spectrum-morph-ui.json",
+  "preview": "previews/spectrum-morph-ui.mp4"
+}

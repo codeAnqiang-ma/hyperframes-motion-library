@@ -1,0 +1,56 @@
+{
+  "schemaVersion": 1,
+  "id": "shotcraft-type-assembly-moves--text-on-path",
+  "name": "沿线流入",
+  "description": "字符沿贝塞尔曲线鱼贯滑入（切线角旋转），到达后 12f 摆正水平。本卡取其中 TextOnPath 这一式。整段横屏镜头，独占时间。",
+  "category": "文字与字卡",
+  "tags": [
+    "shotcraft复刻",
+    "shotcraft-v2",
+    "typography",
+    "type-assembly-moves",
+    "text-on-path",
+    "整段镜头",
+    "沿线流入",
+    "固定演示内容",
+    "非透明叠加",
+    "能量中",
+    "上游第二版"
+  ],
+  "roles": [
+    "overlay-type",
+    "emphasis"
+  ],
+  "upstreamRoles": [
+    "title",
+    "emphasis"
+  ],
+  "roleNotes": "标题入场已有“原位变形系”（字符坠落、打字机——字在原地换形态）。",
+  "useWhen": "大标题、标语的入场；与 type-entrance-moves、document-typewriter-reveal 同属标题入场大品类，全片 ≤2 种。",
+  "avoidWhen": "不适合超过两行的长句；不要连续接另一段同类文字入场。预置文案、数据、品牌或素材与口播不符时，换可编辑模板；不要叠在另一段完整画面上。",
+  "kind": "composition",
+  "version": 2,
+  "entry": "index.html",
+  "duration": 5.3333,
+  "createdAt": "2026-10-31T12:00:00+08:00",
+  "defaults": {
+    "width": 1920,
+    "height": 1080,
+    "duration": 5.3333
+  },
+  "parameterSchema": [],
+  "mediaFields": [],
+  "inputs": [
+    "无工作台可填的文案、数据、颜色或素材参数，按当前固定演示播放。",
+    "画幅固定为 1920×1080，带背景整段使用，不是透明叠加层；不支持直接改宽高转竖屏。",
+    "duration 为当前完整动画时长；排片裁短须避开未完成动作，阅读不足时在清晰稳定段另留停顿。",
+    "画面里的品牌标志、字标和宣传文案是中性占位（几何标志加 Brand 字样），实际使用前按需要换成自己的品牌。"
+  ],
+  "outputState": "结束帧：到达后 12f 摆正水平。末段画面基本停稳，可以直接接下一镜。",
+  "posterSec": 4.43,
+  "thumbnail": "thumbnail.jpg",
+  "referenceVideo": "demos/typography/type-assembly-moves/TextOnPath.tsx",
+  "sourceId": "type-assembly-moves--text-on-path",
+  "sourceStem": "TextOnPath",
+  "liveEntry": "index.html"
+}

@@ -1,0 +1,25 @@
+{
+  "id": "light-play-moves--halation-bloom",
+  "stem": "HalationBloom",
+  "source": "video-shotcraft/demos/effects/light-play-moves/HalationBloom.tsx",
+  "category": "effects",
+  "sourceCard": "light-play-moves",
+  "sourceStyleCandidates": [
+    "spotlight-sweep",
+    "sheen-sweep",
+    "halation-bloom"
+  ],
+  "durationInFrames": 150,
+  "fps": 30,
+  "width": 1920,
+  "height": 1080,
+  "status": "rendered-reviewed-with-findings",
+  "description": "光效三式——spotlight-sweep 聚光扫字、sheen 单点扫光、halation-bloom 撞停晕染",
+  "useWhen": "把光当第四种笔触（扫/擦/晕）：暗场标题揭示（A）、主角卡加冕（B）、撞停帧冲击（D）",
+  "registryDurationInFrames": 17,
+  "durationAdjusted": true,
+  "durationSource": "inline",
+  "generation": "Source arithmetic retained; JSX lowered to native DOM descriptors; paused GSAP timeline drives absolute source frame. No React renderer or Remotion player. Numeric helpers (interpolate, interpolateColors, spring, Easing) are an independent implementation; no Remotion code is included.",
+  "verification": "verification/light-play-moves--halation-bloom.json",
+  "preview": "previews/light-play-moves--halation-bloom.mp4"
+}

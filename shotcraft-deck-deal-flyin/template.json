@@ -1,0 +1,50 @@
+{
+  "schemaVersion": 1,
+  "id": "shotcraft-deck-deal-flyin",
+  "name": "发牌飞入",
+  "description": "暗色石墨桌面上的实体牌堆特写环绕开局，灯从牌堆亮到旁边的页面板，一摞卡像发牌一样硬加速甩进网格，相机追着发牌升起后仰、落在整块满板的跑道式俯瞰上定格。本卡取其中 DeckDealFlyin 这一式。整段横屏镜头，独占时间。",
+  "category": "界面登场与陈列",
+  "tags": [
+    "shotcraft复刻",
+    "shotcraft-v2",
+    "ui-entrance",
+    "deck-deal-flyin",
+    "整段镜头",
+    "发牌飞入",
+    "固定演示内容",
+    "非透明叠加",
+    "能量高",
+    "上游第二版"
+  ],
+  "roles": [
+    "media-showcase"
+  ],
+  "roleNotes": "先给悬念（这一摞是什么？），再给答案（是几十个项目，它们自己飞进页面各就各位）。",
+  "useWhen": "展示“内容量大、源源不断汇入”的列表页与卡片墙；建立信息密度的第一印象。",
+  "avoidWhen": "不适合逐条细读界面内容；不要接另一段同类陈列入场。预置文案、数据、品牌或素材与口播不符时，换可编辑模板；不要叠在另一段完整画面上。",
+  "kind": "composition",
+  "version": 2,
+  "entry": "index.html",
+  "duration": 5.0,
+  "createdAt": "2026-10-31T12:00:00+08:00",
+  "defaults": {
+    "width": 1920,
+    "height": 1080,
+    "duration": 5.0
+  },
+  "parameterSchema": [],
+  "mediaFields": [],
+  "inputs": [
+    "无工作台可填的文案、数据、颜色或素材参数，按当前固定演示播放。",
+    "画幅固定为 1920×1080，带背景整段使用，不是透明叠加层；不支持直接改宽高转竖屏。",
+    "duration 为当前完整动画时长；排片裁短须避开未完成动作，阅读不足时在清晰稳定段另留停顿。",
+    "画面里的品牌标志、字标和宣传文案是中性占位（几何标志加 Brand 字样），实际使用前按需要换成自己的品牌。"
+  ],
+  "outputState": "结束帧：相机追着发牌升起后仰、落在整块满板的跑道式俯瞰上定格。末段仍有明显运动或环境微动，接下一镜时用硬切，或在动作完成后裁掉尾部。",
+  "posterSec": 2.9,
+  "thumbnail": "thumbnail.jpg",
+  "referenceVideo": "demos/ui-entrance/deck-deal-flyin/DeckDealFlyin.tsx",
+  "sourceId": "deck-deal-flyin",
+  "sourceStem": "DeckDealFlyin",
+  "liveEntry": "index.html"
+}

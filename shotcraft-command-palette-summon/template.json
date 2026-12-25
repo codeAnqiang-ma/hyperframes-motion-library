@@ -1,0 +1,50 @@
+{
+  "schemaVersion": 1,
+  "id": "shotcraft-command-palette-summon",
+  "name": "按 ⌘K 召唤命令面板并筛选",
+  "description": "石墨暗场里先是一个读得清的工作台界面，底部升起 ⌘ 和 K 两颗键帽并按下，背景后退、压暗、虚化，命令面板从上方弹落。六条带图标和快捷键的命令错峰浮现，输入框真的敲出 dep，命令收窄到三条，匹配字母标金色，高亮条滑到首条后回车确认。整段横屏镜头，独占时间。",
+  "category": "录屏教程",
+  "tags": [
+    "shotcraft复刻",
+    "interaction",
+    "command-palette-summon",
+    "整段镜头",
+    "固定演示内容",
+    "非透明叠加",
+    "按 ⌘K 召唤命令面板并筛选",
+    "能量中",
+    "本机优化"
+  ],
+  "roles": [
+    "process",
+    "media-showcase"
+  ],
+  "roleNotes": "同类里唯一从快捷键按下开始讲的面板卡，有因果；筛选时匹配字母着色，能看懂在搜什么。",
+  "useWhen": "讲快捷键、命令面板、一键找到功能；生产力工具的操作演示。",
+  "avoidWhen": "命令文案是英文占位，和口播不符时先改内容字段；不适合展示大段搜索结果。",
+  "kind": "composition",
+  "version": 2,
+  "entry": "index.html",
+  "duration": 5.3333,
+  "createdAt": "2026-10-31T21:00:00+08:00",
+  "defaults": {
+    "width": 1920,
+    "height": 1080,
+    "duration": 5.3333
+  },
+  "parameterSchema": [],
+  "mediaFields": [],
+  "inputs": [
+    "画面里的英文文案和数字是占位内容，用 studio_get_template 读 contentSchema 后按口播替换。",
+    "画幅固定为 1920×1080，带背景整段使用，不是透明叠加层；不支持直接改宽高转竖屏。",
+    "duration 为当前完整动画时长；排片裁短须避开未完成动作，阅读不足时在清晰稳定段另留停顿。"
+  ],
+  "outputState": "结束帧：虚化的工作台上浮着命令面板，输入 dep，三条命令里首条高亮并带回车键帽，画面停稳。",
+  "posterSec": 5.0,
+  "thumbnail": "thumbnail.jpg",
+  "referenceVideo": "video-shotcraft/demos/interaction/command-palette-summon/CommandPaletteSummon.tsx",
+  "sourceId": "command-palette-summon",
+  "sourceStem": "CommandPaletteSummon",
+  "liveEntry": "index.html",
+  "optimizedFrom": "上游 video-shotcraft e1d15d9^ 原版 CommandPaletteSummon，2026-10-31 本机按上游第二轮打磨标准重做"
+}

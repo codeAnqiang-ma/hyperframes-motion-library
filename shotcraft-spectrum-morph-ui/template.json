@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 1,
+  "id": "shotcraft-spectrum-morph-ui",
+  "name": "标题下划线变频谱后还原",
+  "description": "标题下的横线裂成跳动竖条，持续一段节奏后收回直线。整段横屏镜头，独占时间。",
+  "category": "节奏与蒙太奇",
+  "tags": [
+    "shotcraft复刻",
+    "rhythm",
+    "spectrum-morph-ui",
+    "整段镜头",
+    "标题下划线变频谱后还原",
+    "固定演示内容",
+    "非透明叠加",
+    "能量中"
+  ],
+  "roles": [
+    "overlay-type",
+    "emphasis"
+  ],
+  "roleNotes": "与独立声波相比，频谱附着在标题构件上，最后恢复阅读。",
+  "useWhen": "讲音乐、音频或短暂节奏强调，且标题语义匹配时使用。",
+  "avoidWhen": "现成动画不等于自动匹配任意音轨；不要靠频谱掩盖口播重点。预置文案、数据、品牌或素材与口播不符时，换可编辑模板；不要叠在另一段完整画面上。",
+  "kind": "composition",
+  "version": 1,
+  "entry": "index.html",
+  "duration": 5.0,
+  "createdAt": "2026-09-19T01:33:34+08:00",
+  "defaults": {
+    "width": 1920,
+    "height": 1080,
+    "duration": 5.0
+  },
+  "parameterSchema": [],
+  "mediaFields": [],
+  "inputs": [
+    "无工作台可填的文案、数据、颜色或素材参数，按当前固定演示播放。",
+    "画幅固定为 1920×1080，带背景整段使用，不是透明叠加层；不支持直接改宽高转竖屏。",
+    "duration 为当前完整动画时长；排片裁短须避开未完成动作，阅读不足时在清晰稳定段另留停顿。"
+  ],
+  "outputState": "浅底中央 LAUNCH WEEK 标题与下方直线保留，竖条跳动已结束；接发布内容，避免继续音乐可视化。",
+  "posterSec": 2.25,
+  "thumbnail": "thumbnail.jpg",
+  "referenceVideo": "video-shotcraft/demos/rhythm/spectrum-morph-ui/SpectrumMorphUi.tsx",
+  "sourceId": "spectrum-morph-ui",
+  "sourceStem": "SpectrumMorphUi",
+  "preview": "preview.mp4",
+  "liveEntry": "index.html"
+}

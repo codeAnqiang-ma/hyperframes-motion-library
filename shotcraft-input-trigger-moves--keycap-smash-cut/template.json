@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 1,
+  "id": "shotcraft-input-trigger-moves--keycap-smash-cut",
+  "name": "键帽按下后卡片冲镜切全页",
+  "description": "悬浮键帽被按下，卡片向镜头冲来，在运动最强处切成静止全页。整段横屏镜头，独占时间。",
+  "category": "录屏教程",
+  "tags": [
+    "shotcraft复刻",
+    "interaction",
+    "input-trigger-moves",
+    "整段镜头",
+    "键帽按下后卡片冲镜切全页",
+    "固定演示内容",
+    "非透明叠加",
+    "能量高"
+  ],
+  "roles": [
+    "hook",
+    "process"
+  ],
+  "roleNotes": "比光标点击更抽象且高能，强调快捷键启动整个工作流。",
+  "useWhen": "开场以快捷键触发产品亮相时使用。",
+  "avoidWhen": "不能当普通按键教学；后面不要再接冲镜或撞击。预置文案、数据、品牌或素材与口播不符时，换可编辑模板；不要叠在另一段完整画面上。",
+  "kind": "composition",
+  "version": 1,
+  "entry": "index.html",
+  "duration": 5.0,
+  "createdAt": "2026-09-19T01:33:34+08:00",
+  "defaults": {
+    "width": 1920,
+    "height": 1080,
+    "duration": 5.0
+  },
+  "parameterSchema": [],
+  "mediaFields": [],
+  "inputs": [
+    "无工作台可填的文案、数据、颜色或素材参数，按当前固定演示播放。",
+    "画幅固定为 1920×1080，带背景整段使用，不是透明叠加层；不支持直接改宽高转竖屏。",
+    "duration 为当前完整动画时长；排片裁短须避开未完成动作，阅读不足时在清晰稳定段另留停顿。"
+  ],
+  "outputState": "浅底卡片网格全页已稳定，键帽缩在顶栏附近；直接接全页内的操作说明，保留缓冲阅读段。",
+  "posterSec": 2.25,
+  "thumbnail": "thumbnail.jpg",
+  "referenceVideo": "video-shotcraft/demos/interaction/input-trigger-moves/KeycapSmashCut.tsx",
+  "sourceId": "input-trigger-moves--keycap-smash-cut",
+  "sourceStem": "KeycapSmashCut",
+  "preview": "preview.mp4",
+  "liveEntry": "index.html"
+}

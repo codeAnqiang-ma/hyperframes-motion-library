@@ -1,0 +1,34 @@
+{
+  "id": "type-rhythm-sync--karaoke-fill-sync",
+  "stem": "KaraokeFillSync",
+  "upstreamCommit": "1266a3ec4831289c4d893d42dd5102723658039a",
+  "upstreamRepo": "https://github.com/Vincentwei1021/video-shotcraft",
+  "source": "demos/typography/type-rhythm-sync/KaraokeFillSync.tsx",
+  "category": "typography",
+  "sourceCard": "type-rhythm-sync",
+  "sourceStyle": "karaoke-fill-sync",
+  "sourceStyleCandidates": [
+    "font-weight-pump",
+    "karaoke-fill-sync"
+  ],
+  "chosenVersion": "第一版",
+  "chosenVersionKey": "v1",
+  "upstreamName": "填色随读",
+  "durationInFrames": 150,
+  "durationConst": "KARAOKE_FILL_SYNC_DURATION",
+  "durationSource": "export",
+  "cardDocDurationInFrames": null,
+  "fps": 30,
+  "width": 1920,
+  "height": 1080,
+  "status": "generated",
+  "description": "每词深色从左到右填亮，进度跟语速，读完保持；活跃词下带读指下划线",
+  "useWhen": "标题/标语与音轨强绑定的段落；A 绑节拍（鼓点），B 绑语音（旁白逐词）",
+  "brandReplacement": [
+    "源码闭包引用 _fixtures/Brand.tsx（标志、字标、品牌色或文案库），已换成中性占位品牌件",
+    "_fixtures/Fixtures.tsx：video-shotcraft -> Brand",
+    "_fixtures/Fixtures.tsx：video-shotcraft -> Brand"
+  ],
+  "generation": "Source arithmetic retained; JSX lowered to native DOM descriptors; paused GSAP timeline drives absolute source frame. No React renderer or Remotion player. Numeric helpers (interpolate, interpolateColors, spring, Easing) are an independent implementation; no Remotion code is included. v2: generic hook shims, Brand.tsx replaced by neutral placeholder, brand and product names in text literals replaced.",
+  "libraryId": "shotcraft-type-rhythm-sync--karaoke-fill-sync"
+}

@@ -1,0 +1,48 @@
+{
+  "schemaVersion": 1,
+  "id": "shotcraft-fui-hud-moves--reticle-lock-on",
+  "name": "四角准星收拢锁定目标",
+  "description": "四个角标飞入并收缩，围住页面中的目标卡，标签随后出现。整段横屏镜头，独占时间。",
+  "category": "光效与强调",
+  "tags": [
+    "shotcraft复刻",
+    "effects",
+    "fui-hud-moves",
+    "整段镜头",
+    "四角准星收拢锁定目标",
+    "固定演示内容",
+    "非透明叠加",
+    "能量中"
+  ],
+  "roles": [
+    "emphasis"
+  ],
+  "roleNotes": "与滚动刹停锁定相比，页面基本不动，准星主动寻找目标。",
+  "useWhen": "同一页里需要明确指出一个模块时使用。",
+  "avoidWhen": "不要接另一张扫描或圈注重复指认；不能当可叠加到任意录屏的独立准星。预置文案、数据、品牌或素材与口播不符时，换可编辑模板；不要叠在另一段完整画面上。",
+  "kind": "composition",
+  "version": 1,
+  "entry": "index.html",
+  "duration": 5.0,
+  "createdAt": "2026-09-19T01:33:34+08:00",
+  "defaults": {
+    "width": 1920,
+    "height": 1080,
+    "duration": 5.0
+  },
+  "parameterSchema": [],
+  "mediaFields": [],
+  "inputs": [
+    "无工作台可填的文案、数据、颜色或素材参数，按当前固定演示播放。",
+    "画幅固定为 1920×1080，带背景整段使用，不是透明叠加层；不支持直接改宽高转竖屏。",
+    "duration 为当前完整动画时长；排片裁短须避开未完成动作，阅读不足时在清晰稳定段另留停顿。"
+  ],
+  "outputState": "浅底网格页面上排中央卡被四角框锁住，目标标签留在右上；接这张卡的近景，保持上中部视线。",
+  "posterSec": 2.25,
+  "thumbnail": "thumbnail.jpg",
+  "referenceVideo": "video-shotcraft/demos/effects/fui-hud-moves/ReticleLockOn.tsx",
+  "sourceId": "fui-hud-moves--reticle-lock-on",
+  "sourceStem": "ReticleLockOn",
+  "preview": "preview.mp4",
+  "liveEntry": "index.html"
+}

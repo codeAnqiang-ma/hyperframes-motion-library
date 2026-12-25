@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "id": "shotcraft-theme-switch-moves--palette-theme-ripple",
+  "name": "调色板主题涟漪",
+  "description": "面板 back(1.9) 弹落->逐字输入->回车面板 ease-in 收缩到 0 + 白色高光核钉住位置->圆形 clip 半径 12->1250px cubic-out 荡开，边缘 5px 白环双向辉光。本卡取其中 PaletteThemeRipple 这一式。整段横屏镜头，独占时间。",
+  "category": "交互与功能演示",
+  "tags": [
+    "shotcraft复刻",
+    "shotcraft-v2",
+    "interaction",
+    "theme-switch-moves",
+    "palette-theme-ripple",
+    "整段镜头",
+    "调色板主题涟漪",
+    "固定演示内容",
+    "非透明叠加",
+    "能量中",
+    "上游第二版"
+  ],
+  "roles": [
+    "media-showcase"
+  ],
+  "upstreamRoles": [
+    "feature-demo"
+  ],
+  "roleNotes": "深浅模式切换的两种拍法。",
+  "useWhen": "深色模式、主题功能的叙事段落；同一 UI “在你眼前变色”而非切到新场景。",
+  "avoidWhen": "演示界面和操作是固定内容，与口播描述的功能不符时不要用。预置文案、数据、品牌或素材与口播不符时，换可编辑模板；不要叠在另一段完整画面上。",
+  "kind": "composition",
+  "version": 2,
+  "entry": "index.html",
+  "duration": 5.2,
+  "createdAt": "2026-10-31T12:00:00+08:00",
+  "defaults": {
+    "width": 1920,
+    "height": 1080,
+    "duration": 5.2
+  },
+  "parameterSchema": [],
+  "mediaFields": [],
+  "inputs": [
+    "无工作台可填的文案、数据、颜色或素材参数，按当前固定演示播放。",
+    "画幅固定为 1920×1080，带背景整段使用，不是透明叠加层；不支持直接改宽高转竖屏。",
+    "duration 为当前完整动画时长；排片裁短须避开未完成动作，阅读不足时在清晰稳定段另留停顿。",
+    "画面里的品牌标志、字标和宣传文案是中性占位（几何标志加 Brand 字样），实际使用前按需要换成自己的品牌。"
+  ],
+  "outputState": "结束帧：边缘 5px 白环双向辉光。末段画面基本停稳，可以直接接下一镜。",
+  "posterSec": 2.17,
+  "thumbnail": "thumbnail.jpg",
+  "referenceVideo": "demos/interaction/theme-switch-moves/PaletteThemeRipple.tsx",
+  "sourceId": "theme-switch-moves--palette-theme-ripple",
+  "sourceStem": "PaletteThemeRipple",
+  "liveEntry": "index.html"
+}

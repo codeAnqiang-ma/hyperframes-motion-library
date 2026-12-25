@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 1,
+  "id": "shotcraft-transition-travel--letterform-zoom",
+  "name": "穿过标题字腔进入页面",
+  "description": "DASH 大字的空腔露出后页，镜头推进穿过字形，后页占满。整段横屏镜头，独占时间。",
+  "category": "原站画面转场",
+  "tags": [
+    "shotcraft复刻",
+    "transition",
+    "transition-travel",
+    "整段镜头",
+    "穿过标题字腔进入页面",
+    "固定演示内容",
+    "非透明叠加",
+    "能量高"
+  ],
+  "roles": [
+    "transition",
+    "overlay-type"
+  ],
+  "roleNotes": "比共享元素归位更适合从章节关键词进入内容，而非从细节返回整体。",
+  "useWhen": "关键词与后页语义明确关联，适合进入新章节时使用。",
+  "avoidWhen": "没有语义联系的字不要只当装饰门；后面不接再次穿字。预置文案、数据、品牌或素材与口播不符时，换可编辑模板；不要叠在另一段完整画面上。",
+  "kind": "composition",
+  "version": 1,
+  "entry": "index.html",
+  "duration": 5.0,
+  "createdAt": "2026-09-19T01:33:34+08:00",
+  "defaults": {
+    "width": 1920,
+    "height": 1080,
+    "duration": 5.0
+  },
+  "parameterSchema": [],
+  "mediaFields": [],
+  "inputs": [
+    "无工作台可填的文案、数据、颜色或素材参数，按当前固定演示播放。",
+    "画幅固定为 1920×1080，带背景整段使用，不是透明叠加层；不支持直接改宽高转竖屏。",
+    "duration 为当前完整动画时长；排片裁短须避开未完成动作，阅读不足时在清晰稳定段另留停顿。"
+  ],
+  "outputState": "浅底列表页铺满，DASH 笔画退出，左侧深栏保留；接列表内容说明，不再放同义章节卡。",
+  "posterSec": 2.25,
+  "thumbnail": "thumbnail.jpg",
+  "referenceVideo": "video-shotcraft/demos/transition/transition-travel/LetterformZoom.tsx",
+  "sourceId": "transition-travel--letterform-zoom",
+  "sourceStem": "LetterformZoom",
+  "preview": "preview.mp4",
+  "liveEntry": "index.html"
+}

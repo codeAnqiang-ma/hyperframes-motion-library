@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 1,
+  "id": "shotcraft-speed-ramp-freeze--speed-ramp-real",
+  "name": "卡片流快慢快变速",
+  "description": "横向卡片流从快到慢凝视重点，再重新加速经过镜头。整段横屏镜头，独占时间。",
+  "category": "节奏与蒙太奇",
+  "tags": [
+    "shotcraft复刻",
+    "rhythm",
+    "speed-ramp-freeze",
+    "整段镜头",
+    "卡片流快慢快变速",
+    "固定演示内容",
+    "非透明叠加",
+    "能量高"
+  ],
+  "roles": [
+    "media-showcase",
+    "emphasis"
+  ],
+  "roleNotes": "与定格圈注相比，没有完全停住，也不增加解释标记。",
+  "useWhen": "已熟悉内容只需短暂突出一个对象，然后继续前行时使用。",
+  "avoidWhen": "长文字教学不够；后面不要紧接另一个高速横移。预置文案、数据、品牌或素材与口播不符时，换可编辑模板；不要叠在另一段完整画面上。",
+  "kind": "composition",
+  "version": 1,
+  "entry": "index.html",
+  "duration": 4.5,
+  "createdAt": "2026-09-19T01:33:34+08:00",
+  "defaults": {
+    "width": 1920,
+    "height": 1080,
+    "duration": 4.5
+  },
+  "parameterSchema": [],
+  "mediaFields": [],
+  "inputs": [
+    "无工作台可填的文案、数据、颜色或素材参数，按当前固定演示播放。",
+    "画幅固定为 1920×1080，带背景整段使用，不是透明叠加层；不支持直接改宽高转竖屏。",
+    "duration 为当前完整动画时长；排片裁短须避开未完成动作，阅读不足时在清晰稳定段另留停顿。"
+  ],
+  "outputState": "浅蓝灰底卡片横排仍在快速移动并有拖影；在目标清楚的慢段切出，或用同方向动作接稳定新场，不当静帧。",
+  "posterSec": 2.02,
+  "thumbnail": "thumbnail.jpg",
+  "referenceVideo": "video-shotcraft/demos/rhythm/speed-ramp-freeze/SpeedRampReal.tsx",
+  "sourceId": "speed-ramp-freeze--speed-ramp-real",
+  "sourceStem": "SpeedRampReal",
+  "preview": "preview.mp4",
+  "liveEntry": "index.html"
+}

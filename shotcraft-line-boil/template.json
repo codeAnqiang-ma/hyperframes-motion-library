@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 1,
+  "id": "shotcraft-line-boil",
+  "name": "描边轻微沸腾后停住",
+  "description": "标题和卡片轮廓在持画期间轻微重描抖动，结尾关闭沸腾。整段横屏镜头，独占时间。",
+  "category": "光效与强调",
+  "tags": [
+    "shotcraft复刻",
+    "effects",
+    "line-boil",
+    "整段镜头",
+    "描边轻微沸腾后停住",
+    "固定演示内容",
+    "非透明叠加",
+    "能量低"
+  ],
+  "roles": [
+    "overlay-type",
+    "media-showcase"
+  ],
+  "roleNotes": "与文字入场相比，变化发生在阅读停留段，保留手绘质感。",
+  "useWhen": "说明手绘风格或让简短字卡长持不显僵硬时使用。",
+  "avoidWhen": "精确图表和严肃数据不宜抖动；不要当可任意叠加的质感滤镜。预置文案、数据、品牌或素材与口播不符时，换可编辑模板；不要叠在另一段完整画面上。",
+  "kind": "composition",
+  "version": 1,
+  "entry": "index.html",
+  "duration": 5.0,
+  "createdAt": "2026-09-19T01:33:34+08:00",
+  "defaults": {
+    "width": 1920,
+    "height": 1080,
+    "duration": 5.0
+  },
+  "parameterSchema": [],
+  "mediaFields": [],
+  "inputs": [
+    "无工作台可填的文案、数据、颜色或素材参数，按当前固定演示播放。",
+    "画幅固定为 1920×1080，带背景整段使用，不是透明叠加层；不支持直接改宽高转竖屏。",
+    "duration 为当前完整动画时长；排片裁短须避开未完成动作，阅读不足时在清晰稳定段另留停顿。"
+  ],
+  "outputState": "浅底 ALIVE 标题在卡片上方，右下 boil off 标记在，轮廓停止抖动；接卡片内容或另一景别，避免近似构图连续跳切。",
+  "posterSec": 2.25,
+  "thumbnail": "thumbnail.jpg",
+  "referenceVideo": "video-shotcraft/demos/effects/line-boil/LineBoil.tsx",
+  "sourceId": "line-boil",
+  "sourceStem": "LineBoil",
+  "preview": "preview.mp4",
+  "liveEntry": "index.html"
+}

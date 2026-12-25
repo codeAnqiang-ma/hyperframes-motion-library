@@ -1,0 +1,34 @@
+{
+  "id": "panel-grid-moves",
+  "stem": "ComicPanelSplit",
+  "upstreamCommit": "1266a3ec4831289c4d893d42dd5102723658039a",
+  "upstreamRepo": "https://github.com/Vincentwei1021/video-shotcraft",
+  "source": "demos/rhythm/panel-grid-moves/ComicPanelSplit.tsx",
+  "category": "rhythm",
+  "sourceCard": "panel-grid-moves",
+  "sourceStyle": "comic-panel-split",
+  "sourceStyleCandidates": [
+    "comic-panel-split"
+  ],
+  "chosenVersion": "第二版",
+  "chosenVersionKey": "after",
+  "upstreamName": "漫画分镜切屏",
+  "durationInFrames": 156,
+  "durationConst": "COMIC_PANEL_SPLIT_DURATION",
+  "durationSource": "export",
+  "cardDocDurationInFrames": 156,
+  "fps": 30,
+  "width": 1920,
+  "height": 1080,
+  "status": "generated",
+  "description": "分格节奏——comic-panel-split 漫画斜格劈出同一主体的三个机位，咔咔咔三格定格后末格斜边吃屏成海报",
+  "useWhen": "把\"格子\"当节奏器：同主体多机位定格并列，逐格踩拍劈出；吃拍点",
+  "brandReplacement": [
+    "源码闭包引用 _fixtures/Brand.tsx（标志、字标、品牌色或文案库），已换成中性占位品牌件；入口文件直接画了标志或字标",
+    "rhythm/panel-grid-moves/ComicPanelSplit.tsx：} 35mm 1:1.2 · FRAME MOTION · CRAFT THE SHOT · ${ -> } 35mm 1:1.2 · BRAND LINE · YOUR LINE HERE · ${",
+    "rhythm/panel-grid-moves/ComicPanelSplit.tsx：'Craft\\nthe shot.' -> 'Your\\nline here.'",
+    "rhythm/panel-grid-moves/ComicPanelSplit.tsx：\"Frame motion.\" -> \"Brand line.\""
+  ],
+  "generation": "Source arithmetic retained; JSX lowered to native DOM descriptors; paused GSAP timeline drives absolute source frame. No React renderer or Remotion player. Numeric helpers (interpolate, interpolateColors, spring, Easing) are an independent implementation; no Remotion code is included. v2: generic hook shims, Brand.tsx replaced by neutral placeholder, brand and product names in text literals replaced.",
+  "libraryId": "shotcraft-panel-grid-moves"
+}

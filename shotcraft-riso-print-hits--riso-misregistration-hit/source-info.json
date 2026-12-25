@@ -1,0 +1,24 @@
+{
+  "id": "riso-print-hits--riso-misregistration-hit",
+  "stem": "RisoMisregistrationHit",
+  "source": "video-shotcraft/demos/effects/riso-print-hits/RisoMisregistrationHit.tsx",
+  "category": "effects",
+  "sourceCard": "riso-print-hits",
+  "sourceStyleCandidates": [
+    "misregistration-hit",
+    "beat-pump"
+  ],
+  "durationInFrames": 150,
+  "fps": 30,
+  "width": 1920,
+  "height": 1080,
+  "status": "rendered-reviewed-with-findings",
+  "description": "套印错位两式——riso-misregistration-hit 单发冲击帧（撞停裂双色版抖两下套准）与 riso-beat-pump 节拍泵（逐拍跳大+错版逐次加码）",
+  "useWhen": "标题/卡片的命中强调，纸墨审美版的\"故障闪\"；A 单发高潮、B 节奏段连打",
+  "registryDurationInFrames": 150,
+  "durationAdjusted": false,
+  "durationSource": "default",
+  "generation": "Source arithmetic retained; JSX lowered to native DOM descriptors; paused GSAP timeline drives absolute source frame. No React renderer or Remotion player. Numeric helpers (interpolate, interpolateColors, spring, Easing) are an independent implementation; no Remotion code is included.",
+  "verification": "verification/riso-print-hits--riso-misregistration-hit.json",
+  "preview": "previews/riso-print-hits--riso-misregistration-hit.mp4"
+}

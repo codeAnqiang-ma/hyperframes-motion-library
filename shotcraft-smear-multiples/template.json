@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 1,
+  "id": "shotcraft-smear-multiples",
+  "name": "横移卡片拖出分身再合一",
+  "description": "卡片高速横移时拖出数个清楚的半透明残像，到位后收成一个。整段横屏镜头，独占时间。",
+  "category": "节奏与蒙太奇",
+  "tags": [
+    "shotcraft复刻",
+    "rhythm",
+    "smear-multiples",
+    "整段镜头",
+    "横移卡片拖出分身再合一",
+    "固定演示内容",
+    "非透明叠加",
+    "能量中"
+  ],
+  "roles": [
+    "emphasis",
+    "media-showcase"
+  ],
+  "roleNotes": "与连续轴向拉伸相比，速度感来自可数分身。",
+  "useWhen": "强调对象快速从左到右转移，且漫画风格合适时使用。",
+  "avoidWhen": "不能把残像当多个真实对象；不要接反向残像或摄影模糊重复速度效果。预置文案、数据、品牌或素材与口播不符时，换可编辑模板；不要叠在另一段完整画面上。",
+  "kind": "composition",
+  "version": 1,
+  "entry": "index.html",
+  "duration": 5.0,
+  "createdAt": "2026-09-19T01:33:34+08:00",
+  "defaults": {
+    "width": 1920,
+    "height": 1080,
+    "duration": 5.0
+  },
+  "parameterSchema": [],
+  "mediaFields": [],
+  "inputs": [
+    "无工作台可填的文案、数据、颜色或素材参数，按当前固定演示播放。",
+    "画幅固定为 1920×1080，带背景整段使用，不是透明叠加层；不支持直接改宽高转竖屏。",
+    "duration 为当前完整动画时长；排片裁短须避开未完成动作，阅读不足时在清晰稳定段另留停顿。"
+  ],
+  "outputState": "浅底右侧白卡已经合一停住，左侧仍留空槽轮廓；接右侧卡的近景，保持视线落点。",
+  "posterSec": 2.25,
+  "thumbnail": "thumbnail.jpg",
+  "referenceVideo": "video-shotcraft/demos/rhythm/smear-multiples/SmearMultiples.tsx",
+  "sourceId": "smear-multiples",
+  "sourceStem": "SmearMultiples",
+  "preview": "preview.mp4",
+  "liveEntry": "index.html"
+}

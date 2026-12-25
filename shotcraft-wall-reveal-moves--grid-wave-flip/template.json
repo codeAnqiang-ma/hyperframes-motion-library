@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 1,
+  "id": "shotcraft-wall-reveal-moves--grid-wave-flip",
+  "name": "九格卡片沿对角波浪翻面",
+  "description": "灰色卡背按对角波前依次翻成正面，最后一格回弹到位。整段横屏镜头，独占时间。",
+  "category": "录屏教程",
+  "tags": [
+    "shotcraft复刻",
+    "ui-entrance",
+    "wall-reveal-moves",
+    "整段镜头",
+    "九格卡片沿对角波浪翻面",
+    "固定演示内容",
+    "非透明叠加",
+    "能量中"
+  ],
+  "roles": [
+    "media-showcase",
+    "hook"
+  ],
+  "roleNotes": "与功能墙点亮相比，更有实体揭面感，卡片位置保持不变。",
+  "useWhen": "展示作品或卡片集合，要从背面一起揭晓时使用。",
+  "avoidWhen": "不承载功能到成果的因果翻面；后面不要再翻卡或空间旋转。预置文案、数据、品牌或素材与口播不符时，换可编辑模板；不要叠在另一段完整画面上。",
+  "kind": "composition",
+  "version": 1,
+  "entry": "index.html",
+  "duration": 5.0,
+  "createdAt": "2026-09-19T13:10:00+08:00",
+  "defaults": {
+    "width": 1920,
+    "height": 1080,
+    "duration": 5.0
+  },
+  "parameterSchema": [],
+  "mediaFields": [],
+  "inputs": [
+    "无工作台可填的文案、数据、颜色或素材参数，按当前固定演示播放。",
+    "画幅固定为 1920×1080，带背景整段使用，不是透明叠加层；不支持直接改宽高转竖屏。",
+    "duration 为当前完整动画时长；排片裁短须避开未完成动作，阅读不足时在清晰稳定段另留停顿。"
+  ],
+  "outputState": "浅底九张正面卡组成三列三行，翻转已收住；接一张卡内容近景，别立即再次重排。",
+  "posterSec": 2.25,
+  "thumbnail": "thumbnail.jpg",
+  "referenceVideo": "video-shotcraft/demos/ui-entrance/wall-reveal-moves/GridWaveFlip.tsx",
+  "sourceId": "wall-reveal-moves--grid-wave-flip",
+  "sourceStem": "GridWaveFlip",
+  "preview": "preview.mp4",
+  "liveEntry": "index.html"
+}

@@ -1,0 +1,35 @@
+{
+  "id": "light-play-moves--spotlight-sweep-reveal",
+  "stem": "SpotlightSweepReveal",
+  "upstreamCommit": "1266a3ec4831289c4d893d42dd5102723658039a",
+  "upstreamRepo": "https://github.com/Vincentwei1021/video-shotcraft",
+  "source": "demos/effects/light-play-moves/SpotlightSweepReveal.tsx",
+  "category": "effects",
+  "sourceCard": "light-play-moves",
+  "sourceStyle": "spotlight-sweep",
+  "sourceStyleCandidates": [
+    "spotlight-sweep",
+    "sheen-sweep"
+  ],
+  "chosenVersion": "第二版",
+  "chosenVersionKey": "after",
+  "upstreamName": "光影动效 · SpotlightSweepReveal",
+  "durationInFrames": 170,
+  "durationConst": "SPOTLIGHT_SWEEP_REVEAL_DURATION",
+  "durationSource": "export",
+  "cardDocDurationInFrames": null,
+  "fps": 30,
+  "width": 1920,
+  "height": 1080,
+  "status": "generated",
+  "description": "双层同文本：暗版 0.07 常驻，亮版 radial mask 随光斑走，锥形光摆两个来回后全亮定格",
+  "useWhen": "把光当另一种笔触（扫/擦）：暗场标题揭示（A）、主角卡加冕（B）",
+  "brandReplacement": [
+    "源码闭包引用 _fixtures/Brand.tsx（标志、字标、品牌色或文案库），已换成中性占位品牌件；入口文件直接画了标志或字标",
+    "effects/light-play-moves/SpotlightSweepReveal.tsx：Craft the -> Your line",
+    "effects/light-play-moves/SpotlightSweepReveal.tsx：shot. -> here.",
+    "effects/light-play-moves/SpotlightSweepReveal.tsx：Cinematic product videos, crafted by your agent. -> Placeholder product copy, written for a brand."
+  ],
+  "generation": "Source arithmetic retained; JSX lowered to native DOM descriptors; paused GSAP timeline drives absolute source frame. No React renderer or Remotion player. Numeric helpers (interpolate, interpolateColors, spring, Easing) are an independent implementation; no Remotion code is included. v2: generic hook shims, Brand.tsx replaced by neutral placeholder, brand and product names in text literals replaced.",
+  "libraryId": "shotcraft-light-play-moves--spotlight-sweep-reveal"
+}

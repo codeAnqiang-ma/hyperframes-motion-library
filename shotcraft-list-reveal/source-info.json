@@ -1,0 +1,31 @@
+{
+  "id": "list-reveal",
+  "stem": "ListReveal",
+  "upstreamCommit": "1266a3ec4831289c4d893d42dd5102723658039a",
+  "upstreamRepo": "https://github.com/Vincentwei1021/video-shotcraft",
+  "source": "demos/ui-entrance/list-reveal/ListReveal.tsx",
+  "category": "ui-entrance",
+  "sourceCard": "list-reveal",
+  "sourceStyle": "list-reveal",
+  "sourceStyleCandidates": [
+    "list-reveal"
+  ],
+  "chosenVersion": "第二版",
+  "chosenVersionKey": "after",
+  "upstreamName": "逐项找位",
+  "durationInFrames": 120,
+  "durationConst": "LIST_REVEAL_DURATION",
+  "durationSource": "export",
+  "cardDocDurationInFrames": null,
+  "fps": 30,
+  "width": 1920,
+  "height": 1080,
+  "status": "generated",
+  "description": "垂直菜单 6 项按 10f 的间隔依次 scale 找位、软 back 轻微过冲落定，同时整个列表容器全程匀速上移——逐项入场与整体漂移是两层不相干的运动",
+  "useWhen": "导航/侧边栏/设置面板的入场；任何\"界面自己长出来\"的 UI 段落，也适合做旁白铺垫时的低能量底",
+  "brandReplacement": [
+    "ui-entrance/list-reveal/ListReveal.tsx：video-shotcraft · workbench -> Brand · workbench"
+  ],
+  "generation": "Source arithmetic retained; JSX lowered to native DOM descriptors; paused GSAP timeline drives absolute source frame. No React renderer or Remotion player. Numeric helpers (interpolate, interpolateColors, spring, Easing) are an independent implementation; no Remotion code is included. v2: generic hook shims, Brand.tsx replaced by neutral placeholder, brand and product names in text literals replaced.",
+  "libraryId": "shotcraft-list-reveal"
+}

@@ -1,0 +1,48 @@
+{
+  "schemaVersion": 1,
+  "id": "shotcraft-rhythm-interrupt-moves--strobe-black-frames",
+  "name": "黑帧间隔收紧后亮出近景",
+  "description": "界面中穿插短黑帧，间隔越来越短，最后亮出放大画面。整段横屏镜头，独占时间。",
+  "category": "节奏与蒙太奇",
+  "tags": [
+    "shotcraft复刻",
+    "rhythm",
+    "rhythm-interrupt-moves",
+    "整段镜头",
+    "黑帧间隔收紧后亮出近景",
+    "固定演示内容",
+    "非透明叠加",
+    "能量高"
+  ],
+  "roles": [
+    "emphasis"
+  ],
+  "roleNotes": "与三级跳切相比，依靠遮断视野蓄压，能量更强。",
+  "useWhen": "一次明确的悬念或冲刺段需要节奏打断时使用。",
+  "avoidWhen": "平静教程不用；前后不能连频闪、白闪或打击帧。预置文案、数据、品牌或素材与口播不符时，换可编辑模板；不要叠在另一段完整画面上。",
+  "kind": "composition",
+  "version": 1,
+  "entry": "index.html",
+  "duration": 5.0,
+  "createdAt": "2026-09-19T01:33:34+08:00",
+  "defaults": {
+    "width": 1920,
+    "height": 1080,
+    "duration": 5.0
+  },
+  "parameterSchema": [],
+  "mediaFields": [],
+  "inputs": [
+    "无工作台可填的文案、数据、颜色或素材参数，按当前固定演示播放。",
+    "画幅固定为 1920×1080，带背景整段使用，不是透明叠加层；不支持直接改宽高转竖屏。",
+    "duration 为当前完整动画时长；排片裁短须避开未完成动作，阅读不足时在清晰稳定段另留停顿。"
+  ],
+  "outputState": "浅底放大网格页已恢复持续可见，黑闪结束；接低能量静态说明，留恢复阅读的停顿。",
+  "posterSec": 2.25,
+  "thumbnail": "thumbnail.jpg",
+  "referenceVideo": "video-shotcraft/demos/rhythm/rhythm-interrupt-moves/StrobeBlackFrames.tsx",
+  "sourceId": "rhythm-interrupt-moves--strobe-black-frames",
+  "sourceStem": "StrobeBlackFrames",
+  "preview": "preview.mp4",
+  "liveEntry": "index.html"
+}

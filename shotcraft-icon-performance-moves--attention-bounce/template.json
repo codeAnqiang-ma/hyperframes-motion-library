@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 1,
+  "id": "shotcraft-icon-performance-moves--attention-bounce",
+  "name": "铃铛弹跳引出新功能卡",
+  "description": "铃铛图标连续跳起，落地压扁回弹，随后右侧出现新功能卡。整段横屏镜头，独占时间。",
+  "category": "光效与强调",
+  "tags": [
+    "shotcraft复刻",
+    "effects",
+    "icon-performance-moves",
+    "整段镜头",
+    "铃铛弹跳引出新功能卡",
+    "固定演示内容",
+    "非透明叠加",
+    "能量中"
+  ],
+  "roles": [
+    "emphasis",
+    "media-showcase"
+  ],
+  "roleNotes": "与对勾确认相比，语义是提醒关注新内容，不是任务完成。",
+  "useWhen": "引出通知或新功能时，让最终落地对应口播指认。",
+  "avoidWhen": "不要用作成功提示；后面不宜再接弹跳或震动强调。预置文案、数据、品牌或素材与口播不符时，换可编辑模板；不要叠在另一段完整画面上。",
+  "kind": "composition",
+  "version": 1,
+  "entry": "index.html",
+  "duration": 5.0,
+  "createdAt": "2026-09-19T01:33:34+08:00",
+  "defaults": {
+    "width": 1920,
+    "height": 1080,
+    "duration": 5.0
+  },
+  "parameterSchema": [],
+  "mediaFields": [],
+  "inputs": [
+    "无工作台可填的文案、数据、颜色或素材参数，按当前固定演示播放。",
+    "画幅固定为 1920×1080，带背景整段使用，不是透明叠加层；不支持直接改宽高转竖屏。",
+    "duration 为当前完整动画时长；排片裁短须避开未完成动作，阅读不足时在清晰稳定段另留停顿。"
+  ],
+  "outputState": "浅底左侧铃铛落地，右侧小卡带 New 标签，基线仍在；接右侧卡片近景，顺着已建立的关注方向。",
+  "posterSec": 2.25,
+  "thumbnail": "thumbnail.jpg",
+  "referenceVideo": "video-shotcraft/demos/effects/icon-performance-moves/AttentionBounce.tsx",
+  "sourceId": "icon-performance-moves--attention-bounce",
+  "sourceStem": "AttentionBounce",
+  "preview": "preview.mp4",
+  "liveEntry": "index.html"
+}

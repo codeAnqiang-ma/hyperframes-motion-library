@@ -1,0 +1,12 @@
+{
+  "id": "wipe-transitions--clock-wipe",
+  "stem": "ClockWipe",
+  "source": "ClockWipe.tsx",
+  "durationInFrames": 120,
+  "durationConst": "CLOCK_WIPE_DURATION",
+  "fps": 30,
+  "width": 1920,
+  "height": 1080,
+  "libraryId": "shotcraft-wipe-transitions--clock-wipe",
+  "optimizedBy": "anchor 本机优化（2026-10-31），原版取自上游 e1d15d9^，按上游 shot-polish/BRIEF.md 第二轮标准重做"
+}

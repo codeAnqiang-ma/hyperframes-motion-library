@@ -1,0 +1,31 @@
+{
+  "id": "cloner-depth-echo",
+  "stem": "ClonerDepthEcho",
+  "upstreamCommit": "1266a3ec4831289c4d893d42dd5102723658039a",
+  "upstreamRepo": "https://github.com/Vincentwei1021/video-shotcraft",
+  "source": "demos/ui-entrance/cloner-depth-echo/ClonerDepthEcho.tsx",
+  "category": "ui-entrance",
+  "sourceCard": "cloner-depth-echo",
+  "sourceStyle": "cloner-depth-echo",
+  "sourceStyleCandidates": [
+    "cloner-depth-echo"
+  ],
+  "chosenVersion": "第二版",
+  "chosenVersionKey": "after",
+  "upstreamName": "克隆纵深回响",
+  "durationInFrames": 138,
+  "durationConst": "CLONER_DEPTH_ECHO_DURATION",
+  "durationSource": "export",
+  "cardDocDurationInFrames": 138,
+  "fps": 30,
+  "width": 1920,
+  "height": 1080,
+  "status": "generated",
+  "description": "克隆纵队——主卡瞬间\"复印\"出 7 个半透明分身沿斜向纵深排开成队，停一拍后全体加速吸回本体合一+弹跳",
+  "useWhen": "\"多副本/多租户/规模感/批量处理\"卖点；一镜讲完\"一个=很多\"",
+  "brandReplacement": [
+    "源码闭包引用 _fixtures/Brand.tsx（标志、字标、品牌色或文案库），已换成中性占位品牌件；入口文件直接画了标志或字标"
+  ],
+  "generation": "Source arithmetic retained; JSX lowered to native DOM descriptors; paused GSAP timeline drives absolute source frame. No React renderer or Remotion player. Numeric helpers (interpolate, interpolateColors, spring, Easing) are an independent implementation; no Remotion code is included. v2: generic hook shims, Brand.tsx replaced by neutral placeholder, brand and product names in text literals replaced.",
+  "libraryId": "shotcraft-cloner-depth-echo"
+}

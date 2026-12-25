@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 1,
+  "id": "shotcraft-typewriter-moves--typewriter-error-retype",
+  "name": "打错后删除重写成新句",
+  "description": "先打出一句话，停顿后删除一段，再快速重写为最终表达。整段横屏镜头，独占时间。",
+  "category": "字效",
+  "tags": [
+    "shotcraft复刻",
+    "typography",
+    "typewriter-moves",
+    "整段镜头",
+    "打错后删除重写成新句",
+    "固定演示内容",
+    "非透明叠加",
+    "能量低"
+  ],
+  "roles": [
+    "overlay-type",
+    "process"
+  ],
+  "roleNotes": "与普通打字相比，改口本身承担叙事，适合修正预期。",
+  "useWhen": "口播先提出旧说法，再改成更准确主张时使用。",
+  "avoidWhen": "不能把打错动作放在严肃事实声明中制造歧义；不要只截错误句作结。预置文案、数据、品牌或素材与口播不符时，换可编辑模板；不要叠在另一段完整画面上。",
+  "kind": "composition",
+  "version": 1,
+  "entry": "index.html",
+  "duration": 5.3333,
+  "createdAt": "2026-09-19T01:33:34+08:00",
+  "defaults": {
+    "width": 1920,
+    "height": 1080,
+    "duration": 5.3333
+  },
+  "parameterSchema": [],
+  "mediaFields": [],
+  "inputs": [
+    "无工作台可填的文案、数据、颜色或素材参数，按当前固定演示播放。",
+    "画幅固定为 1920×1080，带背景整段使用，不是透明叠加层；不支持直接改宽高转竖屏。",
+    "duration 为当前完整动画时长；排片裁短须避开未完成动作，阅读不足时在清晰稳定段另留停顿。"
+  ],
+  "outputState": "浅底中央 just your command center 已完整，输入光标可能仍闪；最终句读完后接对应产品，不再回到错误说法。",
+  "posterSec": 2.4,
+  "thumbnail": "thumbnail.jpg",
+  "referenceVideo": "video-shotcraft/demos/typography/typewriter-moves/TypewriterErrorRetype.tsx",
+  "sourceId": "typewriter-moves--typewriter-error-retype",
+  "sourceStem": "TypewriterErrorRetype",
+  "preview": "preview.mp4",
+  "liveEntry": "index.html"
+}

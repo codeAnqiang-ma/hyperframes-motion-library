@@ -1,0 +1,24 @@
+{
+  "id": "particle-celebrate-hits--counter-tick-sparks",
+  "stem": "CounterTickSparks",
+  "source": "video-shotcraft/demos/data/particle-celebrate-hits/CounterTickSparks.tsx",
+  "category": "data",
+  "sourceCard": "particle-celebrate-hits",
+  "sourceStyleCandidates": [
+    "confetti-crossfire",
+    "counter-tick-sparks"
+  ],
+  "durationInFrames": 150,
+  "fps": 30,
+  "width": 1920,
+  "height": 1080,
+  "status": "rendered-reviewed",
+  "description": "庆祝粒子两式——confetti-crossfire 双侧礼炮（里程碑揭晓帧双炮交叉彩屑弹幕）与 counter-tick-sparks 数字溅火（计数器每破整千顶部迸火星）",
+  "useWhen": "里程碑数字/KPI 揭晓/成就段落；A 一次性大庆祝，B 持续小打点",
+  "registryDurationInFrames": 78,
+  "durationAdjusted": true,
+  "durationSource": "inline",
+  "generation": "Source arithmetic retained; JSX lowered to native DOM descriptors; paused GSAP timeline drives absolute source frame. No React renderer or Remotion player. Numeric helpers (interpolate, interpolateColors, spring, Easing) are an independent implementation; no Remotion code is included.",
+  "verification": "verification/particle-celebrate-hits--counter-tick-sparks.json",
+  "preview": "previews/particle-celebrate-hits--counter-tick-sparks.mp4"
+}

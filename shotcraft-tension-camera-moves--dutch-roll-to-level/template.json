@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 1,
+  "id": "shotcraft-tension-camera-moves--dutch-roll-to-level",
+  "name": "倾斜问题页滚正为解决状态",
+  "description": "页面先保持斜角和警示，解决时回到水平并去掉紧张感。整段横屏镜头，独占时间。",
+  "category": "运镜与空间",
+  "tags": [
+    "shotcraft复刻",
+    "camera",
+    "tension-camera-moves",
+    "整段镜头",
+    "倾斜问题页滚正为解决状态",
+    "固定演示内容",
+    "非透明叠加",
+    "能量中"
+  ],
+  "roles": [
+    "process",
+    "emphasis"
+  ],
+  "roleNotes": "与普通页面抬正相比，倾斜承担问题状态，回正承担纠偏。",
+  "useWhen": "口播从痛点转向解决方案时，让滚正对应转折。",
+  "avoidWhen": "没有前后问题语义时不选；后面不要重新倾斜制造未解决感。预置文案、数据、品牌或素材与口播不符时，换可编辑模板；不要叠在另一段完整画面上。",
+  "kind": "composition",
+  "version": 1,
+  "entry": "index.html",
+  "duration": 5.0,
+  "createdAt": "2026-09-19T01:33:34+08:00",
+  "defaults": {
+    "width": 1920,
+    "height": 1080,
+    "duration": 5.0
+  },
+  "parameterSchema": [],
+  "mediaFields": [],
+  "inputs": [
+    "无工作台可填的文案、数据、颜色或素材参数，按当前固定演示播放。",
+    "画幅固定为 1920×1080，带背景整段使用，不是透明叠加层；不支持直接改宽高转竖屏。",
+    "duration 为当前完整动画时长；排片裁短须避开未完成动作，阅读不足时在清晰稳定段另留停顿。"
+  ],
+  "outputState": "浅色列表恢复水平，上方浅色状态卡保留，警示暗块退去；接解决后的操作或结果，保持稳定构图。",
+  "posterSec": 2.25,
+  "thumbnail": "thumbnail.jpg",
+  "referenceVideo": "video-shotcraft/demos/camera/tension-camera-moves/DutchRollToLevel.tsx",
+  "sourceId": "tension-camera-moves--dutch-roll-to-level",
+  "sourceStem": "DutchRollToLevel",
+  "preview": "preview.mp4",
+  "liveEntry": "index.html"
+}

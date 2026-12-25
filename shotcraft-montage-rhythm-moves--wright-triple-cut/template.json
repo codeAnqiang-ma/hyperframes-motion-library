@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 1,
+  "id": "shotcraft-montage-rhythm-moves--wright-triple-cut",
+  "name": "三次操作特写后回到结果全页",
+  "description": "三个短促操作特写硬切串联，再回全页突出结果卡。整段横屏镜头，独占时间。",
+  "category": "节奏与蒙太奇",
+  "tags": [
+    "shotcraft复刻",
+    "rhythm",
+    "montage-rhythm-moves",
+    "整段镜头",
+    "三次操作特写后回到结果全页",
+    "固定演示内容",
+    "非透明叠加",
+    "能量高"
+  ],
+  "roles": [
+    "process",
+    "emphasis"
+  ],
+  "roleNotes": "与递进硬切串相比，切的是动作因果，三次操作共同指向结果。",
+  "useWhen": "简短流程速写，观众已熟悉动作、不需要教学时使用。",
+  "avoidWhen": "新手操作说明不应快切省略；后面不要再连三次相近构图。预置文案、数据、品牌或素材与口播不符时，换可编辑模板；不要叠在另一段完整画面上。",
+  "kind": "composition",
+  "version": 1,
+  "entry": "index.html",
+  "duration": 5.0,
+  "createdAt": "2026-09-19T13:10:00+08:00",
+  "defaults": {
+    "width": 1920,
+    "height": 1080,
+    "duration": 5.0
+  },
+  "parameterSchema": [],
+  "mediaFields": [],
+  "inputs": [
+    "无工作台可填的文案、数据、颜色或素材参数，按当前固定演示播放。",
+    "画幅固定为 1920×1080，带背景整段使用，不是透明叠加层；不支持直接改宽高转竖屏。",
+    "duration 为当前完整动画时长；排片裁短须避开未完成动作，阅读不足时在清晰稳定段另留停顿。"
+  ],
+  "outputState": "浅底卡片网格恢复，上排中央框内数字 1 突出；接结果解释，保留上中部焦点并降低切换密度。",
+  "posterSec": 2.25,
+  "thumbnail": "thumbnail.jpg",
+  "referenceVideo": "video-shotcraft/demos/rhythm/montage-rhythm-moves/WrightTripleCut.tsx",
+  "sourceId": "montage-rhythm-moves--wright-triple-cut",
+  "sourceStem": "WrightTripleCut",
+  "preview": "preview.mp4",
+  "liveEntry": "index.html"
+}

@@ -1,0 +1,33 @@
+{
+  "id": "orbit-ring-title-open",
+  "stem": "OrbitRingTitleOpen",
+  "upstreamCommit": "1266a3ec4831289c4d893d42dd5102723658039a",
+  "upstreamRepo": "https://github.com/Vincentwei1021/video-shotcraft",
+  "source": "demos/opening/orbit-ring-title-open/OrbitRingTitleOpen.tsx",
+  "category": "opening",
+  "sourceCard": "orbit-ring-title-open",
+  "sourceStyle": "orbit-ring-title-open",
+  "sourceStyleCandidates": [
+    "orbit-ring-title-open"
+  ],
+  "chosenVersion": "第二版",
+  "chosenVersionKey": "after",
+  "upstreamName": "环形卡阵标题开场",
+  "durationInFrames": 150,
+  "durationConst": "ORBIT_RING_TITLE_OPEN_DURATION",
+  "durationSource": "export",
+  "cardDocDurationInFrames": 150,
+  "fps": 30,
+  "width": 1920,
+  "height": 1080,
+  "status": "generated",
+  "description": "石墨暗场上八张 16:9 暗色内容卡按 45° 均布在 720×380 椭圆上匀速公转（卡身永不倾斜，纵深只由 sin θ 给出 ±12% 缩放、z 序与远处压暗失焦），环撑开期间卡内容冻结首帧、f24 之后八张一起开播；居中两级标题逐字解糊下沉落定，关键词到位那一刻荧光马克块自左横扫铺满、扫过处字反白为墨，mono 副行随后浮出；可选末段整行失焦淡出、环继续转着交棒下一镜",
+  "useWhen": "开场第一镜 = 「这个产品有一整套东西」；素材库/模板库/功能矩阵/案例集的门面拍；需要用真实运动的产品画面托住一句主张，而不是把截图摆成静态九宫格",
+  "brandReplacement": [
+    "源码闭包引用 _fixtures/Brand.tsx（标志、字标、品牌色或文案库），已换成中性占位品牌件；入口文件直接画了标志或字标",
+    "opening/orbit-ring-title-open/OrbitRingTitleOpen.tsx：'$ npx remotion render Open' -> '$ npx brand render Open'",
+    "opening/orbit-ring-title-open/OrbitRingTitleOpen.tsx：~/shotcraft -> ~/brand"
+  ],
+  "generation": "Source arithmetic retained; JSX lowered to native DOM descriptors; paused GSAP timeline drives absolute source frame. No React renderer or Remotion player. Numeric helpers (interpolate, interpolateColors, spring, Easing) are an independent implementation; no Remotion code is included. v2: generic hook shims, Brand.tsx replaced by neutral placeholder, brand and product names in text literals replaced.",
+  "libraryId": "shotcraft-orbit-ring-title-open"
+}

@@ -1,0 +1,36 @@
+{
+  "id": "slam-entrance-moves--impact-burst-kit",
+  "stem": "ImpactBurstKit",
+  "upstreamCommit": "1266a3ec4831289c4d893d42dd5102723658039a",
+  "upstreamRepo": "https://github.com/Vincentwei1021/video-shotcraft",
+  "source": "demos/effects/slam-entrance-moves/ImpactBurstKit.tsx",
+  "category": "effects",
+  "sourceCard": "slam-entrance-moves",
+  "sourceStyle": "impact-burst-kit",
+  "sourceStyleCandidates": [
+    "kanada-perspective-snap",
+    "score-slam",
+    "impact-burst-kit"
+  ],
+  "chosenVersion": "第二版",
+  "chosenVersionKey": "after",
+  "upstreamName": "冲击爆点套件",
+  "durationInFrames": 140,
+  "durationConst": "IMPACT_BURST_KIT_DURATION",
+  "durationSource": "export",
+  "cardDocDurationInFrames": null,
+  "fps": 30,
+  "width": 1920,
+  "height": 1080,
+  "status": "generated",
+  "description": "B 三件套 + 冲击波前沿按半径-距离精算扫过邻卡帧，邻卡外推 30px + rotate ±3° 阻尼弹回",
+  "useWhen": "主角卡/KPI 卡的重拳入场；impact-feedback 管落位后的反馈，本卡管入场本身就是冲击",
+  "brandReplacement": [
+    "源码闭包引用 _fixtures/Brand.tsx（标志、字标、品牌色或文案库），已换成中性占位品牌件；入口文件直接画了标志或字标",
+    "effects/slam-entrance-moves/ImpactBurstKit.tsx：'Your product, in motion.' -> 'Your product, on screen.'",
+    "effects/slam-entrance-moves/ImpactBurstKit.tsx：'JianYing export' -> 'Project export'",
+    "effects/slam-entrance-moves/ImpactBurstKit.tsx：One prompt to a finished promo. -> One line for your product here."
+  ],
+  "generation": "Source arithmetic retained; JSX lowered to native DOM descriptors; paused GSAP timeline drives absolute source frame. No React renderer or Remotion player. Numeric helpers (interpolate, interpolateColors, spring, Easing) are an independent implementation; no Remotion code is included. v2: generic hook shims, Brand.tsx replaced by neutral placeholder, brand and product names in text literals replaced.",
+  "libraryId": "shotcraft-slam-entrance-moves--impact-burst-kit"
+}

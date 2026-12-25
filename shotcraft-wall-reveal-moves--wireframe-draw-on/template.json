@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 1,
+  "id": "shotcraft-wall-reveal-moves--wireframe-draw-on",
+  "name": "蓝图描线成形",
+  "description": "界面先以 SVG 细线蓝图分组描画，再一条琥珀发光竖线左->右扫过，扫过处线框实体化成真实界面。本卡取其中 WireframeDrawOn 这一式。整段横屏镜头，独占时间。",
+  "category": "界面登场与陈列",
+  "tags": [
+    "shotcraft复刻",
+    "shotcraft-v2",
+    "ui-entrance",
+    "wall-reveal-moves",
+    "wireframe-draw-on",
+    "整段镜头",
+    "蓝图描线成形",
+    "固定演示内容",
+    "非透明叠加",
+    "能量中",
+    "上游第一版"
+  ],
+  "roles": [
+    "media-showcase"
+  ],
+  "roleNotes": "“一墙内容怎么出场”库内此前只有 deck-deal-flyin 一个答案——高能量、位移型、“东西涌进来”。",
+  "useWhen": "功能墙、卡片墙、整页界面的整体亮相；内容已在原位、要“显形”而非“涌入”的段落。",
+  "avoidWhen": "不适合逐条细读界面内容；不要接另一段同类陈列入场。预置文案、数据、品牌或素材与口播不符时，换可编辑模板；不要叠在另一段完整画面上。",
+  "kind": "composition",
+  "version": 2,
+  "entry": "index.html",
+  "duration": 5.0,
+  "createdAt": "2026-10-31T12:00:00+08:00",
+  "defaults": {
+    "width": 1920,
+    "height": 1080,
+    "duration": 5.0
+  },
+  "parameterSchema": [],
+  "mediaFields": [],
+  "inputs": [
+    "无工作台可填的文案、数据、颜色或素材参数，按当前固定演示播放。",
+    "画幅固定为 1920×1080，带背景整段使用，不是透明叠加层；不支持直接改宽高转竖屏。",
+    "duration 为当前完整动画时长；排片裁短须避开未完成动作，阅读不足时在清晰稳定段另留停顿。",
+    "画面里的品牌标志、字标和宣传文案是中性占位（几何标志加 Brand 字样），实际使用前按需要换成自己的品牌。"
+  ],
+  "outputState": "结束帧：扫过处线框实体化成真实界面。末段画面基本停稳，可以直接接下一镜。",
+  "posterSec": 2.9,
+  "thumbnail": "thumbnail.jpg",
+  "referenceVideo": "demos/ui-entrance/wall-reveal-moves/WireframeDrawOn.tsx",
+  "sourceId": "wall-reveal-moves--wireframe-draw-on",
+  "sourceStem": "WireframeDrawOn",
+  "liveEntry": "index.html"
+}

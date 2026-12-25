@@ -1,0 +1,34 @@
+{
+  "id": "scanline-assemble-flyin",
+  "stem": "ScanlineAssembleFlyin",
+  "upstreamCommit": "1266a3ec4831289c4d893d42dd5102723658039a",
+  "upstreamRepo": "https://github.com/Vincentwei1021/video-shotcraft",
+  "source": "demos/effects/scanline-assemble-flyin/ScanlineAssembleFlyin.tsx",
+  "category": "effects",
+  "sourceCard": "scanline-assemble-flyin",
+  "sourceStyle": "scanline-assemble-flyin",
+  "sourceStyleCandidates": [
+    "scanline-assemble-flyin"
+  ],
+  "chosenVersion": "第二版",
+  "chosenVersionKey": "after",
+  "upstreamName": "扫描装配飞入",
+  "durationInFrames": 156,
+  "durationConst": "SCANLINE_ASSEMBLE_FLYIN_DURATION",
+  "durationSource": "export",
+  "cardDocDurationInFrames": null,
+  "fps": 30,
+  "width": 1920,
+  "height": 1080,
+  "status": "generated",
+  "description": "页面开场是一张只有网格与虚线槽位的蓝图画板，一条亮扫描线自上而下掠过；扫到每个槽位，该处组件就从画外飞入过冲贴合，带方向性残影模糊与落位咬合角标——扫完整页恰好装配完成",
+  "useWhen": "\"页面自己生成\"的开场；AI 建站/自动排版类产品的核心演示；从空白到成品的能力叙事",
+  "brandReplacement": [
+    "源码闭包引用 _fixtures/Brand.tsx（标志、字标、品牌色或文案库），已换成中性占位品牌件；入口文件直接画了标志或字标",
+    "effects/scanline-assemble-flyin/ScanlineAssembleFlyin.tsx：One prompt to a finished promo. Your agent lines up every cut for you. -> One line for your product here. Your agent lines up every cut for you.",
+    "effects/scanline-assemble-flyin/ScanlineAssembleFlyin.tsx：'Remotion render' -> 'Video render'",
+    "effects/scanline-assemble-flyin/ScanlineAssembleFlyin.tsx：video-shotcraft / index -> Brand / index"
+  ],
+  "generation": "Source arithmetic retained; JSX lowered to native DOM descriptors; paused GSAP timeline drives absolute source frame. No React renderer or Remotion player. Numeric helpers (interpolate, interpolateColors, spring, Easing) are an independent implementation; no Remotion code is included. v2: generic hook shims, Brand.tsx replaced by neutral placeholder, brand and product names in text literals replaced.",
+  "libraryId": "shotcraft-scanline-assemble-flyin"
+}

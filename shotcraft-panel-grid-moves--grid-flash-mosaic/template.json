@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 1,
+  "id": "shotcraft-panel-grid-moves--grid-flash-mosaic",
+  "name": "九宫格快填后中央格吞屏",
+  "description": "格子快速错序填满，稍停后中央格放大接管画面。整段横屏镜头，独占时间。",
+  "category": "节奏与蒙太奇",
+  "tags": [
+    "shotcraft复刻",
+    "rhythm",
+    "panel-grid-moves",
+    "整段镜头",
+    "九宫格快填后中央格吞屏",
+    "固定演示内容",
+    "非透明叠加",
+    "能量高"
+  ],
+  "roles": [
+    "hook",
+    "transition"
+  ],
+  "roleNotes": "与横排重组相比，从空场建立集合，再选中其中一格。",
+  "useWhen": "开场先讲丰富度、马上进入一个页面时使用。",
+  "avoidWhen": "不适合逐格讲解；后面不要再接吞屏或急推转场。预置文案、数据、品牌或素材与口播不符时，换可编辑模板；不要叠在另一段完整画面上。",
+  "kind": "composition",
+  "version": 1,
+  "entry": "index.html",
+  "duration": 5.0,
+  "createdAt": "2026-09-19T01:33:34+08:00",
+  "defaults": {
+    "width": 1920,
+    "height": 1080,
+    "duration": 5.0
+  },
+  "parameterSchema": [],
+  "mediaFields": [],
+  "inputs": [
+    "无工作台可填的文案、数据、颜色或素材参数，按当前固定演示播放。",
+    "画幅固定为 1920×1080，带背景整段使用，不是透明叠加层；不支持直接改宽高转竖屏。",
+    "duration 为当前完整动画时长；排片裁短须避开未完成动作，阅读不足时在清晰稳定段另留停顿。"
+  ],
+  "outputState": "中央格已变成浅底全页网格，左侧深栏保留，其他拼格退出；直接接该页讲解，降低运动强度。",
+  "posterSec": 2.25,
+  "thumbnail": "thumbnail.jpg",
+  "referenceVideo": "video-shotcraft/demos/rhythm/panel-grid-moves/GridFlashMosaic.tsx",
+  "sourceId": "panel-grid-moves--grid-flash-mosaic",
+  "sourceStem": "GridFlashMosaic",
+  "preview": "preview.mp4",
+  "liveEntry": "index.html"
+}

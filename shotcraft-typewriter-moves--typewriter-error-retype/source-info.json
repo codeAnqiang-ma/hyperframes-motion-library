@@ -1,0 +1,24 @@
+{
+  "id": "typewriter-moves--typewriter-error-retype",
+  "stem": "TypewriterErrorRetype",
+  "source": "video-shotcraft/demos/typography/typewriter-moves/TypewriterErrorRetype.tsx",
+  "category": "typography",
+  "sourceCard": "typewriter-moves",
+  "sourceStyleCandidates": [
+    "terminal-typewriter",
+    "error-retype"
+  ],
+  "durationInFrames": 160,
+  "fps": 30,
+  "width": 1920,
+  "height": 1080,
+  "status": "rendered-reviewed",
+  "description": "打字机两式——terminal-typewriter 终端命令敲完即引爆场景切换、error-retype 误删重打的\"改口\"三幕剧",
+  "useWhen": "开发者产品开场（A）、slogan/卖点字卡（B）；文字自带时间性的入场",
+  "registryDurationInFrames": 150,
+  "durationAdjusted": true,
+  "durationSource": "default",
+  "generation": "Source arithmetic retained; JSX lowered to native DOM descriptors; paused GSAP timeline drives absolute source frame. No React renderer or Remotion player. Numeric helpers (interpolate, interpolateColors, spring, Easing) are an independent implementation; no Remotion code is included.",
+  "verification": "verification/typewriter-moves--typewriter-error-retype.json",
+  "preview": "previews/typewriter-moves--typewriter-error-retype.mp4"
+}

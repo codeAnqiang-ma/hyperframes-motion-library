@@ -1,0 +1,39 @@
+{
+  "id": "document-typewriter-reveal",
+  "stem": "DocumentTypewriterReveal",
+  "upstreamCommit": "1266a3ec4831289c4d893d42dd5102723658039a",
+  "upstreamRepo": "https://github.com/Vincentwei1021/video-shotcraft",
+  "source": "demos/ui-entrance/document-typewriter-reveal/DocumentTypewriterReveal.tsx",
+  "category": "ui-entrance",
+  "sourceCard": "document-typewriter-reveal",
+  "sourceStyle": "document-typewriter-reveal",
+  "sourceStyleCandidates": [
+    "document-typewriter-reveal"
+  ],
+  "chosenVersion": "第二版",
+  "chosenVersionKey": "after",
+  "upstreamName": "文档打字揭示",
+  "durationInFrames": 150,
+  "durationConst": "DOCUMENT_TYPEWRITER_REVEAL_DURATION",
+  "durationSource": "export",
+  "cardDocDurationInFrames": 150,
+  "fps": 30,
+  "width": 1920,
+  "height": 1080,
+  "status": "generated",
+  "description": "悬浮在暗场里的整页真排版文档窗口在光标后自己\"写\"出来、侧栏跟进、历史条目逐个落入轨道，相机从斜侧标题特写一路后撤到全窗",
+  "useWhen": "文档/报告/笔记类功能镜头；信息密度最高的一拍",
+  "brandReplacement": [
+    "ui-entrance/document-typewriter-reveal/DocumentTypewriterReveal.tsx：'2026-W27 · Shotcraft Weekly' -> '2026-W27 · Brand Weekly'",
+    "ui-entrance/document-typewriter-reveal/DocumentTypewriterReveal.tsx：'2026-W26 · Shotcraft Weekly' -> '2026-W26 · Brand Weekly'",
+    "ui-entrance/document-typewriter-reveal/DocumentTypewriterReveal.tsx：'2026-W25 · Shotcraft Weekly' -> '2026-W25 · Brand Weekly'",
+    "ui-entrance/document-typewriter-reveal/DocumentTypewriterReveal.tsx：'2026-W24 · Shotcraft Weekly' -> '2026-W24 · Brand Weekly'",
+    "ui-entrance/document-typewriter-reveal/DocumentTypewriterReveal.tsx：'2026-W23 · Shotcraft Weekly' -> '2026-W23 · Brand Weekly'",
+    "ui-entrance/document-typewriter-reveal/DocumentTypewriterReveal.tsx：'2026-W22 · Shotcraft Weekly' -> '2026-W22 · Brand Weekly'",
+    "ui-entrance/document-typewriter-reveal/DocumentTypewriterReveal.tsx：\"From screenshot\" -> \"From idea\"",
+    "ui-entrance/document-typewriter-reveal/DocumentTypewriterReveal.tsx：\"to showreel.\" -> \"to launch.\"",
+    "使用页面截图贴图；贴图页头的标志与字标已换成占位品牌（见 shared/textures/live）"
+  ],
+  "generation": "Source arithmetic retained; JSX lowered to native DOM descriptors; paused GSAP timeline drives absolute source frame. No React renderer or Remotion player. Numeric helpers (interpolate, interpolateColors, spring, Easing) are an independent implementation; no Remotion code is included. v2: generic hook shims, Brand.tsx replaced by neutral placeholder, brand and product names in text literals replaced.",
+  "libraryId": "shotcraft-document-typewriter-reveal"
+}
